@@ -10,6 +10,8 @@
 #   status    finished | ongoing | draft
 #   role, place, summary   role and summary exist in en, fr, nl and zh
 #   image     credit and permission: own | granted | to-confirm.
+#             width and height in pixels; alt in the four languages;
+#             a smaller copy with the same name ending in -600 sits beside the file.
 #             `file` stays empty until the picture is in the repository.
 #             A picture marked to-confirm must not be shown on the site.
 #   gallery   optional extra pictures, same fields as image
@@ -35,7 +37,7 @@
     nl: "Drie soorten aliens: juridisch, technologisch, kosmisch. Burundi heeft geen officieel paviljoen in Venetië; drie werken hingen in een gastenkamer in de plaats van de drie sterren van zijn vlag, van 9 mei tot 22 november 2026."
     zh: "三种异类：法律的、技术的、宇宙的。布隆迪在威尼斯没有官方展馆；2026年5月9日至11月22日，三件作品悬挂在一间客房里，代替其国旗上的三颗星。"
   parts: [god-bless-usa, geminis-handheld-autoportrait, awalkaday]
-  image: {file: "", alt: "Drawing of three framed works on a wall washed pale pink and green", credit: "Chris-Armel Iradukunda", permission: own}
+  image: {file: "/image/works/solidarity-burundi-pavilion.webp", width: 1400, height: 1400, alt: {en: "Drawing of three framed works on a wall washed pale pink and green, placed like the three stars of the flag of Burundi", fr: "Dessin de trois œuvres encadrées sur un mur rose et vert pâle, disposées comme les trois étoiles du drapeau du Burundi", nl: "Tekening van drie ingelijste werken op een bleekroze en groene muur, geplaatst als de drie sterren van de vlag van Burundi", zh: "三件带框作品的示意图，挂在淡粉与淡绿的墙上，排列如布隆迪国旗上的三颗星"}, credit: "Chris-Armel Iradukunda", permission: own}
   links:
     - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/venice-biennale"}
   credits: ["Mladen Bundalo, conception of Domus Diasporica", "Isidora Živković, curator", "Sarita Vujković, commissioner"]
@@ -54,7 +56,7 @@
     fr: "Une performance aux voix d'IA, pour une seule personne au casque. Dix-huit minutes : un rapport de surveillance, une cérémonie, des prières contestataires."
     nl: "Een performance met AI-stemmen voor één bezoeker met koptelefoon. Achttien minuten: een observatierapport, een ceremonie, een reeks protesterende gebeden."
     zh: "一部由人工智能配音、供一位观众佩戴耳机聆听的作品。十八分钟：一份监视报告、一场仪式、一组抗议的祷词。"
-  image: {file: "", alt: "Poster reading God Bless The United States Of Aliens, an all-seeing eyewitness report", credit: "Chris-Armel Iradukunda", permission: own}
+  image: {file: "/image/works/god-bless-usa.webp", width: 1067, height: 711, alt: {en: "Black printed bulletin titled God Bless The United States Of Aliens, with three columns of text and a QR code", fr: "Bulletin noir imprimé intitulé God Bless The United States Of Aliens, avec trois colonnes de texte et un code QR", nl: "Zwart gedrukt bulletin met de titel God Bless The United States Of Aliens, drie tekstkolommen en een QR-code", zh: "黑色印刷单页，标题为 God Bless The United States Of Aliens，含三栏文字和二维码"}, credit: "Chris-Armel Iradukunda", permission: own}
   links:
     - {label: {en: "Enter the ceremony", fr: "Entrer dans la cérémonie", nl: "Betreed de ceremonie", zh: "进入仪式"}, url: "https://daqhris.com/god-bless-usa/"}
     - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/venice-biennale"}
@@ -78,7 +80,7 @@
     fr: "Un livre d'artiste sans papiers, en cours d'écriture. Huit ans de marche à travers la Belgique en 263 photographies. Pas encore d'ISBN ; chaque révision est consignée dans git."
     nl: "Een kunstenaarsboek zonder papieren, in wording. Acht jaar wandelen door België in 263 foto's. Nog geen ISBN; elke herziening wordt bijgehouden in git."
     zh: "一本“无证”的艺术家之书，仍在创作中。八年间徒步比利时的263张照片。尚无ISBN；每次修订都记录在git中。"
-  image: {file: "", alt: "Cover of Walking Memories, with a black-and-white photograph of a magnolia tree", credit: "Chris-Armel Iradukunda", permission: own}
+  image: {file: "/image/works/walking-memories.webp", width: 600, height: 630, alt: {en: "Cover of Walking Memories, with a black-and-white photograph of a magnolia tree", fr: "Couverture de Walking Memories, avec une photographie en noir et blanc d'un magnolia", nl: "Omslag van Walking Memories, met een zwart-witfoto van een magnolia", zh: "Walking Memories 封面，配有一棵玉兰树的黑白照片"}, credit: "Chris-Armel Iradukunda", permission: own}
   links:
     - {label: {en: "Read the draft", fr: "Lire le brouillon", nl: "Lees het concept", zh: "阅读草稿"}, url: "https://printlab.awalkaday.art"}
     - {label: {en: "Follow the changes", fr: "Suivre les modifications", nl: "Volg de wijzigingen", zh: "查看修订"}, url: "https://github.com/awalkaday/about-awalkaday-art/commits/printlab"}
@@ -98,7 +100,17 @@
     fr: "263 photographies en noir et blanc prises à pied à travers la Belgique. Chacune est publiée sur Ethereum sous le même nom et peut être collectionnée."
     nl: "263 zwart-witfoto's, te voet gemaakt door heel België. Elke foto is onder dezelfde naam gepubliceerd op Ethereum en kan verzameld worden."
     zh: "徒步比利时拍摄的263张黑白照片。每一张都以同名发布在以太坊上，可供收藏。"
-  image: {file: "", alt: "Sports ground seen through a chain-link fence", credit: "Chris-Armel Iradukunda", permission: own}
+  image: {file: "/image/works/awalkaday-fence.webp", width: 650, height: 486, alt: {en: "Sports ground seen through a chain-link fence", fr: "Terrain de sport vu à travers un grillage", nl: "Sportveld gezien door een draadhek", zh: "透过铁丝网看到的运动场"}, credit: "Chris-Armel Iradukunda", permission: own}
+  gallery:
+    - {id: passage, file: "/image/works/awalkaday-passage.webp", width: 508, height: 650, alt: {en: "Tiled underground passage leading to a bright exit", fr: "Passage souterrain carrelé menant à une sortie lumineuse", nl: "Betegelde onderdoorgang naar een lichte uitgang", zh: "通向明亮出口的地下通道"}, credit: "Chris-Armel Iradukunda", permission: own}
+    - {id: tunnel, file: "/image/works/awalkaday-tunnel.webp", width: 650, height: 486, alt: {en: "Road running through a rock tunnel", fr: "Route traversant un tunnel rocheux", nl: "Weg door een rotstunnel", zh: "穿过岩石隧道的道路"}, credit: "Chris-Armel Iradukunda", permission: own}
+    - {id: stairs, file: "/image/works/awalkaday-stairs.webp", width: 432, height: 650, alt: {en: "Zigzag outdoor staircases on a façade", fr: "Escaliers extérieurs en zigzag sur une façade", nl: "Zigzaggende buitentrappen aan een gevel", zh: "建筑外墙上的之字形楼梯"}, credit: "Chris-Armel Iradukunda", permission: own}
+    - {id: window, file: "/image/works/awalkaday-window.webp", width: 650, height: 486, alt: {en: "Shop window with the words Walk, Don't Run", fr: "Vitrine avec les mots Walk, Don't Run", nl: "Etalage met de woorden Walk, Don't Run", zh: "写有 Walk, Don't Run 的橱窗"}, credit: "Chris-Armel Iradukunda", permission: own}
+    - {id: tree, file: "/image/works/awalkaday-tree.webp", width: 650, height: 442, alt: {en: "Lit tree on a square at night", fr: "Arbre éclairé sur une place, la nuit", nl: "Verlichte boom op een plein bij nacht", zh: "夜晚广场上被照亮的树"}, credit: "Chris-Armel Iradukunda", permission: own}
+    - {id: street, file: "/image/works/awalkaday-street.webp", width: 650, height: 650, alt: {en: "Cobbled street leading to a cathedral", fr: "Rue pavée menant à une cathédrale", nl: "Geplaveide straat naar een kathedraal", zh: "通向大教堂的石板街"}, credit: "Chris-Armel Iradukunda", permission: own}
+    - {id: arch, file: "/image/works/awalkaday-arch.webp", width: 518, height: 650, alt: {en: "Vaulted stone passage opening onto a street", fr: "Passage voûté en pierre donnant sur une rue", nl: "Gewelfde stenen doorgang naar een straat", zh: "通向街道的石拱廊"}, credit: "Chris-Armel Iradukunda", permission: own}
+    - {id: sky, file: "/image/works/awalkaday-sky.webp", width: 650, height: 500, alt: {en: "Evening sky over the rooftops of Brussels, with a tiny cluster of three lights at upper left", fr: "Ciel du soir sur les toits de Bruxelles, avec un minuscule groupe de trois lumières en haut à gauche", nl: "Avondhemel boven de daken van Brussel, met linksboven een klein groepje van drie lichtjes", zh: "布鲁塞尔屋顶上的夜空，左上方有一小簇三个光点"}, credit: "Chris-Armel Iradukunda", permission: own}
+    - {id: loupe, file: "/image/works/sky-loupe.webp", width: 520, height: 520, alt: {en: "The cluster enlarged: three bright dots in a triangle", fr: "Le groupe agrandi : trois points brillants en triangle", nl: "Het groepje vergroot: drie heldere stippen in een driehoek", zh: "放大后：三个呈三角形排列的亮点"}, credit: "Chris-Armel Iradukunda", permission: own}
   links:
     - {label: {en: "Collect a photograph", fr: "Collectionner une photo", nl: "Verzamel een foto", zh: "收藏照片"}, url: "https://collect.awalkaday.art/"}
     - {label: {en: "Visit the gallery", fr: "Visiter la galerie", nl: "Bezoek de galerij", zh: "参观画廊"}, url: "https://awalkaday.art"}
@@ -118,9 +130,9 @@
     fr: "Un documentaire de Karina Beumer, qui cherche quelqu'un pour la remplacer dans sa propre vie."
     nl: "Een documentaire van Karina Beumer, die iemand zoekt om haar te vervangen in haar eigen leven."
     zh: "Karina Beumer 执导的纪录片：她寻找一个人，在自己的生活中取代自己。"
-  image: {file: "", alt: "Chris-Armel Iradukunda writing on a laptop at a blue table, scene from the documentary", credit: "Studio Ruba", permission: granted}
+  image: {file: "/image/works/karina-beumer.webp", width: 1400, height: 786, alt: {en: "Chris-Armel Iradukunda writing on a laptop at a blue table, scene from the documentary", fr: "Chris-Armel Iradukunda écrivant sur un ordinateur à une table bleue, scène du documentaire", nl: "Chris-Armel Iradukunda schrijft op een laptop aan een blauwe tafel, scène uit de documentaire", zh: "Chris-Armel Iradukunda 在蓝色桌前用笔记本电脑写作，纪录片场景"}, credit: "Studio Ruba", permission: granted}
   gallery:
-    - {file: "", alt: "Film poster: a person at the controls of a red clay cockpit, under the title De Originele Karina Beumer", credit: "Elisabeth Enthoven, Studio Ruba", permission: granted}
+    - {id: second, file: "/image/works/karina-beumer-poster.webp", width: 843, height: 1200, alt: {en: "Film poster: a person at the controls of a red clay cockpit, under the title De Originele Karina Beumer", fr: "Affiche du film : une personne aux commandes d'un cockpit en argile rouge, sous le titre De Originele Karina Beumer", nl: "Filmaffiche: iemand aan het stuur van een cockpit van rode klei, onder de titel De Originele Karina Beumer", zh: "电影海报：一人坐在红色黏土驾驶舱中，上方为片名 De Originele Karina Beumer"}, credit: "Elisabeth Enthoven", permission: granted}
   links:
     - {label: {en: "See the film", fr: "Voir le film", nl: "Bekijk de film", zh: "查看影片"}, url: "https://studioruba.com/en/project/the-original-karina-beumer/"}
   credits: ["Karina Beumer, direction", "Studio Ruba, production"]
@@ -139,9 +151,9 @@
     fr: "Une performance participative dans l'espace public sur la pluralité et le harcèlement, de Hyacinthe Hennae."
     nl: "Een participatieve performance in de openbare ruimte over pluraliteit en intimidatie, van Hyacinthe Hennae."
     zh: "Hyacinthe Hennae 在公共空间创作的参与式表演，探讨多元与骚扰。"
-  image: {file: "", alt: "Performers in silver and white costumes crossing a square marked with white powder", credit: "Maël Crespo", permission: granted}
+  image: {file: "/image/works/parades.webp", width: 1400, height: 934, alt: {en: "Performers in silver and white costumes crossing a square marked with white powder, watched by a seated audience", fr: "Interprètes en costumes argentés et blancs traversant une place marquée de poudre blanche, devant un public assis", nl: "Performers in zilveren en witte kostuums op een plein met witte poederlijnen, voor een zittend publiek", zh: "身着银白服装的表演者穿过撒有白色粉末的广场，观众席地而坐"}, credit: "Maël Crespo", permission: granted}
   gallery:
-    - {file: "", alt: "Three dancers laughing around an orange bench at the end of the performance", credit: "Maël Crespo", permission: granted}
+    - {id: second, file: "/image/works/parades-dance.webp", width: 1400, height: 934, alt: {en: "Three dancers laughing around an orange bench at the end of the performance", fr: "Trois personnes dansant et riant autour d'un banc orange à la fin de la performance", nl: "Drie lachende dansers rond een oranje bank aan het einde van de performance", zh: "演出结束时，三位舞者围着橙色长凳欢笑"}, credit: "Maël Crespo", permission: granted}
   links:
     - {label: {en: "See the project", fr: "Voir le projet", nl: "Bekijk het project", zh: "查看项目"}, url: "https://parades-asbl.com/"}
   credits: ["Hyacinthe Hennae, conception and direction"]
@@ -161,7 +173,7 @@
     nl: "Een stuk dat droomt van zorg waarvoor geen papieren nodig zijn. Het publiek stapt in de scènes en speelt ze opnieuw."
     zh: "一部梦想看病无需证件的戏剧。观众走入场景，重新演绎。"
   # Temporary announcement visual, until stage photographs arrive from Globe Aroma.
-  image: {file: "", alt: "Green announcement with the words Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers", credit: "Globe Aroma and Kaaitheater", permission: granted}
+  image: {file: "/image/works/reves-lucides.webp", width: 1080, height: 1350, alt: {en: "Green announcement with the words Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers", fr: "Annonce verte avec les mots Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers", nl: "Groene aankondiging met de woorden Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers", zh: "绿色预告图，文字为 Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers"}, credit: "Globe Aroma, Kaaitheater", permission: granted}
   links:
     - {label: {en: "See the play", fr: "Voir la pièce", nl: "Bekijk het stuk", zh: "查看戏剧"}, url: "https://kaaitheater.be/en/agenda/26-27/trying-things-out-part-1"}
   credits: ["Silke Huysmans and Dounia Mahammed, coaching"]
@@ -180,10 +192,10 @@
     fr: "Une performance sonore d'une heure et la première transmission en direct de Radio Hectolitre, le 31 mai 2026."
     nl: "Een geluidsperformance van een uur en de eerste live-uitzending van Radio Hectolitre, op 31 mei 2026."
     zh: "一小时的声音表演，也是 Radio Hectolitre 的首次直播，2026年5月31日。"
-  image: {file: "", alt: "Performer in red on a balcony behind dark ironwork, lit in amber", credit: "Mladen Bundalo", permission: granted}
+  image: {file: "/image/works/time-board.webp", width: 1400, height: 935, alt: {en: "Performer in red on a balcony behind dark ironwork, lit in amber", fr: "Interprète en rouge sur un balcon derrière des ferronneries sombres, dans une lumière ambrée", nl: "Performer in het rood op een balkon achter donker smeedwerk, in amberkleurig licht", zh: "琥珀色灯光下，身着红衣的表演者站在深色铁艺后的阳台上"}, credit: "Mladen Bundalo", permission: granted}
   gallery:
-    - {file: "", alt: "Chris-Armel Iradukunda in a red shirt and pale cap, seen from behind beside a lamp", credit: "Mladen Bundalo", permission: granted}
-    - {file: "", alt: "Poster with pale letters over a spiral galaxy", credit: "Bel McLaughlin", permission: granted}
+    - {id: voice, file: "/image/works/time-board-voice.webp", width: 1400, height: 935, alt: {en: "Chris-Armel Iradukunda in a red shirt and pale cap, seen from behind beside a lamp", fr: "Chris-Armel Iradukunda en chemise rouge et casquette claire, de dos près d'une lampe", nl: "Chris-Armel Iradukunda in een rood hemd en lichte pet, van achteren bij een lamp", zh: "Chris-Armel Iradukunda 身穿红衣、头戴浅色帽子，背对镜头站在灯旁"}, credit: "Mladen Bundalo", permission: granted}
+    - {id: second, file: "/image/works/time-board-poster.webp", width: 1400, height: 1400, alt: {en: "Poster with pale letters over a spiral galaxy", fr: "Affiche aux lettres pâles sur une galaxie spirale", nl: "Affiche met bleke letters over een spiraalstelsel", zh: "海报：螺旋星系上的浅色字母"}, credit: "Bel McLaughlin", permission: granted}
   links:
     - {label: {en: "Listen to the broadcast", fr: "Écouter l'émission", nl: "Beluister de uitzending", zh: "收听广播"}, url: "https://radio.hectolitre.space/pages/broadcasts/2026-05-31.html"}
   credits: ["Maria Stuut, voice", "Bel McLaughlin, flute and poster", "Ghazal Faghihi, clarinet", "Davide Paolillo, live electronics", "Jeremias Pérez Salerno, electric guitar, loop, minichord", "Mladen Bundalo, photography", "Nenad Pinter, web radio", "Melín Vazquez, short film"]
@@ -202,7 +214,7 @@
     fr: "Un prototype de théâtre avec des cyclistes, un costume relais et une assistante IA, créé lors de Constellations 2025 du CIFAS."
     nl: "Een theaterprototype met fietsers, een estafettekostuum en een AI-assistent, gemaakt tijdens CIFAS Constellations 2025."
     zh: "一个戏剧原型：骑行者、接力服装与人工智能助手，创作于 CIFAS Constellations 2025。"
-  image: {file: "", alt: "A bicycle fixed on a wooden stand inside a chalk rectangle on a stage floor", credit: "Chris-Armel Iradukunda", permission: to-confirm}
+  image: {file: "/image/works/doublement-aliene.webp", width: 1200, height: 900, alt: {en: "A bicycle fixed on a wooden stand inside a chalk rectangle on a stage floor", fr: "Un vélo fixé sur un support en bois dans un rectangle de craie sur une scène", nl: "Een fiets op een houten standaard in een krijtrechthoek op een podiumvloer", zh: "舞台地板上，粉笔方框内固定在木架上的自行车"}, credit: "Doublement Aliéné", permission: own}
   links:
     - {label: {en: "See the prototype", fr: "Voir le prototype", nl: "Bekijk het prototype", zh: "查看原型"}, url: "https://doublement-aliene.daqhris.com"}
   credits: ["CIFAS, Constellations 2025"]
@@ -221,9 +233,9 @@
     fr: "Un long métrage de Tan Bing, sorti en 2017."
     nl: "Een speelfilm van Tan Bing, uitgebracht in 2017."
     zh: "檀冰执导的电影《中国推销员》，2017年上映。"
-  image: {file: "", alt: "A tank and armed soldiers advancing through a smoke-filled street film set", credit: "China Film Co., Ltd.", permission: granted}
+  image: {file: "/image/works/china-salesman.webp", width: 950, height: 633, alt: {en: "A tank and armed soldiers advancing through a smoke-filled street film set", fr: "Un char et des soldats armés avançant dans une rue enfumée, décor de film", nl: "Een tank en gewapende soldaten in een met rook gevulde straat, filmset", zh: "坦克和武装士兵在硝烟弥漫的街道片场中前进"}, credit: "China Film Co., Ltd.", permission: granted}
   gallery:
-    - {file: "", alt: "Scene with Mike Tyson and actors in military costume", credit: "China Film Co., Ltd.", permission: granted}
+    - {id: second, file: "/image/works/china-salesman-crew.webp", width: 1080, height: 720, alt: {en: "Scene with Mike Tyson and actors in military costume", fr: "Scène avec Mike Tyson et des acteurs en costume militaire", nl: "Scène met Mike Tyson en acteurs in militair kostuum", zh: "与 Mike Tyson 及身着军装的演员同场的剧照"}, credit: "China Film Co., Ltd.", permission: granted}
   links:
     - {label: {en: "See the film on IMDb", fr: "Voir le film sur IMDb", nl: "Bekijk de film op IMDb", zh: "在IMDb上查看"}, url: "https://www.imdb.com/title/tt6015706/"}
   credits: ["Tan Bing, direction", "China Film Co., Ltd., production"]
@@ -242,7 +254,7 @@
     fr: "Née de nombreuses traces, nommée par quelques esprits. Une installation participative avec une galerie web en 3D."
     nl: "Geboren uit vele sporen, benoemd door enkele geesten. Een participatieve installatie met een 3D-webgalerij."
     zh: "生于众多印记，由少数人命名。一件带有3D网络画廊的参与式装置。"
-  image: {file: "", alt: "Spray-painted heart sign left by a visitor on a white wall", credit: "Chris-Armel Iradukunda", permission: own}
+  image: {file: "/image/works/simulation-2.webp", width: 900, height: 900, alt: {en: "Spray-painted heart sign left by a visitor on a white wall", fr: "Cœur peint à la bombe par une personne du public sur un mur blanc", nl: "Gespoten hartteken van een bezoeker op een witte muur", zh: "观众在白墙上喷绘的爱心符号"}, credit: "Chris-Armel Iradukunda", permission: own}
   links:
     - {label: {en: "See the exhibition", fr: "Voir l'exposition", nl: "Bekijk de tentoonstelling", zh: "查看展览"}, url: "https://exhibition.awalkaday.art/"}
   credits: []
@@ -282,7 +294,7 @@
     zh: "技术的异类：一个人工智能的自画像，由 Gemini 2.5 Pro 绘成生长的螺旋，再绣于激光切割的布料上。"
   machines:
     - {name: "Gemini 2.5 Pro", maker: "Google DeepMind", role: "Author of the self-portrait drawing", evidence: "https://daqhris.com/god-bless-usa/pavilion.html"}
-  image: {file: "", alt: "Drawing after the textile: a spiral of red dots inside a red circle on khaki cloth", credit: "Chris-Armel Iradukunda", permission: own}
+  image: {file: "/image/works/geminis-handheld-autoportrait.webp", width: 900, height: 900, alt: {en: "Drawing after the textile: a spiral of red dots inside a red circle on khaki cloth", fr: "Dessin d'après le textile : une spirale de points rouges dans un cercle rouge sur un tissu kaki", nl: "Tekening naar het textielwerk: een spiraal van rode stippen in een rode cirkel op kaki stof", zh: "根据织物作品绘制：卡其色布上，红圈内一片螺旋排列的红点"}, credit: "Chris-Armel Iradukunda", permission: own}
   links:
     - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/god-bless-usa/pavilion.html"}
     - {label: {en: "Read the workshop notes", fr: "Lire les notes d'atelier", nl: "Lees de ateliernotities", zh: "阅读工作坊笔记"}, url: "https://daqhris.com/OpenDesignLab-Textile/"}

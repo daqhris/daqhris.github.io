@@ -1,0 +1,28 @@
+# Past exhibitions, performances and hackathons shown on the landing page, newest first.
+# `what` is one text for every language, or one per language.
+- year: 2026
+  entries:
+    - {date: "12/2026", what: "Rêves lucides d'une santé sans papiers, Kaaitheater", url: "https://kaaitheater.be/en/agenda/26-27/trying-things-out-part-1"}
+    - {date: "10/2026", what: "Travel Document For My Photos, Open Design Lab, Kunsthal Gent", url: "https://kunsthal.gent/agenda/open-design-lab-open-design-course"}
+    - {date: "10/2026", what: "The Original Karina Beumer, Cinema Nova", url: "https://www.nova-cinema.org/prog/2026/209/prima-nova/article/the-original-karina-beumer"}
+    - {date: "09/2026", what: "Parades, La Balsamine", url: "https://balsamine.be/balsa_post/parades/"}
+    - {date: "09/2026", what: "Une Permanence de la MASP, Feral 2026, Cifas", url: "https://cifas.be/fr/event/2026/feral-2026/feral-2026-pirate.html"}
+    - {date: "09/2026", what: "Simulation #2, RendezVous Brussels Art Week, Hectolitre", url: "https://exhibition.awalkaday.art/"}
+    - {date: "07/2026", what: {en: "Cosmik Bike Festival, co-organiser, Zonneklopper", fr: "Cosmik Bike Festival, coorganisation, Zonneklopper", nl: "Cosmik Bike Festival, medeorganisatie, Zonneklopper", zh: "Cosmik 自行车节，联合组织，Zonneklopper"}, url: "https://cyklopper.be/cosmik-2026/"}
+    - {date: "06/2026", what: "Parades, Wolubilis", url: "https://parades-asbl.com/"}
+    - {date: "05/2026", what: "Time Board Mother Control, Radio Hectolitre", url: "https://radio.hectolitre.space/pages/broadcasts/2026-05-31.html"}
+    - {date: "05/2026", what: {en: "Solidarity Burundi Pavilion, 61st Venice Biennale", fr: "Pavillon Solidarité Burundi, 61e Biennale de Venise", nl: "Solidarity Burundi Pavilion, 61e Biënnale van Venetië", zh: "布隆迪团结馆，第61届威尼斯双年展"}, url: "https://daqhris.com/venice-biennale"}
+    - {date: "04/2026", what: "Built with Opus 4.7, Anthropic × Cerebral Valley", url: "https://daqhris.com/god-bless-usa/submission.html"}
+    - {date: "04/2026", what: "Esperantomente, Radio Panik", url: "https://www.radiopanik.org/emissions/esperantomente/20-chris/"}
+- year: 2025
+  entries:
+    - {date: "11/2025", what: "The Original Karina Beumer, Brussels Art Film Festival, Cinematek", url: "https://baffestival.be/en/portfolio-item/the-original-karina-beumer/"}
+    - {date: "10/2025", what: "WONDER Creativity Festival, Kortrijk", url: "https://wonderkortrijk.be/en/exhibitions/cohousing-ten-broele/odltextile"}
+    - {date: "09/2025", what: "Simulation #1, RendezVous Brussels Art Week, Hectolitre", url: "https://exhibition.awalkaday.art/hectolitre"}
+    - {date: "05/2025", what: "Base Batch Europe, Coinbase × Devfolio", url: "https://base-batch-europe.devfolio.co/"}
+    - {date: "03/2025", what: "Doublement Aliéné, Constellations 2025, Cifas, La Fonderie", url: "https://doublement-aliene.daqhris.com"}
+- year: 2024
+  entries:
+    - {date: "12/2024", what: "God Bless USA, Base", url: "https://daqhris.com/god-bless-usa/story"}
+    - {date: "10/2024", what: "Twofold Alienated, Base", url: "https://manifold.xyz/@daqhris/id/3806986480"}
+    - {date: "07/2024", what: "Zinneke Rescue Mission, ETHGlobal Brussels", url: "https://ethglobal.com/showcase/zinnekerescuemission-9fwjf"}

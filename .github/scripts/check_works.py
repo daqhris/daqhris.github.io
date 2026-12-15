@@ -60,8 +60,14 @@ def check(works, root=ROOT):
                 continue
             if image.get("permission") == "to-confirm":
                 fail("picture added before its permission is confirmed")
-            if not image.get("alt") or not image.get("credit"):
-                fail("picture needs alt text and a credit")
+            alt = image.get("alt") or {}
+            if not isinstance(alt, dict) or any(not alt.get(lang) for lang in LANGS):
+                fail("picture needs alt text in " + ", ".join(LANGS))
+            if not image.get("credit") or not image.get("width") or not image.get("height"):
+                fail("picture needs a credit, width and height")
+            small = image["file"].replace(".webp", "-600.webp")
+            if not os.path.isfile(os.path.join(root, small.lstrip("/"))):
+                fail(f"smaller copy not found: {small}")
             if not os.path.isfile(os.path.join(root, image["file"].lstrip("/"))):
                 fail(f"picture not found: {image['file']}")
         for machine in work.get("machines") or []:
