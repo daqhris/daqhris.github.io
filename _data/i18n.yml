@@ -9,6 +9,7 @@ pages:
   home: {en: "/", fr: "/index/fr", nl: "/index/nl", zh: "/index/zh"}
   about: {en: "/about", fr: "/fr/about", nl: "/nl/about", zh: "/zh/about"}
   works: {en: "/works", fr: "/fr/works", nl: "/nl/works", zh: "/zh/works"}
+  venice: {en: "/venice-biennale", fr: "/fr/venice-biennale", nl: "/nl/venice-biennale", zh: "/zh/venice-biennale"}
   contact: {en: "/contact/", fr: "/fr/contact", nl: "/nl/contact", zh: "/zh/contact"}
 works: {en: "Works", fr: "Œuvres", nl: "Werken", zh: "作品"}
 skip: {en: "Skip to the content", fr: "Aller au contenu", nl: "Naar de inhoud", zh: "跳到正文"}

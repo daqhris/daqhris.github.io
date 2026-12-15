@@ -1,6 +1,7 @@
 {%- assign lang = page.lang -%}
 {%- assign t = site.data.about -%}
 {%- assign cv = site.data.cv -%}
+{%- capture venice -%}https://daqhris.com{{ site.data.i18n.pages.venice[lang] }}{%- endcapture -%}
 {%- assign film = site.data.works | where: "id", "the-original-karina-beumer" | first -%}
 <section class="room entrance" id="profile">
   <div class="pair portrait">

@@ -1,0 +1,24 @@
+/* Switched on by style/js/venice.js while the postcard is printed */
+@page{size:148mm 105mm;margin:0}
+html,body{margin:0;background:#fff}
+html{font-size:16px}
+body>*:not(main),main>*:not(.postcard){display:none!important}
+.postcard{display:block}
+.postcard *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pc-page{width:148mm;height:104.9mm;overflow:hidden;position:relative;background:#fff;color:#1c1c1c;break-after:page;font-family:var(--sans)}
+.pc-page:last-child{break-after:auto}
+.pc-front{display:flex;align-items:center;justify-content:center}
+.pc-art{width:140mm;aspect-ratio:3/2;border:.25mm solid #b9b9b9}
+.pc-back{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;padding:8mm 8mm 7mm;font-size:6.6pt;line-height:1.45}
+.pc-back::before{content:"";position:absolute;left:50%;top:8mm;bottom:7mm;border-left:.2mm solid #b9b9b9}
+.pc-msg{display:flex;flex-direction:column;justify-content:space-between}
+.pc-lines i,.pc-addr-lines i{display:block;height:7mm;border-bottom:.2mm solid #b9b9b9}
+.pc-key{margin-top:3mm}
+.pc-venue{margin-top:2.5mm;color:#525252}
+.pc-venue strong{color:#1c1c1c;font-weight:600}
+.pc-addr{display:flex;flex-direction:column}
+.pc-stamp{align-self:flex-end;width:19mm;height:23mm;margin-bottom:7mm;border:.25mm dashed #b9b9b9;display:flex;align-items:center;justify-content:center;font-size:14pt;color:#969696}
+.pc-foot{margin-top:auto;display:flex;gap:3mm;align-items:flex-end;color:#525252}
+.pc-foot p{font-size:6pt;line-height:1.4}
+.pc-foot b{color:#1c1c1c;font-weight:600}
+.pc-qr{width:15mm;height:15mm;padding:1.5mm;margin:0 0 -1.5mm -1.5mm;box-sizing:content-box;background:#fff;flex-shrink:0;fill:#1c1c1c}

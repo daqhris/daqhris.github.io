@@ -26,7 +26,8 @@
 <link rel="icon" href="/image/favicon.ico">
 <link rel="preload" href="/style/font/wall/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style/css/wall.css">
-{% if page.script %}<script src="{{ page.script }}" defer></script>
+{% if page.print_style %}<link rel="stylesheet" id="print-style" href="{{ page.print_style }}" media="not all">
+{% endif %}{% if page.script %}<script src="{{ page.script }}" defer></script>
 {% endif %}{% if page.structured_data %}{% include structured-data.html %}
 {% endif %}</head>
 <body>

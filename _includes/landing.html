@@ -1,5 +1,6 @@
 {%- assign lang = page.lang -%}
 {%- assign t = site.data.landing -%}
+{%- capture venice -%}https://daqhris.com{{ site.data.i18n.pages.venice[lang] }}{%- endcapture -%}
 {%- for w in site.data.works -%}
 {%- case w.id -%}
 {%- when "solidarity-burundi-pavilion" -%}{%- assign pavilion = w -%}
@@ -46,7 +47,7 @@
     <div class="stack">
       <p class="lead">{{ t.aliens_text[lang] }}</p>
       <div><h3>{{ pavilion.title }}</h3><p class="small">{{ t.aliens_place[lang] }}</p></div>
-      <p class="buttons"><a class="button main" href="{{ pavilion.links[0].url }}">{{ pavilion.links[0].label[lang] }}</a></p>
+      <p class="buttons"><a class="button main" href="{{ venice }}">{{ pavilion.links[0].label[lang] }}</a></p>
     </div>
   </div>
   <div class="cards">
@@ -127,7 +128,7 @@
   <h2>{{ t.record[lang] }}</h2>
   <div>
     {% for y in site.data.record %}<details{% if forloop.first %} open{% endif %}><summary>{{ y.year }}</summary>
-      <ul>{% for e in y.entries %}<li><span class="small">{{ e.date }}</span><a href="{{ e.url }}">{% if e.what.en %}{{ e.what[lang] }}{% else %}{{ e.what }}{% endif %}</a></li>
+      <ul>{% for e in y.entries %}<li><span class="small">{{ e.date }}</span><a href="{{ e.url | replace: 'https://daqhris.com/venice-biennale', venice }}">{% if e.what.en %}{{ e.what[lang] }}{% else %}{{ e.what }}{% endif %}</a></li>
       {% endfor %}</ul></details>
     {% endfor %}
   </div>

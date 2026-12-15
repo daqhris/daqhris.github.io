@@ -1,0 +1,56 @@
+# Texts of the Venice Biennale page. The three works share their short texts with landing.yml.
+title: Solidarity Burundi Pavilion
+edition: {en: "61st Venice Biennale", fr: "61e Biennale de Venise", nl: "61e Biënnale van Venetië", zh: "第61届威尼斯双年展"}
+closed: {en: "Shown from 9 May to 22 November 2026. The exhibition has closed; the works remain open here.", fr: "Présenté du 9 mai au 22 novembre 2026. L'exposition est terminée ; les œuvres restent ouvertes ici.", nl: "Te zien van 9 mei tot 22 november 2026. De tentoonstelling is afgelopen; de werken blijven hier open.", zh: "展期为2026年5月9日至11月22日。展览已经结束，作品仍在此开放。"}
+wall_alt: {en: "Three framed works hung in a triangle on a wall that carries the faint ghost of the flag of Burundi, its green and red washed almost white. The frames take the place of the three stars.", fr: "Trois œuvres encadrées disposées en triangle sur un mur où subsiste le fantôme du drapeau du Burundi, son vert et son rouge presque blanchis. Les cadres prennent la place des trois étoiles.", nl: "Drie ingelijste werken in een driehoek op een muur met de vage schim van de vlag van Burundi, het groen en rood bijna wit gewassen. De lijsten nemen de plaats in van de drie sterren.", zh: "三件带框作品在墙上排成三角形，墙上隐约可见布隆迪国旗的残影，绿与红几乎被洗成白色。三个画框取代了三颗星。"}
+wall_note: {en: "A drawing after the wall in Venice. Choose a frame to read its label; the code can also be scanned.", fr: "Un dessin d'après le mur à Venise. Choisissez un cadre pour lire son cartel ; le code peut aussi être scanné.", nl: "Een tekening naar de muur in Venetië. Kies een lijst om het bijschrift te lezen; de code kan ook gescand worden.", zh: "根据威尼斯展墙绘制。选择一个画框即可阅读说明；二维码也可以扫描。"}
+technological_title: "Gemini's Handheld Autoportrait"
+legal_title: "God Bless The United States Of Aliens"
+cosmic_title: "awalkaday 91-2022"
+
+why: {en: "A guest room for a missing pavilion", fr: "Une chambre d'amis pour un pavillon absent", nl: "Een gastenkamer voor een ontbrekend paviljoen", zh: "为缺席的展馆留一间客房"}
+why_text:
+  - en: "Burundi has no official pavilion at the Venice Biennale. This one existed as an act of solidarity: three works on alienhood, hosted inside Domus Diasporica, the Pavilion of Bosnia and Herzegovina, at the invitation of the artist Mladen Bundalo."
+    fr: "Le Burundi n'a pas de pavillon officiel à la Biennale de Venise. Celui-ci a existé comme un geste de solidarité : trois œuvres sur la condition d'alien, accueillies dans Domus Diasporica, le pavillon de la Bosnie-Herzégovine, à l'invitation de l'artiste Mladen Bundalo."
+    nl: "Burundi heeft geen officieel paviljoen op de Biënnale van Venetië. Dit paviljoen bestond als een daad van solidariteit: drie werken over alien zijn, te gast in Domus Diasporica, het paviljoen van Bosnië en Herzegovina, op uitnodiging van kunstenaar Mladen Bundalo."
+    zh: "布隆迪在威尼斯双年展没有官方展馆。这座展馆是一次声援的举动：三件关于“异类”处境的作品，应艺术家 Mladen Bundalo 之邀，客居于波斯尼亚和黑塞哥维那馆 Domus Diasporica 之中。"
+  - en: "Undocumented and unable to travel, the artist contributed from exile in Brussels. The three frames hung on a white wall, as if the green and red of the flag had been washed away, and took the place of its three stars."
+    fr: "Sans papiers et dans l'impossibilité de voyager, l'artiste a contribué depuis son exil à Bruxelles. Les trois cadres étaient accrochés sur un mur blanc, comme si le vert et le rouge du drapeau avaient été lavés, et prenaient la place de ses trois étoiles."
+    nl: "Zonder papieren en niet in staat om te reizen, droeg de kunstenaar bij vanuit zijn ballingschap in Brussel. De drie lijsten hingen op een witte muur, alsof het groen en rood van de vlag waren weggewassen, en namen de plaats in van de drie sterren."
+    zh: "艺术家没有证件，无法旅行，在布鲁塞尔的流亡中完成了这次参与。三个画框挂在白墙上，仿佛国旗的绿与红已被洗去，取代了旗上的三颗星。"
+
+works: {en: "The three works", fr: "Les trois œuvres", nl: "De drie werken", zh: "三件作品"}
+technological_detail: {en: "Embroidered on khaki fabric, set in laser-cut cloth and framed in bamboo. A label on the back of the frame reads: “This is not a Google tablet.”", fr: "Brodé sur un tissu kaki, serti dans une étoffe découpée au laser et encadré de bambou. Au dos du cadre, une étiquette dit, en anglais : « Ceci n'est pas une tablette Google. »", nl: "Geborduurd op kaki stof, gevat in lasergesneden textiel en ingelijst in bamboe. Op de achterkant van de lijst staat in het Engels: “Dit is geen Google-tablet.”", zh: "绣于卡其色布料，嵌入激光切割的织物，装入竹制画框。画框背面的英文标签写着：“这不是一台谷歌平板电脑。”"}
+technological_note: {en: "Drawing after the textile", fr: "Dessin d'après le textile", nl: "Tekening naar het textielwerk", zh: "根据织物作品绘制"}
+legal_detail: {en: "An A3 print on photo paper whose code opens the ceremony. The story was written on Christmas Eve 2024 and published on a blockchain that month, before the election of an American pope.", fr: "Un tirage A3 sur papier photo, dont le code ouvre la cérémonie. Le récit a été écrit la veille de Noël 2024 et publié le même mois sur une blockchain, avant l'élection d'un pape américain.", nl: "Een A3-afdruk op fotopapier; de code opent de ceremonie. Het verhaal werd geschreven op kerstavond 2024 en die maand op een blockchain gepubliceerd, vóór de verkiezing van een Amerikaanse paus.", zh: "A3相纸印刷，扫描二维码即可进入仪式。故事写于2024年平安夜，并于当月发布在区块链上，早于美国籍教宗的当选。"}
+cosmic_detail: {en: "The first print made from the 263 photographs of awalkaday.art. Its three dots are arranged like the three stars on the flag of Burundi.", fr: "Le premier tirage issu des 263 photographies d'awalkaday.art. Ses trois points sont disposés comme les trois étoiles du drapeau du Burundi.", nl: "De eerste afdruk uit de 263 foto's van awalkaday.art. De drie stippen staan als de drie sterren op de vlag van Burundi.", zh: "awalkaday.art 263张照片中的首张印刷作品。三个光点的排列，恰如布隆迪国旗上的三颗星。"}
+technological_link: {en: "Read the workshop notes", fr: "Lire les notes d'atelier", nl: "Lees de ateliernotities", zh: "阅读工作坊笔记"}
+legal_link: {en: "Enter the ceremony", fr: "Entrer dans la cérémonie", nl: "Betreed de ceremonie", zh: "进入仪式"}
+cosmic_link: {en: "Visit the gallery", fr: "Visiter la galerie", nl: "Bezoek de galerij", zh: "参观画廊"}
+
+speech: {en: "The opening speech", fr: "Le discours d'ouverture", nl: "De openingstoespraak", zh: "开幕致辞"}
+speech_quote: {en: "The burden comes from the crushing weight of exile. The honor originates from an inalienable right.", fr: "Le fardeau vient du poids écrasant de l'exil. L'honneur naît d'un droit inaliénable.", nl: "De last komt van het verpletterende gewicht van de ballingschap. De eer komt voort uit een onvervreemdbaar recht.", zh: "重负来自流亡那压倒一切的重量，荣誉则源于一项不可剥夺的权利。"}
+speech_text: {en: "An excerpt was played beside the host's speech at the opening, on 8 May 2026. In English, 7 minutes.", fr: "Un extrait a été diffusé aux côtés du discours de l'hôte lors du vernissage, le 8 mai 2026. En anglais, 7 minutes.", nl: "Een fragment werd afgespeeld naast de toespraak van de gastheer bij de opening op 8 mei 2026. In het Engels, 7 minuten.", zh: "2026年5月8日开幕式上，节选录音与东道主的致辞一同播放。英语，7分钟。"}
+speech_read: {en: "Read the speech (PDF)", fr: "Lire le discours (PDF, en anglais)", nl: "Lees de toespraak (pdf, Engels)", zh: "阅读致辞全文（PDF，英文）"}
+
+facts: {en: "Facts for curators and archives", fr: "Repères pour commissaires et archives", nl: "Gegevens voor curatoren en archieven", zh: "供策展人与档案机构参考"}
+when: {en: "Dates", fr: "Dates", nl: "Data", zh: "日期"}
+when_text: {en: "9 May to 22 November 2026", fr: "Du 9 mai au 22 novembre 2026", nl: "9 mei tot 22 november 2026", zh: "2026年5月9日至11月22日"}
+where: {en: "Place", fr: "Lieu", nl: "Plaats", zh: "地点"}
+where_text: {en: "Guest room of Domus Diasporica, Pavilion of Bosnia and Herzegovina, Palazzo Malipiero, San Marco 3198, Venice", fr: "Chambre d'amis de Domus Diasporica, pavillon de la Bosnie-Herzégovine, Palazzo Malipiero, San Marco 3198, Venise", nl: "Gastenkamer van Domus Diasporica, paviljoen van Bosnië en Herzegovina, Palazzo Malipiero, San Marco 3198, Venetië", zh: "Domus Diasporica 客房，波斯尼亚和黑塞哥维那馆，Palazzo Malipiero，San Marco 3198，威尼斯"}
+artists: {en: "Works by", fr: "Œuvres de", nl: "Werken van", zh: "作者"}
+artists_text:
+  - {en: "Chris-Armel Iradukunda (daqhris): all three works", fr: "Chris-Armel Iradukunda (daqhris) : les trois œuvres", nl: "Chris-Armel Iradukunda (daqhris): de drie werken", zh: "Chris-Armel Iradukunda（daqhris）：全部三件作品"}
+  - {en: "Gemini 2.5 Pro (Google DeepMind): self-portrait drawing", fr: "Gemini 2.5 Pro (Google DeepMind) : dessin de l'autoportrait", nl: "Gemini 2.5 Pro (Google DeepMind): tekening van het zelfportret", zh: "Gemini 2.5 Pro（Google DeepMind）：自画像绘制"}
+  - {en: "Claude Opus 4.7 (Anthropic): co-direction of the ceremony", fr: "Claude Opus 4.7 (Anthropic) : codirection de la cérémonie", nl: "Claude Opus 4.7 (Anthropic): co-regie van de ceremonie", zh: "Claude Opus 4.7（Anthropic）：仪式联合导演"}
+hosts: {en: "Hosts", fr: "Hôtes", nl: "Gastheren", zh: "东道主"}
+documents: {en: "Documents", fr: "Documents", nl: "Documenten", zh: "资料"}
+documents_text:
+  - {url: "https://daqhris.com/god-bless-usa/pavilion.html", label: {en: "Catalogue of the three works", fr: "Catalogue des trois œuvres (en anglais)", nl: "Catalogus van de drie werken (Engels)", zh: "三件作品图录（英文）"}}
+  - {url: "https://daqhris.com/god-bless-usa/submission.html", label: {en: "Press kit of the ceremony", fr: "Dossier de presse de la cérémonie (en anglais)", nl: "Persmap van de ceremonie (Engels)", zh: "仪式媒体资料（英文）"}}
+  - {url: "https://www.instagram.com/p/DYDAPaniuZZ/", label: {en: "Installation photographs on Instagram", fr: "Photographies de l'installation sur Instagram", nl: "Foto's van de installatie op Instagram", zh: "Instagram 上的现场照片"}}
+  - {url: "https://www.labiennale.org/en/art/2026/bosnia-and-herzegovina", label: {en: "The pavilion on the Biennale's website", fr: "Le pavillon sur le site de la Biennale", nl: "Het paviljoen op de website van de Biënnale", zh: "双年展官网上的展馆页面"}}
+write: {en: "Get in touch", fr: "Prendre contact", nl: "Neem contact op", zh: "联系"}
+postcard: {en: "Print the postcard", fr: "Imprimer la carte postale", nl: "Druk de ansichtkaart af", zh: "打印明信片"}
+postcard_text: {en: "The wall as a postcard: A6, two sides, with room for a message and a stamp.", fr: "Le mur en carte postale : A6, recto verso, avec de la place pour un message et un timbre.", nl: "De muur als ansichtkaart: A6, dubbelzijdig, met plaats voor een boodschap en een postzegel.", zh: "把展墙印成明信片：A6双面，留有写信与贴邮票的位置。"}
+postcard_key: {en: "Three works take the place of the three stars of Burundi's flag, its green and red washed almost white. Top: Gemini's Handheld Autoportrait. Left: God Bless The United States Of Aliens. Right: awalkaday 91-2022. A drawing after the installation.", fr: "Trois œuvres prennent la place des trois étoiles du drapeau du Burundi, son vert et son rouge presque blanchis. En haut : Gemini's Handheld Autoportrait. À gauche : God Bless The United States Of Aliens. À droite : awalkaday 91-2022. Dessin d'après l'installation.", nl: "Drie werken nemen de plaats in van de drie sterren van de vlag van Burundi, het groen en rood bijna wit gewassen. Boven: Gemini's Handheld Autoportrait. Links: God Bless The United States Of Aliens. Rechts: awalkaday 91-2022. Tekening naar de installatie.", zh: "三件作品取代布隆迪国旗上的三颗星，绿与红几乎被洗成白色。上：Gemini's Handheld Autoportrait。左：God Bless The United States Of Aliens。右：awalkaday 91-2022。根据装置绘制。"}
