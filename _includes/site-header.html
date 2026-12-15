@@ -1,0 +1,16 @@
+<a class="skip" href="#content">{{ site.data.i18n.skip[lang] }}</a>
+<header class="site-header">
+  {% for l in site.data.i18n.languages %}{% if l.code == lang %}<a class="home" href="{{ l.url }}" translate="no">daqhris</a>{% endif %}{% endfor %}
+  <nav aria-label="{{ site.data.i18n.menu[lang] }}">
+    <ul class="menu">
+      <li><a href="/about">{{ site.data.i18n.about[lang] }}</a></li>
+      <li><a href="https://collect.awalkaday.art/">{{ site.data.i18n.shop[lang] }}</a></li>
+      <li><a href="/contact/">{{ site.data.i18n.contact[lang] }}</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="{{ site.data.i18n.choose_language[lang] }}">
+    <ul class="menu languages">
+      {% for l in site.data.i18n.languages %}<li><a href="{{ l.url }}" lang="{{ l.code }}" hreflang="{{ l.code }}" aria-label="{{ l.name }}"{% if l.code == lang %} aria-current="true"{% endif %}>{{ l.label }}</a></li>
+      {% endfor %}</ul>
+  </nav>
+</header>

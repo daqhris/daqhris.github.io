@@ -1,0 +1,18 @@
+# Interface words shared by every page. Use: {{ site.data.i18n.about[lang] }}
+languages:
+  - {code: en, label: EN, name: English, url: "/"}
+  - {code: fr, label: FR, name: Français, url: "/index/fr"}
+  - {code: nl, label: NL, name: Nederlands, url: "/index/nl"}
+  - {code: zh, label: 中文, name: 中文, url: "/index/zh"}
+skip: {en: "Skip to the content", fr: "Aller au contenu", nl: "Naar de inhoud", zh: "跳到正文"}
+menu: {en: "Main menu", fr: "Menu principal", nl: "Hoofdmenu", zh: "主菜单"}
+choose_language: {en: "Language", fr: "Langue", nl: "Taal", zh: "语言"}
+home: {en: "Home", fr: "Accueil", nl: "Startpagina", zh: "首页"}
+about: {en: "About", fr: "À propos", nl: "Over", zh: "关于"}
+shop: {en: "Shop", fr: "Boutique", nl: "Winkel", zh: "商店"}
+contact: {en: "Contact", fr: "Contact", nl: "Contact", zh: "联系"}
+elsewhere: {en: "Elsewhere", fr: "Ailleurs", nl: "Elders", zh: "其他平台"}
+source: {en: "Source code", fr: "Code source", nl: "Broncode", zh: "源代码"}
+terms: {en: "Terms and privacy", fr: "Conditions et vie privée", nl: "Voorwaarden en privacy", zh: "条款与隐私"}
+machines: {en: "For machines", fr: "Pour les machines", nl: "Voor machines", zh: "供机器阅读"}
+place: {en: "Brussels, Belgium", fr: "Bruxelles, Belgique", nl: "Brussel, België", zh: "比利时布鲁塞尔"}
