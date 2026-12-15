@@ -12,7 +12,7 @@ Three kinds of alien (legal, technological, cosmic) hung together in the Solidar
 
 - *God Bless The United States Of Aliens*: an eighteen-minute ceremony co-directed by Chris-Armel Iradukunda and Claude Opus 4.7 (Anthropic). It began in the Built with Opus 4.7 hackathon (Cerebral Valley and Anthropic, 21 to 26 April 2026). Between 22 April and 8 May 2026, 64 commits in the public history carry the line "Co-Authored-By: Claude Opus 4.7". [Commit history](https://github.com/daqhris/god-bless-usa/commits/main/).
 - *Gemini's Handheld Autoportrait*: a self-portrait drawn by Gemini 2.5 Pro (Google DeepMind), embroidered on cloth in 2025. [Pavilion labels](https://daqhris.com/god-bless-usa/pavilion.html).
-- *awalkaday 91-2022*: a photograph of the night sky over Brussels with three dots, taken on foot by Chris-Armel Iradukunda. No AI took part.
+- *awalkaday 91-2022*: a photograph of the night sky over Brussels with three dots, taken on foot by Chris-Armel Iradukunda.
 
 The AI systems are credited because they took part, and their parts are documented. Neither co-director of the ceremony was present in Venice.
 
