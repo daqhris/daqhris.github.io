@@ -214,7 +214,8 @@
     fr: "Un prototype de théâtre avec des cyclistes, un costume relais et une assistante IA, créé lors de Constellations 2025 du CIFAS."
     nl: "Een theaterprototype met fietsers, een estafettekostuum en een AI-assistent, gemaakt tijdens CIFAS Constellations 2025."
     zh: "一个戏剧原型：骑行者、接力服装与人工智能助手，创作于 CIFAS Constellations 2025。"
-  image: {file: "/image/works/doublement-aliene.webp", width: 1200, height: 900, alt: {en: "A bicycle fixed on a wooden stand inside a chalk rectangle on a stage floor", fr: "Un vélo fixé sur un support en bois dans un rectangle de craie sur une scène", nl: "Een fiets op een houten standaard in een krijtrechthoek op een podiumvloer", zh: "舞台地板上，粉笔方框内固定在木架上的自行车"}, credit: "Doublement Aliéné", permission: own}
+  # Photographer named by daqhris as likely; confirm with her, then set permission to granted.
+  image: {file: "/image/works/doublement-aliene.webp", width: 1200, height: 900, alt: {en: "A bicycle fixed on a wooden stand inside a chalk rectangle on a stage floor", fr: "Un vélo fixé sur un support en bois dans un rectangle de craie sur une scène", nl: "Een fiets op een houten standaard in een krijtrechthoek op een podiumvloer", zh: "舞台地板上，粉笔方框内固定在木架上的自行车"}, credit: "Anna Rispoli", permission: own}
   links:
     - {label: {en: "See the prototype", fr: "Voir le prototype", nl: "Bekijk het prototype", zh: "查看原型"}, url: "https://doublement-aliene.daqhris.com"}
   credits: ["CIFAS, Constellations 2025"]
