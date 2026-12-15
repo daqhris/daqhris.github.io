@@ -26,8 +26,7 @@ body{margin:0;background:var(--wall);color:var(--ink);font-family:var(--sans);li
 img{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,ul,figure{margin:0}
 ul{padding:0;list-style:none}
-h1,h2,h3{text-wrap:balance;hyphens:auto}
-h1{hyphens:manual}
+h1,h2,h3{text-wrap:balance}
 a{color:inherit;text-underline-offset:.2em}
 a:hover{text-decoration-thickness:.15em}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
@@ -88,7 +87,7 @@ h3{font-size:1.2rem;font-weight:600;line-height:1.25}
 .title,.role{font-weight:600}
 .say{font-family:var(--serif);font-size:1.18rem;line-height:1.45;text-wrap:pretty}
 .about{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:flex-start}
-.about>div:first-child{flex:1 1 9rem;min-width:0;hyphens:auto;display:grid;gap:.35rem}
+.about>div:first-child{flex:1 1 9rem;min-width:0;display:grid;gap:.35rem}
 .card .frame.second{flex:none;width:8.5rem;margin:0}
 .frame.dark img{background:#0a0908}
 .frame.left img{object-position:0 50%}
