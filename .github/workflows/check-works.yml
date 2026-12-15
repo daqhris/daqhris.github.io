@@ -1,0 +1,15 @@
+name: Check works data
+on:
+  push:
+    paths: ["_data/**", ".github/scripts/check_works.py", ".github/workflows/check-works.yml"]
+  pull_request:
+    paths: ["_data/**", ".github/scripts/check_works.py", ".github/workflows/check-works.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyyaml
+      - run: python3 .github/scripts/check_works.py
