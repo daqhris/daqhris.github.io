@@ -1,0 +1,35 @@
+# Texts of the About page and the Works page.
+bio:
+  - en: "Chris-Armel Iradukunda, known online as daqhris, is an artist and developer born in Burundi in 1992 and based in Brussels. He studied computer engineering in China, where he also acted in films. He has since crossed Belgium on foot with a camera, written stories and a book, made theatre and sound, and built open-source websites."
+    fr: "Chris-Armel Iradukunda, alias daqhris en ligne, est un artiste et développeur né au Burundi en 1992 et établi à Bruxelles. Il a étudié le génie informatique en Chine, où il a aussi joué dans des films. Depuis, il a traversé la Belgique à pied avec un appareil photo, écrit des récits et un livre, créé du théâtre et du son, et construit des sites open source."
+    nl: "Chris-Armel Iradukunda, online bekend als daqhris, is een kunstenaar en ontwikkelaar, geboren in Burundi in 1992 en gevestigd in Brussel. Hij studeerde computertechniek in China, waar hij ook in films speelde. Sindsdien trok hij te voet met een camera door België, schreef hij verhalen en een boek, maakte hij theater en geluid, en bouwde hij opensourcewebsites."
+    zh: "Chris-Armel Iradukunda，网名 daqhris，艺术家、开发者，1992年生于布隆迪，现居布鲁塞尔。他曾在中国学习计算机工程，并参演电影。此后，他带着相机徒步走遍比利时，写下短篇小说和一本书，创作戏剧与声音作品，并搭建开源网站。"
+  - en: "In 2026 his Solidarity Burundi Pavilion was a guest of the Pavilion of Bosnia and Herzegovina at the 61st Venice Biennale. One of its three works was co-directed with an AI, Claude Opus 4.7."
+    fr: "En 2026, son Solidarity Burundi Pavilion a été l'invité du pavillon de la Bosnie-Herzégovine à la 61e Biennale de Venise. L'une de ses trois œuvres a été codirigée avec une IA, Claude Opus 4.7."
+    nl: "In 2026 was zijn Solidarity Burundi Pavilion te gast in het paviljoen van Bosnië en Herzegovina op de 61e Biënnale van Venetië. Een van de drie werken ontstond in co-regie met een AI, Claude Opus 4.7."
+    zh: "2026年，他的布隆迪团结馆受邀在第61届威尼斯双年展波斯尼亚和黑塞哥维那馆展出。三件作品之一由他与人工智能 Claude Opus 4.7 联合导演。"
+sections: {en: "On this page", fr: "Sur cette page", nl: "Op deze pagina", zh: "本页内容"}
+photo: {en: "Still from The Original Karina Beumer", fr: "Image extraite de The Original Karina Beumer", nl: "Beeld uit The Original Karina Beumer", zh: "《The Original Karina Beumer》剧照"}
+work: {en: "Work", fr: "Parcours", nl: "Werk", zh: "经历"}
+shown: {en: "Exhibitions, performances, hackathons", fr: "Expositions, performances, hackathons", nl: "Tentoonstellingen, performances, hackathons", zh: "展览、演出、黑客松"}
+stage: {en: "Residencies, stage and screen", fr: "Résidences, scène et écran", nl: "Residenties, podium en scherm", zh: "驻留、舞台与银幕"}
+code: {en: "Code, publishing and research", fr: "Code, édition et recherche", nl: "Code, publicaties en onderzoek", zh: "代码、出版与研究"}
+jobs: {en: "Other jobs in Belgium", fr: "Autres métiers en Belgique", nl: "Andere jobs in België", zh: "在比利时的其他工作"}
+education: {en: "Training", fr: "Formation", nl: "Opleiding", zh: "学习"}
+social: {en: "Community", fr: "Engagement", nl: "Engagement", zh: "社会参与"}
+skills: {en: "Languages and skills", fr: "Langues et compétences", nl: "Talen en vaardigheden", zh: "语言与技能"}
+print: {en: "Print or save as PDF", fr: "Imprimer ou enregistrer en PDF", nl: "Afdrukken of opslaan als pdf", zh: "打印或保存为PDF"}
+see_works: {en: "See all the works", fr: "Voir toutes les œuvres", nl: "Bekijk alle werken", zh: "查看全部作品"}
+works_intro: {en: "Every work in one place, with its credits. Print this page to carry the dossier with you.", fr: "Toutes les œuvres en un seul endroit, avec leurs crédits. Imprimez cette page pour emporter le dossier.", nl: "Alle werken op één plek, met hun credits. Druk deze pagina af om het dossier mee te nemen.", zh: "全部作品与署名汇于一处。打印本页，即可随身携带作品集。"}
+voices:
+  image: {en: "Image and installation", fr: "Image et installation", nl: "Beeld en installatie", zh: "图像与装置"}
+  stage: {en: "Stage and screen", fr: "Scène et écran", nl: "Podium en scherm", zh: "舞台与银幕"}
+  sound: {en: "Sound", fr: "Son", nl: "Geluid", zh: "声音"}
+  text: {en: "Text", fr: "Texte", nl: "Tekst", zh: "文字"}
+  code: {en: "Code", fr: "Code", nl: "Code", zh: "代码"}
+with: {en: "With", fr: "Avec", nl: "Met", zh: "合作者"}
+with_ai: {en: "With AI", fr: "Avec des IA", nl: "Met AI", zh: "人工智能参与"}
+picture: {en: "Picture", fr: "Image", nl: "Beeld", zh: "图片"}
+status:
+  ongoing: {en: "Ongoing", fr: "En cours", nl: "Lopend", zh: "进行中"}
+  draft: {en: "In progress", fr: "En cours d'écriture", nl: "In wording", zh: "创作中"}

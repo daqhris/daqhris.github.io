@@ -1,8 +1,10 @@
+{%- assign nav = site.data.i18n.pages -%}
 <footer class="site-footer">
   <div class="inside">
     <ul class="menu">
-      <li><a href="/contact/">{{ site.data.i18n.contact[lang] }}</a></li>
-      <li><a href="/about">{{ site.data.i18n.about[lang] }}</a></li>
+      <li><a href="{{ nav.works[lang] }}">{{ site.data.i18n.works[lang] }}</a></li>
+      <li><a href="{{ nav.contact[lang] }}">{{ site.data.i18n.contact[lang] }}</a></li>
+      <li><a href="{{ nav.about[lang] }}">{{ site.data.i18n.about[lang] }}</a></li>
       <li><a href="https://github.com/daqhris/daqhris.github.io">{{ site.data.i18n.source[lang] }}</a></li>
       <li><a href="/llms.txt">{{ site.data.i18n.machines[lang] }}</a></li>
       <li><a href="/legal">{{ site.data.i18n.terms[lang] }}</a></li>

@@ -1,0 +1,41 @@
+{%- assign lang = page.lang -%}
+{%- assign t = site.data.about -%}
+{%- assign cv = site.data.cv -%}
+{%- assign film = site.data.works | where: "id", "the-original-karina-beumer" | first -%}
+<section class="room entrance" id="profile">
+  <div class="pair portrait">
+    <div class="stack">
+      <h1 translate="no">Chris-Armel Iradukunda</h1>
+      {% for b in t.bio %}<p class="lead">{{ b[lang] }}</p>
+      {% endfor %}
+      <p class="buttons"><a class="button main" href="{{ site.data.i18n.pages.works[lang] }}">{{ t.see_works[lang] }}</a><button class="button" type="button" data-print hidden>{{ t.print[lang] }}</button></p>
+    </div>
+    <figure>{% include picture.html image=film.image class="wide" sizes="(min-width: 60rem) 40rem, 92vw" eager=true %}<figcaption class="small">{{ t.photo[lang] }}. © {{ film.image.credit }}</figcaption></figure>
+  </div>
+  <nav aria-label="{{ t.sections[lang] }}">
+    <ul class="menu jump">
+      <li><a href="#work">{{ t.work[lang] }}</a></li>
+      <li><a href="#education">{{ t.education[lang] }}</a></li>
+      <li><a href="#social">{{ t.social[lang] }}</a></li>
+      <li><a href="#skills">{{ t.skills[lang] }}</a></li>
+    </ul>
+  </nav>
+</section>
+<section class="room pink cv" id="work">
+  <h2>{{ t.work[lang] }}</h2>
+  <div class="cv-part"><h3>{{ t.shown[lang] }}</h3><ul class="dated">{% for y in site.data.record %}{% include entries.html list=y.entries %}{% endfor %}</ul></div>
+  <div class="cv-part"><h3>{{ t.stage[lang] }}</h3><ul class="dated">{% include entries.html list=cv.stage %}</ul></div>
+  <div class="cv-part"><h3>{{ t.code[lang] }}</h3><ul class="dated">{% include entries.html list=cv.code %}</ul></div>
+  <div class="cv-part"><h3>{{ t.jobs[lang] }}</h3><ul class="dated">{% include entries.html list=cv.jobs %}</ul></div>
+</section>
+<section class="room cv" id="education">
+  <div class="cv-part"><h2>{{ t.education[lang] }}</h2><ul class="dated">{% include entries.html list=cv.training %}</ul></div>
+</section>
+<section class="room sage cv" id="social">
+  <div class="cv-part"><h2>{{ t.social[lang] }}</h2><ul class="dated">{% include entries.html list=cv.social %}</ul></div>
+</section>
+<section class="room cv" id="skills">
+  <div class="cv-part"><h2>{{ t.skills[lang] }}</h2>
+  <dl class="facts">{% for s in cv.skills %}<div><dt>{{ s.name[lang] }}</dt><dd>{% if s.what.en %}{{ s.what[lang] }}{% else %}{{ s.what }}{% endif %}</dd></div>
+  {% endfor %}</dl></div>
+</section>

@@ -10,17 +10,17 @@
   <priority>1.00</priority>
 </url>
 <url>
-  <loc>https://daqhris.com/index/zh.html</loc>
+  <loc>https://daqhris.com/index/zh</loc>
       <changefreq>hourly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://daqhris.com/index/fr.html</loc>
+  <loc>https://daqhris.com/index/fr</loc>
       <changefreq>hourly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://daqhris.com/index/nl.html</loc>
+  <loc>https://daqhris.com/index/nl</loc>
       <changefreq>hourly</changefreq>
   <priority>0.80</priority>
 </url>
@@ -120,8 +120,58 @@
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://daqhris.com/legal.html</loc>
+  <loc>https://daqhris.com/legal</loc>
       <changefreq>monthly</changefreq>
   <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/works</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/fr/about</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/nl/about</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/zh/about</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/fr/works</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/nl/works</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/zh/works</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/fr/contact</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/nl/contact</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://daqhris.com/zh/contact</loc>
+      <changefreq>monthly</changefreq>
+  <priority>0.80</priority>
 </url>
 </urlset>

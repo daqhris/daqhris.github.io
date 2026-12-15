@@ -1,4 +1,6 @@
 {%- assign lang = page.lang | default: "en" -%}
+{%- assign key = page.key | default: "home" -%}
+{%- assign addresses = site.data.i18n.pages[key] -%}
 <!DOCTYPE html>
 <html lang="{{ lang }}" data-template="wall">
 <head>
@@ -14,8 +16,8 @@
 <meta name="theme-color" content="#161614" media="(prefers-color-scheme: dark)">
 {% if page.canonical %}<link rel="canonical" href="https://daqhris.com{{ page.canonical }}">
 <meta property="og:url" content="https://daqhris.com{{ page.canonical }}">
-{% endif %}{% if page.translated %}<link rel="alternate" hreflang="x-default" href="https://daqhris.com/">
-{% for l in site.data.i18n.languages %}<link rel="alternate" hreflang="{{ l.code }}" href="https://daqhris.com{{ l.url }}">
+{% endif %}{% if page.translated %}<link rel="alternate" hreflang="x-default" href="https://daqhris.com{{ addresses.en }}">
+{% for l in site.data.i18n.languages %}<link rel="alternate" hreflang="{{ l.code }}" href="https://daqhris.com{{ addresses[l.code] }}">
 {% endfor %}{% endif %}<meta property="og:type" content="website">
 <meta property="og:title" content="{{ page.title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">

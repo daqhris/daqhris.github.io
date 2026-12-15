@@ -1,0 +1,36 @@
+{%- assign lang = page.lang -%}
+{%- assign t = site.data.about -%}
+{%- assign i = site.data.i18n -%}
+{%- assign voices = "image,stage,sound,text,code" | split: "," -%}
+<section class="room entrance">
+  <h1><span class="print-only" translate="no">Chris-Armel Iradukunda</span> {{ i.works[lang] }}</h1>
+  <p class="lead print-only">{{ t.bio[0][lang] }} {{ t.bio[1][lang] }}</p>
+  <p class="small print-only">https://daqhris.com, media@daqhris.com</p>
+  <p class="lead no-print">{{ t.works_intro[lang] }}</p>
+  <p class="buttons no-print"><button class="button main" type="button" data-print hidden>{{ t.print[lang] }}</button></p>
+  <nav class="no-print" aria-label="{{ t.sections[lang] }}">
+    <ul class="menu jump">{% for v in voices %}<li><a href="#{{ v }}">{{ t.voices[v][lang] }}</a></li>{% endfor %}</ul>
+  </nav>
+</section>
+{% for v in voices %}
+<section class="room{% cycle ' pink', '', ' sage', '', ' green' %}" id="{{ v }}">
+  <h2>{{ t.voices[v][lang] }}</h2>
+  {% for w in site.data.works %}{% if w.voice == v %}{% assign image = w.image %}
+  <article class="work" id="{{ w.id }}">
+    <div class="work-text">
+      <h3 translate="no"><a href="#{{ w.id }}">{{ w.title }}</a></h3>
+      <p class="role">{{ w.role[lang] }}</p>
+      <p class="small">{{ w.period }}{% if t.status[w.status] %} ({{ t.status[w.status][lang] }}){% endif %}. {% if w.place.en %}{{ w.place[lang] }}{% else %}{{ w.place }}{% endif %}</p>
+      <p class="say">{{ w.summary[lang] }}</p>
+      {% if w.credits.size > 0 or w.machines %}<dl class="facts">
+        {% if w.credits.size > 0 %}<div><dt>{{ t.with[lang] }}</dt><dd><ul>{% for c in w.credits %}<li>{% if c.en %}{{ c[lang] }}{% else %}{{ c }}{% endif %}</li>{% endfor %}</ul></dd></div>{% endif %}
+        {% if w.machines %}<div><dt>{{ t.with_ai[lang] }}</dt><dd><ul>{% for m in w.machines %}<li><a href="{{ m.evidence }}">{{ m.name }}</a> ({{ m.maker }}): {{ m.role[lang] }}</li>{% endfor %}</ul></dd></div>{% endif %}
+      </dl>{% endif %}
+      <p class="buttons">{% for l in w.links %}<a class="button" href="{{ l.url }}">{{ l.label[lang] }}</a>{% endfor %}</p>
+      <p class="small print-only">{{ w.links[0].url }}</p>
+    </div>
+    {% if image.file and image.file != "" %}<figure>{% include picture.html image=image sizes="(min-width: 60rem) 34rem, 92vw" %}{% if image.credit != "Chris-Armel Iradukunda" %}<figcaption class="small">© {{ image.credit }}</figcaption>{% endif %}</figure>{% endif %}
+  </article>
+  {% endif %}{% endfor %}
+</section>
+{% endfor %}

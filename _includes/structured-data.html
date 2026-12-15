@@ -26,7 +26,7 @@
       {% if w.parts %}"hasPart": [{% for p in w.parts %}{"@id": "https://daqhris.com/#{{ p }}"}{% unless forloop.last %}, {% endunless %}{% endfor %}],
       {% endif %}"contributor": [
         {"@type": "Role", "roleName": {{ w.role.en | jsonify }}, "contributor": {"@id": "https://daqhris.com/#person"}}{% for m in w.machines %},
-        {"@type": "Role", "roleName": {{ m.role | jsonify }}, "url": {{ m.evidence | jsonify }}, "contributor": {"@type": "SoftwareApplication", "name": {{ m.name | jsonify }}, "applicationCategory": "AI system", "creator": {"@type": "Organization", "name": {{ m.maker | jsonify }}}}}{% endfor %}
+        {"@type": "Role", "roleName": {{ m.role.en | jsonify }}, "url": {{ m.evidence | jsonify }}, "contributor": {"@type": "SoftwareApplication", "name": {{ m.name | jsonify }}, "applicationCategory": "AI system", "creator": {"@type": "Organization", "name": {{ m.maker | jsonify }}}}}{% endfor %}
       ]
     }{% endfor %}
   ]

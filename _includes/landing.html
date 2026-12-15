@@ -131,7 +131,7 @@
       {% endfor %}</ul></details>
     {% endfor %}
   </div>
-  <p class="buttons"><a class="button" href="/about#work">{{ t.full_record[lang] }}</a></p>
+  <p class="buttons"><a class="button main" href="{{ site.data.i18n.pages.about[lang] }}#work">{{ t.full_record[lang] }}</a><a class="button" href="{{ site.data.i18n.pages.works[lang] }}">{{ site.data.about.see_works[lang] }}</a></p>
 </section>
 
 <dialog id="wall" aria-label="{{ t.wall_name[lang] }}">
