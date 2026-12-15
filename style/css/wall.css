@@ -185,6 +185,32 @@ details li{padding:.35rem 0;border:0}
   @page{size:A4;margin:12mm 14mm}
 }
 
+/* Venice Biennale */
+.postcard{display:none}
+.venice-grid{display:grid;gap:clamp(2rem,4vw,3.5rem);align-items:center}
+.venice-grid>*{min-width:0}
+.venice-grid figure{display:grid;gap:.75rem}
+.venice-grid h1{font-size:clamp(2.35rem,5.2vw,4.4rem)}
+.wall-drawing{background:#fff;box-shadow:var(--shadow)}
+.wall-svg{display:block;width:100%;height:auto}
+.wall-frame{transform-box:fill-box;transform-origin:center;transition:transform .18s}
+.wall-frame:hover,.wall-frame:focus-visible{transform:scale(1.05)}
+.wall-frame:focus-visible{outline:none}
+.wall-frame:focus-visible .f-edge{stroke:#1d62c4;stroke-width:5}
+@media (prefers-reduced-motion:reduce){.wall-frame{transition:none}}
+.w-red{fill:#f7ecec}.w-green{fill:#ecf6ee}.w-white{fill:#fff}
+.f-shadow{fill:#000;opacity:.12}.f-edge{fill:#1c1c1c;stroke:#1c1c1c;stroke-width:1}.f-mat{fill:#e9e6df}
+.f-khaki{fill:#8f8a5e}.f-thread{fill:#efe6c4}.f-bulletin{fill:#1d1c24}.f-qr{fill:#f4f1e8}.f-night{fill:#0b0b0d}.f-star{fill:#f2f2f2}
+.work .loupe{width:38%;right:3.2rem;bottom:3.2rem}
+@media (max-width:40rem){.work .loupe{right:1.6rem;bottom:1.6rem}}
+.minds h2{font-size:clamp(1.9rem,3.6vw,3rem)}
+.quote{margin:0;font-family:var(--serif);font-size:clamp(1.35rem,2.5vw,2.1rem);line-height:1.45;text-wrap:balance}
+.links li+li{margin-top:.35rem}
+.facts+.buttons{margin-top:.5rem}
+.postcard-offer{border-top:2px solid;padding-top:1.5rem;gap:1rem;width:100%}
+.postcard-offer[hidden]{display:none}
+@media (min-width:60rem){.venice-grid{grid-template-columns:1fr 1.7fr}}
+
 /* Full-screen wall */
 #wall{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:clamp(1.25rem,4vw,5rem);background:var(--sage);color:var(--ink);overflow:auto}
 #wall[open]{display:grid;gap:clamp(1.25rem,4vw,4.5rem);align-items:center}

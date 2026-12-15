@@ -105,7 +105,7 @@ if __name__ == "__main__":
     with open(os.path.join(ROOT, "_data", "works.yml"), encoding="utf-8") as f:
         data = yaml.safe_load(f)
     problems = check(data)
-    for name in ("about", "contact", "cv", "i18n", "landing", "record"):
+    for name in ("about", "contact", "cv", "i18n", "landing", "record", "venice"):
         with open(os.path.join(ROOT, "_data", name + ".yml"), encoding="utf-8") as f:
             problems += check_texts(yaml.safe_load(f), name)
     for p in problems:

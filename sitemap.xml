@@ -5,12 +5,11 @@ permalink: /sitemap.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {%- assign languages = site.data.i18n.languages -%}
-{%- assign keys = "home,works,about,contact" | split: "," -%}
+{%- assign keys = "home,works,about,venice,contact" | split: "," -%}
 {%- for key in keys -%}{%- assign addresses = site.data.i18n.pages[key] -%}{%- for l in languages %}
 <url><loc>https://daqhris.com{{ addresses[l.code] }}</loc>
 {%- for other in languages %}<xhtml:link rel="alternate" hreflang="{{ other.code }}" href="https://daqhris.com{{ addresses[other.code] }}"/>{% endfor %}<xhtml:link rel="alternate" hreflang="x-default" href="https://daqhris.com{{ addresses.en }}"/></url>
 {%- endfor -%}{%- endfor %}
-<url><loc>https://daqhris.com/venice-biennale</loc></url>
 <url><loc>https://daqhris.com/god-bless-usa/</loc></url>
 <url><loc>https://daqhris.com/god-bless-usa/pavilion.html</loc></url>
 <url><loc>https://daqhris.com/god-bless-usa/preview.html</loc></url>

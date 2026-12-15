@@ -1,6 +1,7 @@
 {%- assign lang = page.lang -%}
 {%- assign t = site.data.about -%}
 {%- assign i = site.data.i18n -%}
+{%- capture venice -%}https://daqhris.com{{ site.data.i18n.pages.venice[lang] }}{%- endcapture -%}
 {%- assign voices = "image,stage,sound,text,code" | split: "," -%}
 <section class="room entrance">
   <h1><span class="print-only" translate="no">Chris-Armel Iradukunda</span> {{ i.works[lang] }}</h1>
@@ -26,8 +27,8 @@
         {% if w.credits.size > 0 %}<div><dt>{{ t.with[lang] }}</dt><dd><ul>{% for c in w.credits %}<li>{% if c.en %}{{ c[lang] }}{% else %}{{ c }}{% endif %}</li>{% endfor %}</ul></dd></div>{% endif %}
         {% if w.machines %}<div><dt>{{ t.with_ai[lang] }}</dt><dd><ul>{% for m in w.machines %}<li><a href="{{ m.evidence }}">{{ m.name }}</a> ({{ m.maker }}): {{ m.role[lang] }}</li>{% endfor %}</ul></dd></div>{% endif %}
       </dl>{% endif %}
-      <p class="buttons">{% for l in w.links %}<a class="button" href="{{ l.url }}">{{ l.label[lang] }}</a>{% endfor %}</p>
-      <p class="small print-only">{{ w.links[0].url }}</p>
+      <p class="buttons">{% for l in w.links %}<a class="button" href="{{ l.url | replace: 'https://daqhris.com/venice-biennale', venice }}">{{ l.label[lang] }}</a>{% endfor %}</p>
+      <p class="small print-only">{{ w.links[0].url | replace: 'https://daqhris.com/venice-biennale', venice }}</p>
     </div>
     {% if image.file and image.file != "" %}<figure>{% include picture.html image=image sizes="(min-width: 60rem) 34rem, 92vw" %}{% if image.credit != "Chris-Armel Iradukunda" %}<figcaption class="small">© {{ image.credit }}</figcaption>{% endif %}</figure>{% endif %}
   </article>

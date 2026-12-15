@@ -1,0 +1,127 @@
+{%- assign lang = page.lang -%}
+{%- assign t = site.data.venice -%}
+{%- assign h = site.data.landing -%}
+{%- for w in site.data.works -%}
+{%- case w.id -%}
+{%- when "solidarity-burundi-pavilion" -%}{%- assign pavilion = w -%}
+{%- when "god-bless-usa" -%}{%- assign gbu = w -%}
+{%- when "geminis-handheld-autoportrait" -%}{%- assign textile = w -%}
+{%- when "awalkaday" -%}{%- assign photos = w -%}
+{%- endcase -%}
+{%- endfor -%}
+{%- assign sky = photos.gallery | where: "id", "sky" | first -%}
+{%- assign loupe = photos.gallery | where: "id", "loupe" | first -%}
+<section class="room entrance venice">
+  <div class="venice-grid">
+    <div class="stack">
+      <p class="role">{{ t.edition[lang] }}</p>
+      <h1 translate="no">{{ t.title }}</h1>
+      <p class="lead">{{ t.closed[lang] }}</p>
+    </div>
+    <figure>
+      <div class="wall-drawing">{% include venice-wall.html %}</div>
+      <figcaption class="small">{{ t.wall_note[lang] }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="room" id="why">
+  <div class="cv-part">
+    <h2>{{ t.why[lang] }}</h2>
+    <div class="stack">{% for p in t.why_text %}<p class="lead">{{ p[lang] }}</p>{% endfor %}</div>
+  </div>
+</section>
+
+<section class="room pink" id="works">
+  <h2>{{ t.works[lang] }}</h2>
+  <article class="work" id="technological">
+    <div class="work-text">
+      <h3 class="kind">{{ h.technological[lang] }}</h3>
+      <p class="title" translate="no">{{ t.technological_title }}</p><p class="small">{{ h.technological_form[lang] }}</p>
+      <p class="say">{{ h.technological_text[lang] }}</p><p class="say">{{ t.technological_detail[lang] }}</p>
+      <p class="buttons"><a class="button" href="https://daqhris.com/OpenDesignLab-Textile/">{{ t.technological_link[lang] }}</a></p>
+    </div>
+    <figure>{% include picture.html image=textile.image sizes="(min-width: 60rem) 34rem, 92vw" %}<figcaption class="small">{{ t.technological_note[lang] }}</figcaption></figure>
+  </article>
+  <article class="work" id="legal">
+    <div class="work-text">
+      <h3 class="kind">{{ h.legal[lang] }}</h3>
+      <p class="title" translate="no">{{ t.legal_title }}</p><p class="small">{{ h.legal_form[lang] }}</p>
+      <p class="say">{{ h.legal_text[lang] }}</p><p class="say">{{ t.legal_detail[lang] }}</p>
+      <p class="buttons"><a class="button main" href="https://daqhris.com/god-bless-usa/">{{ t.legal_link[lang] }}</a><a class="button" href="https://daqhris.com/god-bless-usa/story">{{ gbu.links[2].label[lang] }}</a></p>
+    </div>
+    <figure>{% include picture.html image=gbu.image sizes="(min-width: 60rem) 34rem, 92vw" %}</figure>
+  </article>
+  <article class="work" id="cosmic">
+    <div class="work-text">
+      <h3 class="kind">{{ h.cosmic[lang] }}</h3>
+      <p class="title" translate="no">{{ t.cosmic_title }}</p><p class="small">{{ h.cosmic_form[lang] }}</p>
+      <p class="say">{{ h.cosmic_text[lang] }}</p><p class="say">{{ t.cosmic_detail[lang] }}</p>
+      <p class="buttons"><a class="button" href="https://awalkaday.art">{{ t.cosmic_link[lang] }}</a></p>
+    </div>
+    <figure class="with-loupe">{% include picture.html image=sky class="square left" sizes="(min-width: 60rem) 34rem, 92vw" %}<img class="loupe" src="{{ loupe.file }}" width="{{ loupe.width }}" height="{{ loupe.height }}" alt="{{ loupe.alt[lang] | escape }}" loading="lazy"></figure>
+  </article>
+</section>
+
+<section class="room" id="minds">
+  <div class="minds">
+    <div class="stack"><h2>{{ h.minds[lang] }}</h2><p class="lead">{{ h.minds_text[lang] }}</p></div>
+    <div class="stack">
+      <figure class="sound"><figcaption>{{ h.opening[lang] }}</figcaption>
+        <audio controls preload="none"><source src="https://daqhris.com/god-bless-usa/assets/audio/00-opening.opus.ogg" type="audio/ogg; codecs=opus"><source src="https://daqhris.com/god-bless-usa/assets/audio/00-opening.m4a" type="audio/mp4"></audio></figure>
+      <p class="buttons"><a class="button main" href="https://daqhris.com/god-bless-usa/">{{ t.legal_link[lang] }}</a><a class="button" href="{{ gbu.machines[0].evidence }}">{{ h.history[lang] }}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="room green" id="speech">
+  <div class="cv-part">
+    <h2>{{ t.speech[lang] }}</h2>
+    <div class="stack">
+      <blockquote class="quote">{{ t.speech_quote[lang] }}</blockquote>
+      <figure class="sound"><figcaption>{{ t.speech_text[lang] }}</figcaption>
+        <audio controls preload="none"><source src="https://daqhris.com/god-bless-usa/assets/audio/opening-speech.opus.ogg" type="audio/ogg; codecs=opus"><source src="https://daqhris.com/god-bless-usa/assets/audio/opening-speech.m4a" type="audio/mp4"></audio></figure>
+      <p class="buttons"><a class="button" href="https://daqhris.com/god-bless-usa/assets/pavilion/opening-speech.pdf">{{ t.speech_read[lang] }}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="room" id="facts">
+  <div class="cv-part">
+    <h2>{{ t.facts[lang] }}</h2>
+    <div class="stack">
+      <dl class="facts">
+        <div><dt>{{ t.when[lang] }}</dt><dd>{{ t.when_text[lang] }}</dd></div>
+        <div><dt>{{ t.where[lang] }}</dt><dd>{{ t.where_text[lang] }}</dd></div>
+        <div><dt>{{ t.artists[lang] }}</dt><dd><ul>{% for a in t.artists_text %}<li>{{ a[lang] }}</li>{% endfor %}</ul></dd></div>
+        <div><dt>{{ t.hosts[lang] }}</dt><dd><ul>{% for c in pavilion.credits %}<li>{{ c[lang] }}</li>{% endfor %}</ul></dd></div>
+        <div><dt>{{ t.documents[lang] }}</dt><dd><ul class="links">{% for d in t.documents_text %}<li><a href="{{ d.url }}">{{ d.label[lang] }}</a></li>{% endfor %}</ul></dd></div>
+      </dl>
+      <p class="buttons no-print"><a class="button main" href="{{ site.data.i18n.pages.contact[lang] }}">{{ t.write[lang] }}</a></p>
+      <div class="postcard-offer stack no-print" hidden><p>{{ t.postcard_text[lang] }}</p><button class="button" type="button" id="print-postcard">{{ t.postcard[lang] }}</button></div>
+    </div>
+  </div>
+</section>
+{% include venice-postcard.html %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExhibitionEvent",
+  "@id": "https://daqhris.com/venice-biennale#event",
+  "name": "Solidarity Burundi Pavilion",
+  "description": {{ pavilion.summary[lang] | jsonify }},
+  "inLanguage": {{ lang | jsonify }},
+  "url": "https://daqhris.com{{ site.data.i18n.pages.venice[lang] }}",
+  "image": "https://daqhris.com/image/burundi-venice-artpavilion-2026.png",
+  "startDate": "2026-05-09",
+  "endDate": "2026-11-22",
+  "location": {"@type": "Place", "name": "Palazzo Malipiero, Pavilion of Bosnia and Herzegovina", "address": "San Marco 3198, 30124 Venice, Italy"},
+  "superEvent": {"@type": "ExhibitionEvent", "name": "61st International Art Exhibition, La Biennale di Venezia", "alternateName": "In Minor Keys", "startDate": "2026-05-09", "endDate": "2026-11-22"},
+  "organizer": {"@type": "Person", "name": "Mladen Bundalo"},
+  "workFeatured": [
+    {"@type": "VisualArtwork", "name": "Gemini's Handheld Autoportrait", "artMedium": "Laser-cut textile, embroidery", "creator": {"@type": "Person", "@id": "https://daqhris.com/#person", "name": "Chris-Armel Iradukunda", "alternateName": "daqhris"}, "contributor": {"@type": "SoftwareApplication", "name": "Gemini 2.5 Pro", "applicationCategory": "AI system", "creator": {"@type": "Organization", "name": "Google DeepMind"}}},
+    {"@type": "CreativeWork", "name": "God Bless The United States Of Aliens", "url": "https://daqhris.com/god-bless-usa/", "creator": {"@id": "https://daqhris.com/#person"}, "contributor": {"@type": "SoftwareApplication", "name": "Claude Opus 4.7", "applicationCategory": "AI system", "creator": {"@type": "Organization", "name": "Anthropic"}}},
+    {"@type": "Photograph", "name": "awalkaday 91-2022", "creator": {"@id": "https://daqhris.com/#person"}}
+  ]
+}
+</script>

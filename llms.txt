@@ -18,7 +18,7 @@ The AI systems are credited because they took part, and their parts are document
 
 ## Shown at the Venice Biennale 2026
 
-- [Solidarity Burundi Pavilion — Venice Biennale 2026](https://daqhris.com/venice-biennale): landing page for three works shown as a guest within *Domus Diasporica*, the Bosnia and Herzegovina Pavilion, 61st International Art Exhibition — La Biennale di Venezia. Palazzo Malipiero, San Marco 3198, Venice. 9 May – 22 November 2026.
+- [Solidarity Burundi Pavilion — Venice Biennale 2026](https://daqhris.com/venice-biennale): landing page for three works shown as a guest within *Domus Diasporica*, the Bosnia and Herzegovina Pavilion, 61st International Art Exhibition — La Biennale di Venezia. Palazzo Malipiero, San Marco 3198, Venice. 9 May – 22 November 2026. Also in [French](https://daqhris.com/fr/venice-biennale), [Dutch](https://daqhris.com/nl/venice-biennale) and [Chinese](https://daqhris.com/zh/venice-biennale).
 - [God Bless The United States Of Aliens](https://daqhris.com/god-bless-usa/): an 18-minute, non-looping, AI-voiced performance for one visitor in headphones, co-directed by Chris-Armel Iradukunda and Claude Opus 4.7 (Anthropic), built during the Build with Opus 4.7 hackathon (Cerebral Valley × Anthropic, April 2026).
 - [Scene by scene](https://daqhris.com/god-bless-usa/preview.html): the same performance broken into 15 scenes, readable alongside the audio — the accessible, JavaScript-independent alternative to the single-flow player.
 - [Pavilion catalogue](https://daqhris.com/god-bless-usa/pavilion.html): the three framed works as installed — *awalkaday 91-2022* (photograph), *Gemini's Handheld Autoportrait* (embroidered textile, generated with Gemini 2.5 Pro), and the liturgical bulletin.
