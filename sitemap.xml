@@ -1,177 +1,27 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<url>
-  <loc>https://daqhris.com/</loc>
-      <changefreq>hourly</changefreq>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/index/zh</loc>
-      <changefreq>hourly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/index/fr</loc>
-      <changefreq>hourly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/index/nl</loc>
-      <changefreq>hourly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/about</loc>
-      <changefreq>hourly</changefreq>
-  <priority>1</priority>
-</url>
-<url>
-  <loc>https://mission-enrollment.daqhris.com</loc>
-      <changefreq>hourly</changefreq>
-  <priority>1</priority>
-</url>
-<url>
-  <loc>https://doublement-aliene.daqhris.com</loc>
-      <changefreq>hourly</changefreq>
-  <priority>1</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/god-bless-usa/pavilion</loc>
-      <changefreq>hourly</changefreq>
-  <priority>1</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/god-bless-usa/submission.html</loc>
-      <changefreq>hourly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/god-bless-usa/preview.html</loc>
-      <changefreq>hourly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/god-bless-usa/story</loc>
-      <changefreq>hourly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/god-bless-usa/</loc>
-      <changefreq>hourly</changefreq>
-  <priority>1</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/venice-biennale</loc>
-      <changefreq>hourly</changefreq>
-  <priority>1</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/MASP_Script_Simulation</loc>
-      <changefreq>hourly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/contact/</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/fcc-cert/</loc>
-  <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/projects/portfolio-page/clark-travel-photo.html</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/projects/tribute-page/bagaza-bio.html</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/projects/product-page/african-highlands-bananas.html</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/projects/survey-form/electric-bicycle-owners.html</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/projects/tech-documentation/btc-full-node.html</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/keys/Chris-A-Iradukunda_0x9A2B12E5.asc</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/docs/bitcoin.pdf</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/legal</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/works</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/fr/about</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/nl/about</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/zh/about</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/fr/works</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/nl/works</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/zh/works</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/fr/contact</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/nl/contact</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://daqhris.com/zh/contact</loc>
-      <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- assign languages = site.data.i18n.languages -%}
+{%- assign keys = "home,works,about,contact" | split: "," -%}
+{%- for key in keys -%}{%- assign addresses = site.data.i18n.pages[key] -%}{%- for l in languages %}
+<url><loc>https://daqhris.com{{ addresses[l.code] }}</loc>
+{%- for other in languages %}<xhtml:link rel="alternate" hreflang="{{ other.code }}" href="https://daqhris.com{{ addresses[other.code] }}"/>{% endfor %}<xhtml:link rel="alternate" hreflang="x-default" href="https://daqhris.com{{ addresses.en }}"/></url>
+{%- endfor -%}{%- endfor %}
+<url><loc>https://daqhris.com/venice-biennale</loc></url>
+<url><loc>https://daqhris.com/god-bless-usa/</loc></url>
+<url><loc>https://daqhris.com/god-bless-usa/pavilion.html</loc></url>
+<url><loc>https://daqhris.com/god-bless-usa/preview.html</loc></url>
+<url><loc>https://daqhris.com/god-bless-usa/submission.html</loc></url>
+<url><loc>https://daqhris.com/god-bless-usa/story</loc></url>
+<url><loc>https://daqhris.com/MASP_Script_Simulation</loc></url>
+<url><loc>https://daqhris.com/fcc-cert/</loc></url>
+<url><loc>https://daqhris.com/projects/portfolio-page/clark-travel-photo</loc></url>
+<url><loc>https://daqhris.com/projects/tribute-page/bagaza-bio</loc></url>
+<url><loc>https://daqhris.com/projects/product-page/african-highlands-bananas</loc></url>
+<url><loc>https://daqhris.com/projects/survey-form/electric-bicycle-owners</loc></url>
+<url><loc>https://daqhris.com/projects/tech-documentation/btc-full-node</loc></url>
+<url><loc>https://daqhris.com/legal</loc></url>
 </urlset>

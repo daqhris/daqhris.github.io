@@ -3,7 +3,7 @@ lead: {en: "I am not for hire at the moment, and I cannot promise a reply to eve
 press: {en: "Exhibitions, screenings, press", fr: "Expositions, projections, presse", nl: "Tentoonstellingen, vertoningen, pers", zh: "展览、放映、媒体"}
 press_text: {en: "Email is read, sometimes slowly.", fr: "Les e-mails sont lus, parfois lentement.", nl: "E-mails worden gelezen, soms traag.", zh: "邮件会阅读，但有时较慢。"}
 chat: {en: "A conversation", fr: "Une conversation", nl: "Een gesprek", zh: "对话"}
-chat_text: {en: "Matrix is an open network for encrypted messages.", fr: "Matrix est un réseau ouvert de messagerie chiffrée.", nl: "Matrix is een open netwerk voor versleutelde berichten.", zh: "Matrix 是一个开放的加密通讯网络。"}
+chat_text: {en: "Matrix is an open network for encrypted messages. Instagram direct messages also work.", fr: "Matrix est un réseau ouvert de messagerie chiffrée. Les messages privés sur Instagram fonctionnent aussi.", nl: "Matrix is een open netwerk voor versleutelde berichten. Privéberichten via Instagram kunnen ook.", zh: "Matrix 是一个开放的加密通讯网络。也可以通过 Instagram 私信联系。"}
 photos: {en: "Photographs", fr: "Photographies", nl: "Foto's", zh: "照片"}
 photos_text: {en: "The photographs of awalkaday.art can be collected directly, without writing first.", fr: "Les photographies d'awalkaday.art peuvent être collectionnées directement, sans écrire d'abord.", nl: "De foto's van awalkaday.art kunnen rechtstreeks verzameld worden, zonder eerst te schrijven.", zh: "awalkaday.art 的照片可直接收藏，无需事先联系。"}
 code: {en: "Code and corrections", fr: "Code et corrections", nl: "Code en correcties", zh: "代码与更正"}
