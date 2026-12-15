@@ -1,0 +1,345 @@
+# The works of Chris-Armel Iradukunda, written once and reused on every page and in every language.
+# Read by Jekyll as site.data.works. Not published as a page by itself.
+#
+# Each work has:
+#   id        permanent short name, used in web addresses; never change it once published
+#   title     kept in its original language
+#   voice     image | stage | sound | text | code
+#   period    years as text; `sort` is the year used for ordering (the latest year)
+#   featured  true = eligible for the landing page
+#   status    finished | ongoing | draft
+#   role, place, summary   role and summary exist in en, fr, nl and zh
+#   image     credit and permission: own | granted | to-confirm.
+#             `file` stays empty until the picture is in the repository.
+#             A picture marked to-confirm must not be shown on the site.
+#   links     first link = main link
+#   credits   other people, as they asked to be named
+#
+# Check this file with: python3 .github/scripts/check_works.py
+
+- id: god-bless-usa
+  title: God Bless The United States Of Aliens
+  voice: sound
+  period: "2024–2026"
+  sort: 2026
+  featured: true
+  status: finished
+  role: {en: "Author, co-director", fr: "Auteur, codirecteur", nl: "Auteur, co-regisseur", zh: "作者、联合导演"}
+  place: "Domus Diasporica, Pavilion of Bosnia and Herzegovina, 61st Venice Biennale"
+  summary:
+    en: "An AI-voiced performance for one visitor with headphones. Eighteen minutes: a surveillance report, a ceremony, a set of protesting prayers."
+    fr: "Une performance aux voix d'IA, pour une seule personne au casque. Dix-huit minutes : un rapport de surveillance, une cérémonie, des prières contestataires."
+    nl: "Een performance met AI-stemmen voor één bezoeker met koptelefoon. Achttien minuten: een observatierapport, een ceremonie, een reeks protesterende gebeden."
+    zh: "一部由人工智能配音、供一位观众佩戴耳机聆听的作品。十八分钟：一份监视报告、一场仪式、一组抗议的祷词。"
+  image: {file: "", alt: "Poster reading God Bless The United States Of Aliens, an all-seeing eyewitness report", credit: "Chris-Armel Iradukunda", permission: own}
+  links:
+    - {label: {en: "Enter the ceremony", fr: "Entrer dans la cérémonie", nl: "Betreed de ceremonie", zh: "进入仪式"}, url: "https://daqhris.com/god-bless-usa/"}
+    - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/venice-biennale"}
+    - {label: {en: "Read the story", fr: "Lire le récit", nl: "Lees het verhaal", zh: "阅读小说"}, url: "https://daqhris.com/god-bless-usa/story"}
+  credits: ["Claude Opus 4.7, co-direction", "Mladen Bundalo, invitation to Domus Diasporica"]
+
+- id: walking-memories
+  title: Walking Memories
+  voice: text
+  period: "2024–"
+  sort: 2026
+  featured: true
+  status: draft
+  role: {en: "Author, designer", fr: "Auteur, graphiste", nl: "Auteur, vormgever", zh: "作者、设计"}
+  place: "Online"
+  summary:
+    en: "An artist's book without papers, in progress. Eight years of walks across Belgium in 263 photographs. No ISBN yet; each revision is recorded in git."
+    fr: "Un livre d'artiste sans papiers, en cours d'écriture. Huit ans de marche à travers la Belgique en 263 photographies. Pas encore d'ISBN ; chaque révision est consignée dans git."
+    nl: "Een kunstenaarsboek zonder papieren, in wording. Acht jaar wandelen door België in 263 foto's. Nog geen ISBN; elke herziening wordt bijgehouden in git."
+    zh: "一本“无证”的艺术家之书，仍在创作中。八年间徒步比利时的263张照片。尚无ISBN；每次修订都记录在git中。"
+  image: {file: "", alt: "Cover of Walking Memories, with a black-and-white photograph of a magnolia tree", credit: "Chris-Armel Iradukunda", permission: own}
+  links:
+    - {label: {en: "Read the draft", fr: "Lire le brouillon", nl: "Lees het concept", zh: "阅读草稿"}, url: "https://printlab.awalkaday.art"}
+    - {label: {en: "Follow the changes", fr: "Suivre les modifications", nl: "Volg de wijzigingen", zh: "查看修订"}, url: "https://github.com/awalkaday/about-awalkaday-art/commits/printlab"}
+  credits: []
+
+- id: awalkaday
+  title: awalkaday.art
+  voice: image
+  period: "2017–2024"
+  sort: 2024
+  featured: true
+  status: finished
+  role: {en: "Photographer, developer", fr: "Photographe, développeur", nl: "Fotograaf, ontwikkelaar", zh: "摄影师、开发者"}
+  place: "Belgium"
+  summary:
+    en: "263 black-and-white photographs taken on foot across Belgium. Each one is published on Ethereum and can be collected."
+    fr: "263 photographies en noir et blanc prises à pied à travers la Belgique. Chacune est publiée sur Ethereum et peut être collectionnée."
+    nl: "263 zwart-witfoto's, te voet gemaakt door heel België. Elke foto is gepubliceerd op Ethereum en kan verzameld worden."
+    zh: "徒步比利时拍摄的263张黑白照片。每一张都发布在以太坊上，可供收藏。"
+  image: {file: "", alt: "Sports ground seen through a chain-link fence", credit: "Chris-Armel Iradukunda", permission: own}
+  links:
+    - {label: {en: "Collect a photograph", fr: "Collectionner une photo", nl: "Verzamel een foto", zh: "收藏照片"}, url: "https://collect.awalkaday.art/"}
+    - {label: {en: "Visit the gallery", fr: "Visiter la galerie", nl: "Bezoek de galerij", zh: "参观画廊"}, url: "https://awalkaday.art"}
+  credits: []
+
+- id: the-original-karina-beumer
+  title: The Original Karina Beumer
+  voice: stage
+  period: "2024–2025"
+  sort: 2025
+  featured: true
+  status: finished
+  role: {en: "Cast", fr: "Distribution", nl: "Cast", zh: "演员"}
+  place: "Netherlands Film Festival, Brussels Art Film Festival"
+  summary:
+    en: "A documentary by Karina Beumer, who looks for someone to replace her in her own life."
+    fr: "Un documentaire de Karina Beumer, qui cherche quelqu'un pour la remplacer dans sa propre vie."
+    nl: "Een documentaire van Karina Beumer, die iemand zoekt om haar te vervangen in haar eigen leven."
+    zh: "Karina Beumer 执导的纪录片：她寻找一个人，在自己的生活中取代自己。"
+  image: {file: "", alt: "Chris-Armel Iradukunda writing on a laptop at a blue table, scene from the documentary", credit: "Studio Ruba. Poster: Elisabeth Enthoven", permission: granted}
+  links:
+    - {label: {en: "See the film", fr: "Voir le film", nl: "Bekijk de film", zh: "查看影片"}, url: "https://studioruba.com/en/project/the-original-karina-beumer/"}
+  credits: ["Karina Beumer, direction", "Studio Ruba, production"]
+
+- id: parades
+  title: Parades
+  voice: stage
+  period: "2025–"
+  sort: 2026
+  featured: true
+  status: ongoing
+  role: {en: "Co-dramaturge, artistic adviser", fr: "Co-dramaturge, conseil artistique", nl: "Co-dramaturg, artistiek adviseur", zh: "联合戏剧构作、艺术顾问"}
+  place: "Wolubilis and La Balsamine, Brussels"
+  summary:
+    en: "A participatory performance in public space about plurality and harassment, by Hyacinthe Hennae."
+    fr: "Une performance participative dans l'espace public sur la pluralité et le harcèlement, de Hyacinthe Hennae."
+    nl: "Een participatieve performance in de openbare ruimte over pluraliteit en intimidatie, van Hyacinthe Hennae."
+    zh: "Hyacinthe Hennae 在公共空间创作的参与式表演，探讨多元与骚扰。"
+  image: {file: "", alt: "", credit: "Maël Crespo", permission: granted}
+  links:
+    - {label: {en: "See the project", fr: "Voir le projet", nl: "Bekijk het project", zh: "查看项目"}, url: "https://parades-asbl.com/"}
+  credits: ["Hyacinthe Hennae, conception and direction"]
+
+- id: reves-lucides
+  title: "Rêves lucides d'une santé sans papiers"
+  voice: stage
+  period: "2026"
+  sort: 2026
+  featured: true
+  status: finished
+  role: {en: "Author, performer", fr: "Auteur, interprète", nl: "Auteur, performer", zh: "编剧、表演者"}
+  place: "Kaaistudios, Brussels"
+  summary:
+    en: "A play that dreams of healthcare asking for no papers. The audience steps into the scenes and replays them."
+    fr: "Une pièce qui rêve de soins de santé sans exigence de papiers. Le public entre dans les scènes et les rejoue."
+    nl: "Een stuk dat droomt van zorg waarvoor geen papieren nodig zijn. Het publiek stapt in de scènes en speelt ze opnieuw."
+    zh: "一部梦想看病无需证件的戏剧。观众走入场景，重新演绎。"
+  image: {file: "", alt: "", credit: "", permission: to-confirm}
+  links:
+    - {label: {en: "See the play", fr: "Voir la pièce", nl: "Bekijk het stuk", zh: "查看戏剧"}, url: "https://kaaitheater.be/en/agenda/26-27/trying-things-out-part-1"}
+  credits: ["Silke Huysmans and Dounia Mahammed, coaching"]
+
+- id: time-board-mother-control
+  title: Time Board Mother Control
+  voice: sound
+  period: "2026"
+  sort: 2026
+  featured: true
+  status: finished
+  role: {en: "Voice", fr: "Voix", nl: "Stem", zh: "人声"}
+  place: "Hectolitre, Brussels"
+  summary:
+    en: "A one-hour sound performance and the first live transmission of Radio Hectolitre, on 31 May 2026."
+    fr: "Une performance sonore d'une heure et la première transmission en direct de Radio Hectolitre, le 31 mai 2026."
+    nl: "Een geluidsperformance van een uur en de eerste live-uitzending van Radio Hectolitre, op 31 mei 2026."
+    zh: "一小时的声音表演，也是 Radio Hectolitre 的首次直播，2026年5月31日。"
+  image: {file: "", alt: "View from above onto a patchwork tiled floor and a lit table of instruments", credit: "Photo: Mladen Bundalo. Poster: Bel McLaughlin", permission: to-confirm}
+  links:
+    - {label: {en: "Listen to the broadcast", fr: "Écouter l'émission", nl: "Beluister de uitzending", zh: "收听广播"}, url: "https://radio.hectolitre.space/pages/broadcasts/2026-05-31.html"}
+  credits: ["Maria Stuut, voice", "Bel McLaughlin, flute and poster", "Ghazal Faghihi, clarinet", "Davide Paolillo, live electronics", "Jeremias Pérez Salerno, electric guitar, loop, minichord", "Mladen Bundalo, photography", "Nenad Pinter, web radio", "Melín Vazquez, short film"]
+
+- id: doublement-aliene
+  title: Doublement Aliéné
+  voice: stage
+  period: "2025–2026"
+  sort: 2026
+  featured: true
+  status: ongoing
+  role: {en: "Author, director", fr: "Auteur, metteur en scène", nl: "Auteur, regisseur", zh: "编剧、导演"}
+  place: "La Fonderie, Brussels"
+  summary:
+    en: "A theatre prototype with cyclists, a relay costume and an AI assistant, made during CIFAS Constellations 2025."
+    fr: "Un prototype de théâtre avec des cyclistes, un costume relais et une assistante IA, créé lors de Constellations 2025 du CIFAS."
+    nl: "Een theaterprototype met fietsers, een estafettekostuum en een AI-assistent, gemaakt tijdens CIFAS Constellations 2025."
+    zh: "一个戏剧原型：骑行者、接力服装与人工智能助手，创作于 CIFAS Constellations 2025。"
+  image: {file: "", alt: "A bicycle fixed on a wooden stand inside a chalk rectangle on a stage floor", credit: "Chris-Armel Iradukunda", permission: to-confirm}
+  links:
+    - {label: {en: "See the prototype", fr: "Voir le prototype", nl: "Bekijk het prototype", zh: "查看原型"}, url: "https://doublement-aliene.daqhris.com"}
+  credits: ["CIFAS, Constellations 2025"]
+
+- id: china-salesman
+  title: China Salesman
+  voice: stage
+  period: "2015–2017"
+  sort: 2017
+  featured: true
+  status: finished
+  role: {en: "Actor, recruiter of foreign talent", fr: "Acteur, recruteur de talents étrangers", nl: "Acteur, werver van buitenlands talent", zh: "演员、外籍演员招募"}
+  place: "China"
+  summary:
+    en: "A feature film by Tan Bing, released in 2017."
+    fr: "Un long métrage de Tan Bing, sorti en 2017."
+    nl: "Een speelfilm van Tan Bing, uitgebracht in 2017."
+    zh: "檀冰执导的电影《中国推销员》，2017年上映。"
+  image: {file: "", alt: "A tank and armed soldiers advancing through a smoke-filled street film set", credit: "", permission: to-confirm}
+  links:
+    - {label: {en: "See the film on IMDb", fr: "Voir le film sur IMDb", nl: "Bekijk de film op IMDb", zh: "在IMDb上查看"}, url: "https://www.imdb.com/title/tt6015706/"}
+  credits: ["Tan Bing, direction"]
+
+- id: simulation-2
+  title: "Simulation #2"
+  voice: image
+  period: "2026"
+  sort: 2026
+  featured: true
+  status: finished
+  role: {en: "Artist, developer", fr: "Artiste, développeur", nl: "Kunstenaar, ontwikkelaar", zh: "艺术家、开发者"}
+  place: "Hectolitre, RendezVous Brussels Art Week"
+  summary:
+    en: "Born of many marks, named by few minds. A participatory installation with a 3D web gallery."
+    fr: "Née de nombreuses traces, nommée par quelques esprits. Une installation participative avec une galerie web en 3D."
+    nl: "Geboren uit vele sporen, benoemd door enkele geesten. Een participatieve installatie met een 3D-webgalerij."
+    zh: "生于众多印记，由少数人命名。一件带有3D网络画廊的参与式装置。"
+  image: {file: "", alt: "Spray-painted heart sign left by a visitor on a white wall", credit: "Chris-Armel Iradukunda", permission: own}
+  links:
+    - {label: {en: "See the exhibition", fr: "Voir l'exposition", nl: "Bekijk de tentoonstelling", zh: "查看展览"}, url: "https://exhibition.awalkaday.art/"}
+  credits: []
+
+- id: simulation-1
+  title: "Simulation #1"
+  voice: image
+  period: "2025"
+  sort: 2025
+  featured: false
+  status: finished
+  role: {en: "Artist", fr: "Artiste", nl: "Kunstenaar", zh: "艺术家"}
+  place: "Hectolitre, RendezVous Brussels Art Week"
+  summary:
+    en: "Leave your marks on my exhibition: visitors write and spray on the walls around the photographs."
+    fr: "Laissez vos traces sur mon exposition : le public écrit et peint sur les murs autour des photographies."
+    nl: "Laat je sporen na op mijn tentoonstelling: bezoekers schrijven en spuiten op de muren rond de foto's."
+    zh: "在我的展览上留下你的印记：观众在照片周围的墙上书写和喷绘。"
+  image: {file: "", alt: "", credit: "Chris-Armel Iradukunda", permission: own}
+  links:
+    - {label: {en: "See the exhibition", fr: "Voir l'exposition", nl: "Bekijk de tentoonstelling", zh: "查看展览"}, url: "https://exhibition.awalkaday.art/hectolitre"}
+  credits: []
+
+- id: textile-works
+  title: "Passport and Gemini's Handheld Autoportrait"
+  voice: image
+  period: "2025"
+  sort: 2025
+  featured: false
+  status: finished
+  role: {en: "Artist", fr: "Artiste", nl: "Kunstenaar", zh: "艺术家"}
+  place: "WONDER Creativity Festival, Kortrijk"
+  summary:
+    en: "A stitched travel document for photographs, and an embroidered self-portrait drawn by Gemini 2.5 Pro."
+    fr: "Un document de voyage cousu pour des photographies, et un autoportrait brodé dessiné par Gemini 2.5 Pro."
+    nl: "Een genaaid reisdocument voor foto's, en een geborduurd zelfportret getekend door Gemini 2.5 Pro."
+    zh: "一本为照片缝制的旅行证件，以及由 Gemini 2.5 Pro 绘制的刺绣自画像。"
+  image: {file: "", alt: "", credit: "", permission: to-confirm}
+  links:
+    - {label: {en: "Read the workshop notes", fr: "Lire les notes d'atelier", nl: "Lees de ateliernotities", zh: "阅读工作坊笔记"}, url: "https://daqhris.com/OpenDesignLab-Textile/"}
+  credits: ["Open Design Lab", "Gemini 2.5 Pro, drawing", "Martin DeVido, pen plotter"]
+
+- id: twofold-alienated
+  title: Twofold Alienated
+  voice: text
+  period: "2024"
+  sort: 2024
+  featured: false
+  status: finished
+  role: {en: "Author", fr: "Auteur", nl: "Auteur", zh: "作者"}
+  place: "Base blockchain"
+  summary:
+    en: "A short story published as a token on the Base blockchain, later staged as Doublement Aliéné."
+    fr: "Une nouvelle publiée sous forme de jeton sur la blockchain Base, puis mise en scène sous le titre Doublement Aliéné."
+    nl: "Een kort verhaal, gepubliceerd als token op de Base-blockchain en later opgevoerd als Doublement Aliéné."
+    zh: "一篇以代币形式发布在 Base 区块链上的短篇小说，后改编为《Doublement Aliéné》。"
+  image: {file: "", alt: "", credit: "", permission: to-confirm}
+  links:
+    - {label: {en: "Read the story", fr: "Lire la nouvelle", nl: "Lees het verhaal", zh: "阅读小说"}, url: "https://manifold.xyz/@daqhris/id/3806986480"}
+  credits: []
+
+- id: radio-hectolitre
+  title: Radio Hectolitre
+  voice: code
+  period: "2026–"
+  sort: 2026
+  featured: false
+  status: ongoing
+  role: {en: "Developer", fr: "Développeur", nl: "Ontwikkelaar", zh: "开发者"}
+  place: "Hectolitre, Brussels"
+  summary:
+    en: "An artist-run web radio: live transmissions, interviews with residents and sound works."
+    fr: "Une webradio gérée par des artistes : émissions en direct, entretiens avec les résidents et créations sonores."
+    nl: "Een webradio door kunstenaars: live-uitzendingen, interviews met residenten en geluidswerken."
+    zh: "由艺术家运营的网络电台：现场直播、驻场访谈和声音作品。"
+  image: {file: "", alt: "", credit: "", permission: to-confirm}
+  links:
+    - {label: {en: "Open the radio", fr: "Ouvrir la radio", nl: "Open de radio", zh: "打开电台"}, url: "https://radio.hectolitre.space/"}
+  credits: []
+
+- id: cyklopper
+  title: cyklopper.be
+  voice: code
+  period: "2026–"
+  sort: 2026
+  featured: false
+  status: ongoing
+  role: {en: "Developer", fr: "Développeur", nl: "Ontwikkelaar", zh: "开发者"}
+  place: "Forest, Brussels"
+  summary:
+    en: "The website of a participatory bike repair workshop."
+    fr: "Le site web d'un atelier participatif de réparation de vélos."
+    nl: "De website van een participatief fietsherstelatelier."
+    zh: "一家参与式自行车维修工坊的网站。"
+  image: {file: "", alt: "", credit: "", permission: to-confirm}
+  links:
+    - {label: {en: "Open the site", fr: "Ouvrir le site", nl: "Open de site", zh: "打开网站"}, url: "https://cyklopper.be/"}
+  credits: ["Antoine Gelgon, visual identity and illustrations"]
+
+- id: mission-enrollment
+  title: Mission Enrollment
+  voice: code
+  period: "2024–2026"
+  sort: 2026
+  featured: false
+  status: ongoing
+  role: {en: "Creator, developer", fr: "Créateur, développeur", nl: "Maker, ontwikkelaar", zh: "创作者、开发者"}
+  place: "Base blockchain"
+  summary:
+    en: "A web app that enrols participants in a collaborative artistic mission."
+    fr: "Une application web qui inscrit les participants à une mission artistique collaborative."
+    nl: "Een webapp die deelnemers inschrijft voor een gezamenlijke artistieke missie."
+    zh: "一款网页应用，用于招募参与者加入协作性艺术任务。"
+  image: {file: "", alt: "", credit: "", permission: to-confirm}
+  links:
+    - {label: {en: "Open the app", fr: "Ouvrir l'application", nl: "Open de app", zh: "打开应用"}, url: "https://mission-enrollment.daqhris.com/"}
+  credits: ["Devin AI, development assistance"]
+
+- id: zinneke-rescue-mission
+  title: Zinneke Rescue Mission
+  voice: code
+  period: "2024"
+  sort: 2024
+  featured: false
+  status: finished
+  role: {en: "Creator, developer", fr: "Créateur, développeur", nl: "Maker, ontwikkelaar", zh: "创作者、开发者"}
+  place: "ETHGlobal Brussels"
+  summary:
+    en: "A playful app that rescues photographs of the 2024 Zinneke Parade from a fictional flood of the Senne."
+    fr: "Une application ludique qui sauve des photographies de la Zinneke Parade 2024 d'une crue fictive de la Senne."
+    nl: "Een speelse app die foto's van de Zinneke Parade 2024 redt uit een fictieve overstroming van de Zenne."
+    zh: "一款趣味应用，从虚构的森讷河洪水中抢救2024年 Zinneke 游行的照片。"
+  image: {file: "", alt: "", credit: "", permission: to-confirm}
+  links:
+    - {label: {en: "See the project", fr: "Voir le projet", nl: "Bekijk het project", zh: "查看项目"}, url: "https://ethglobal.com/showcase/zinnekerescuemission-9fwjf"}
+  credits: []
