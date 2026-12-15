@@ -1,0 +1,18 @@
+name: Build and check the site
+on:
+  pull_request:
+  push:
+    branches-ignore: [master]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # The same Jekyll version and plugins as GitHub Pages
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - run: python3 .github/scripts/check_site.py _site

@@ -1,0 +1,34 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://daqhris.com/#person",
+      "name": "Chris-Armel Iradukunda",
+      "alternateName": "daqhris",
+      "url": "https://daqhris.com/",
+      "birthDate": "1992",
+      "birthPlace": "Bujumbura, Burundi",
+      "workLocation": "Brussels, Belgium",
+      "jobTitle": ["Artist", "Software developer", "Actor", "Photographer"],
+      "knowsLanguage": ["fr", "en", "zh", "rn", "sw", "nl"],
+      "sameAs": ["https://github.com/daqhris", "https://www.instagram.com/walk.day/", "https://soundcloud.com/2x11", "https://twitter.com/daqhris"]
+    }{% for w in site.data.works %},
+    {
+      "@type": "CreativeWork",
+      "@id": "https://daqhris.com/#{{ w.id }}",
+      "name": {{ w.title | jsonify }},
+      "description": {{ w.summary[lang] | jsonify }},
+      "url": {{ w.links[0].url | jsonify }},
+      "temporalCoverage": {{ w.period | jsonify }},
+      "creativeWorkStatus": {{ w.status | jsonify }},
+      {% if w.parts %}"hasPart": [{% for p in w.parts %}{"@id": "https://daqhris.com/#{{ p }}"}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+      {% endif %}"contributor": [
+        {"@type": "Role", "roleName": {{ w.role.en | jsonify }}, "contributor": {"@id": "https://daqhris.com/#person"}}{% for m in w.machines %},
+        {"@type": "Role", "roleName": {{ m.role | jsonify }}, "url": {{ m.evidence | jsonify }}, "contributor": {"@type": "SoftwareApplication", "name": {{ m.name | jsonify }}, "applicationCategory": "AI system", "creator": {"@type": "Organization", "name": {{ m.maker | jsonify }}}}}{% endfor %}
+      ]
+    }{% endfor %}
+  ]
+}
+</script>

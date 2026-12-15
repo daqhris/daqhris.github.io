@@ -1,0 +1,13 @@
+{%- comment -%}
+A framed picture from _data/works.yml. Parameters:
+  image  an image or gallery entry with file, width, height, alt, credit, permission
+  class  optional extra classes on the frame
+  sizes  optional sizes attribute
+  eager  true for pictures at the top of the page
+  title, note  optional texts for the full-screen wall; a title puts the picture on the wall
+Nothing is drawn when the file is missing or its permission is not confirmed.
+{%- endcomment -%}
+{%- assign img = include.image -%}
+{%- if img.file and img.file != "" and img.permission != "to-confirm" -%}
+<div class="frame {{ include.class }}"{% if include.title %} data-wall data-title="{{ include.title | escape }}" data-note="{{ include.note | escape }}"{% endif %}><img src="{{ img.file }}" srcset="{{ img.file | replace: '.webp', '-600.webp' }} 600w, {{ img.file }} {{ img.width }}w" sizes="{{ include.sizes | default: '(min-width: 60rem) 33vw, 92vw' }}" width="{{ img.width }}" height="{{ img.height }}" alt="{{ img.alt[lang] | default: img.alt.en | escape }}"{% if include.eager %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}></div>
+{%- endif -%}

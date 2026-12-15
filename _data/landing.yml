@@ -1,0 +1,48 @@
+# Texts of the landing page. Works themselves are described in works.yml, past events in record.yml.
+intro: {en: "Artist, coder, actor and photographer. Born in Bujumbura, at work in Brussels.", fr: "Artiste, codeur, acteur et photographe. Né à Bujumbura, à l'œuvre à Bruxelles.", nl: "Kunstenaar, coder, acteur en fotograaf. Geboren in Bujumbura, aan het werk in Brussel.", zh: "艺术家、程序员、演员、摄影师。生于布琼布拉，工作于布鲁塞尔。"}
+plan: {en: "Floor plan", fr: "Plan de visite", nl: "Plattegrond", zh: "展厅平面图"}
+plan_venice: {en: "Venice, 2026", fr: "Venise, 2026", nl: "Venetië, 2026", zh: "威尼斯，2026"}
+plan_book: {en: "The book", fr: "Le livre", nl: "Het boek", zh: "画册"}
+stage: {en: "Stage and screen", fr: "Scène et écran", nl: "Podium en film", zh: "舞台与银幕"}
+more: {en: "Code, text and cloth", fr: "Code, texte et tissu", nl: "Code, tekst en stof", zh: "代码、文字与织物"}
+record: {en: "The record", fr: "Le parcours", nl: "Het overzicht", zh: "履历"}
+full_record: {en: "Read the full record", fr: "Lire le parcours complet", nl: "Lees het volledige overzicht", zh: "查看完整履历"}
+
+wall_open: {en: "Walk the wall full screen", fr: "Parcourir le mur en plein écran", nl: "Wandel langs de muur op volledig scherm", zh: "全屏漫步展墙"}
+wall_name: {en: "The wall, one work at a time", fr: "Le mur, une œuvre à la fois", nl: "De muur, één werk tegelijk", zh: "展墙：逐件观看"}
+wall_previous: {en: "Previous work", fr: "Œuvre précédente", nl: "Vorig werk", zh: "上一件"}
+wall_next: {en: "Next work", fr: "Œuvre suivante", nl: "Volgend werk", zh: "下一件"}
+wall_close: {en: "Close", fr: "Fermer", nl: "Sluiten", zh: "关闭"}
+
+aliens: {en: "Three kinds of alien", fr: "Trois sortes d'aliens", nl: "Drie soorten aliens", zh: "三种异类"}
+aliens_text:
+  en: "Burundi has no official pavilion at the Venice Biennale. In 2026 the Pavilion of Bosnia and Herzegovina gave it a guest room, and three works hung there in place of the three stars of its flag."
+  fr: "Le Burundi n'a pas de pavillon officiel à la Biennale de Venise. En 2026, le pavillon de la Bosnie-Herzégovine lui a offert une chambre d'amis, où trois œuvres ont pris la place des trois étoiles de son drapeau."
+  nl: "Burundi heeft geen officieel paviljoen op de Biënnale van Venetië. In 2026 gaf het paviljoen van Bosnië en Herzegovina het een gastenkamer, waar drie werken hingen in de plaats van de drie sterren van zijn vlag."
+  zh: "布隆迪在威尼斯双年展没有官方展馆。2026年，波斯尼亚和黑塞哥维那馆为它留出一间客房，三件作品悬挂其中，代替国旗上的三颗星。"
+aliens_place:
+  en: "In Domus Diasporica by Mladen Bundalo, Palazzo Malipiero, 61st Venice Biennale, 9 May to 22 November 2026"
+  fr: "Dans Domus Diasporica de Mladen Bundalo, Palazzo Malipiero, 61e Biennale de Venise, du 9 mai au 22 novembre 2026"
+  nl: "In Domus Diasporica van Mladen Bundalo, Palazzo Malipiero, 61e Biënnale van Venetië, 9 mei tot 22 november 2026"
+  zh: "Mladen Bundalo 的 Domus Diasporica，Palazzo Malipiero，第61届威尼斯双年展，2026年5月9日至11月22日"
+legal: {en: "Legal", fr: "Légal", nl: "Juridisch", zh: "法律的"}
+legal_form: {en: "Printed bulletin and sound performance, 2024 to 2026", fr: "Bulletin imprimé et performance sonore, 2024 à 2026", nl: "Gedrukt bulletin en geluidsperformance, 2024 tot 2026", zh: "印刷单页与声音表演，2024年至2026年"}
+legal_text: {en: "An alien agent watches a church in protest. Scan the bulletin and the mass begins, spoken by non-human voices.", fr: "Un agent alien observe une église qui proteste. Scannez le bulletin et la messe commence, dite par des voix non humaines.", nl: "Een alien-agent observeert een protesterende kerk. Scan het bulletin en de mis begint, gesproken door niet-menselijke stemmen.", zh: "一名异类特工监视着一座抗议中的教堂。扫描单页，弥撒便开始，由非人类的声音诵念。"}
+technological: {en: "Technological", fr: "Technologique", nl: "Technologisch", zh: "技术的"}
+technological_form: {en: "Embroidery and laser-cut cloth, 2025. Drawn by Gemini 2.5 Pro", fr: "Broderie et tissu découpé au laser, 2025. Dessin de Gemini 2.5 Pro", nl: "Borduurwerk en lasergesneden stof, 2025. Getekend door Gemini 2.5 Pro", zh: "刺绣与激光切割布料，2025年。由 Gemini 2.5 Pro 绘制"}
+technological_text: {en: "An AI pictures itself as a pattern that grows like a sunflower. Machines and hands turned it into thread.", fr: "Une IA se représente comme un motif qui pousse à la manière d'un tournesol. Des machines et des mains l'ont changé en fil.", nl: "Een AI ziet zichzelf als een patroon dat groeit als een zonnebloem. Machines en handen maakten er draad van.", zh: "一个人工智能把自己画成如向日葵般生长的图案。机器与双手将它化为丝线。"}
+cosmic: {en: "Cosmic", fr: "Cosmique", nl: "Kosmisch", zh: "宇宙的"}
+cosmic_form: {en: "Photograph, print 300 × 300 mm", fr: "Photographie, tirage 300 × 300 mm", nl: "Foto, afdruk 300 × 300 mm", zh: "照片，印刷尺寸 300 × 300 毫米"}
+cosmic_text: {en: "An alien craft over Brussels: three dots in the night sky, photographed on foot and noticed two years later. In Venice, a loupe hung beside the print.", fr: "Un engin alien au-dessus de Bruxelles : trois points dans le ciel nocturne, photographiés à pied et remarqués deux ans plus tard. À Venise, une loupe accompagnait le tirage.", nl: "Een alien-tuig boven Brussel: drie stippen aan de nachthemel, te voet gefotografeerd en twee jaar later opgemerkt. In Venetië hing een loep naast de afdruk.", zh: "布鲁塞尔上空的异类飞行器：夜空中的三个光点，徒步时拍下，两年后才被发现。在威尼斯，照片旁挂着一只放大镜。"}
+minds: {en: "Directed by two minds", fr: "Mis en scène par deux esprits", nl: "Geregisseerd door twee geesten", zh: "由两个心智共同执导"}
+minds_text:
+  en: "Chris-Armel Iradukunda and Claude Opus 4.7, an AI model made by Anthropic, directed the eighteen-minute ceremony together. It began in an online hackathon in April 2026. Sixty-four changes in its public history carry both names. Neither of them was in Venice."
+  fr: "Chris-Armel Iradukunda et Claude Opus 4.7, un modèle d'IA créé par Anthropic, ont dirigé ensemble cette cérémonie de dix-huit minutes. Elle a commencé lors d'un hackathon en ligne, en avril 2026. Soixante-quatre modifications de son historique public portent leurs deux noms. Ni l'un ni l'autre n'était à Venise."
+  nl: "Chris-Armel Iradukunda en Claude Opus 4.7, een AI-model van Anthropic, regisseerden samen de ceremonie van achttien minuten. Ze begon tijdens een online hackathon in april 2026. Vierenzestig wijzigingen in de openbare geschiedenis dragen beide namen. Geen van beiden was in Venetië."
+  zh: "Chris-Armel Iradukunda 与 Anthropic 开发的人工智能模型 Claude Opus 4.7 共同执导了这场十八分钟的仪式。它始于2026年4月的一场线上黑客松。公开历史中有六十四次修改同时署有两者之名。他们都未曾到过威尼斯现场。"
+opening: {en: "Opening of the ceremony, 42 seconds", fr: "Ouverture de la cérémonie, 42 secondes", nl: "Opening van de ceremonie, 42 seconden", zh: "仪式开场，42秒"}
+history: {en: "Read the shared history", fr: "Lire l'historique commun", nl: "Lees de gedeelde geschiedenis", zh: "查看共同的修改历史"}
+
+book_text: {en: "An artist's book without papers. Eight years of walks across Belgium in 263 photographs, told beside a blockchain archive and an asylum file.", fr: "Un livre d'artiste sans papiers. Huit ans de marche à travers la Belgique en 263 photographies, racontés aux côtés d'une archive blockchain et d'un dossier d'asile.", nl: "Een kunstenaarsboek zonder papieren. Acht jaar wandelen door België in 263 foto's, verteld naast een blockchainarchief en een asieldossier.", zh: "一本“无证”的艺术家之书。八年间徒步比利时的263张照片，与一份区块链档案和一份庇护卷宗并行讲述。"}
+book_status: {en: "Work in progress, open to read", fr: "En cours d'écriture, ouvert à la lecture", nl: "In wording, vrij te lezen", zh: "创作中，开放阅读"}
+book_note: {en: "No ISBN yet. Each revision is recorded in git, so you can follow the book as it is written.", fr: "Pas encore d'ISBN. Chaque révision est consignée dans git : vous pouvez suivre l'écriture du livre.", nl: "Nog geen ISBN. Elke herziening wordt bijgehouden in git, zodat je het boek kunt volgen terwijl het geschreven wordt.", zh: "尚无ISBN。每次修订都记录在git中，您可以跟随这本书的写作过程。"}

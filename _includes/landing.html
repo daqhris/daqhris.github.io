@@ -1,0 +1,149 @@
+{%- assign lang = page.lang -%}
+{%- assign t = site.data.landing -%}
+{%- for w in site.data.works -%}
+{%- case w.id -%}
+{%- when "solidarity-burundi-pavilion" -%}{%- assign pavilion = w -%}
+{%- when "god-bless-usa" -%}{%- assign gbu = w -%}
+{%- when "geminis-handheld-autoportrait" -%}{%- assign textile = w -%}
+{%- when "walking-memories" -%}{%- assign book = w -%}
+{%- when "awalkaday" -%}{%- assign photos = w -%}
+{%- when "time-board-mother-control" -%}{%- assign radio = w -%}
+{%- endcase -%}
+{%- endfor -%}
+{%- assign sky = photos.gallery | where: "id", "sky" | first -%}
+{%- assign loupe = photos.gallery | where: "id", "loupe" | first -%}
+{%- assign note_place = t.aliens_place[lang] -%}
+{%- assign note_legal = t.legal_form[lang] -%}
+{%- assign note_technological = t.technological_form[lang] -%}
+{%- assign note_cosmic = t.cosmic_form[lang] -%}
+{%- assign note_book = t.book_status[lang] -%}
+<section class="room entrance">
+  <div class="entrance-grid">
+    <div class="stack">
+      <h1 translate="no">Chris-Armel Iradukunda</h1>
+      <p class="lead">{{ t.intro[lang] }}</p>
+      <nav class="plan" aria-label="{{ t.plan[lang] }}">
+        <a class="plan-venice" href="#venice">{{ t.plan_venice[lang] }}</a>
+        <a class="plan-book" href="#book">{{ t.plan_book[lang] }}</a>
+        <a class="plan-stage" href="#stage">{{ t.stage[lang] }}</a>
+        <a class="plan-photos" href="#photos" translate="no">awalkaday.art</a>
+        <a class="plan-record" href="#record">{{ t.record[lang] }}</a>
+      </nav>
+      <button class="button" type="button" id="open-wall" hidden>{{ t.wall_open[lang] }}</button>
+    </div>
+    <div class="trio">
+      <figure>{% include picture.html image=pavilion.image class="square" sizes="(min-width: 60rem) 22rem, 50vw" eager=true %}<figcaption class="small">{{ pavilion.title }}, {{ t.plan_venice[lang] }}</figcaption></figure>
+      <figure>{% include picture.html image=book.image class="square" sizes="(min-width: 60rem) 22rem, 45vw" eager=true %}<figcaption class="small">{{ book.title }}</figcaption></figure>
+      <figure>{% include picture.html image=radio.image class="square" sizes="(min-width: 60rem) 22rem, 45vw" eager=true %}<figcaption class="small">{{ radio.title }}. © {{ radio.image.credit }}</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="room pink" id="venice">
+  <h2>{{ t.aliens[lang] }}</h2>
+  <div class="pair">
+    {% include picture.html image=pavilion.image title=pavilion.title note=note_place sizes="(min-width: 60rem) 36rem, 92vw" %}
+    <div class="stack">
+      <p class="lead">{{ t.aliens_text[lang] }}</p>
+      <div><h3>{{ pavilion.title }}</h3><p class="small">{{ t.aliens_place[lang] }}</p></div>
+      <p class="buttons"><a class="button main" href="{{ pavilion.links[0].url }}">{{ pavilion.links[0].label[lang] }}</a></p>
+    </div>
+  </div>
+  <div class="cards">
+    <article class="card">
+      {% include picture.html image=gbu.image class="square whole dark" title=gbu.title note=note_legal %}
+      <h3 class="kind">{{ t.legal[lang] }}</h3><p class="title">{{ gbu.title }}</p><p class="small">{{ t.legal_form[lang] }}</p><p class="say">{{ t.legal_text[lang] }}</p>
+    </article>
+    <article class="card">
+      {% include picture.html image=textile.image class="square" title=textile.title note=note_technological %}
+      <h3 class="kind">{{ t.technological[lang] }}</h3><p class="title">{{ textile.title }}</p><p class="small">{{ t.technological_form[lang] }}</p><p class="say">{{ t.technological_text[lang] }}</p>
+    </article>
+    <article class="card">
+      <div class="with-loupe">
+        {% include picture.html image=sky class="square left" title="awalkaday 91-2022" note=note_cosmic %}
+        <img class="loupe" src="{{ loupe.file }}" width="{{ loupe.width }}" height="{{ loupe.height }}" alt="{{ loupe.alt[lang] | escape }}" loading="lazy">
+      </div>
+      <h3 class="kind">{{ t.cosmic[lang] }}</h3><p class="title">awalkaday 91-2022</p><p class="small">{{ t.cosmic_form[lang] }}</p><p class="say">{{ t.cosmic_text[lang] }}</p>
+    </article>
+  </div>
+  <div class="minds">
+    <div class="stack"><h3>{{ t.minds[lang] }}</h3><p class="lead">{{ t.minds_text[lang] }}</p></div>
+    <div class="stack">
+      <figure class="sound"><figcaption>{{ t.opening[lang] }}</figcaption>
+        <audio controls preload="none"><source src="https://daqhris.com/god-bless-usa/assets/audio/00-opening.opus.ogg" type="audio/ogg; codecs=opus"><source src="https://daqhris.com/god-bless-usa/assets/audio/00-opening.m4a" type="audio/mp4"></audio></figure>
+      <p class="buttons"><a class="button main" href="{{ gbu.links[0].url }}">{{ gbu.links[0].label[lang] }}</a><a class="button" href="{{ gbu.machines[0].evidence }}">{{ t.history[lang] }}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="room sage" id="book">
+  <h2 translate="no">{{ book.title }}</h2>
+  <div class="pair book">
+    <div class="stack">
+      <p class="lead">{{ t.book_text[lang] }}</p>
+      <div><h3>{{ t.book_status[lang] }}</h3><p class="small">{{ t.book_note[lang] }}</p></div>
+      <p class="buttons">{% for l in book.links %}<a class="button{% if forloop.first %} main{% endif %}" href="{{ l.url }}">{{ l.label[lang] }}</a>{% endfor %}</p>
+    </div>
+    {% include picture.html image=book.image class="cover" title=book.title note=note_book sizes="(min-width: 60rem) 33rem, 92vw" %}
+  </div>
+</section>
+
+<section class="room" id="stage">
+  <h2>{{ t.stage[lang] }}</h2>
+  <div class="cards">
+    {% assign order = "parades,reves-lucides,time-board-mother-control,the-original-karina-beumer,china-salesman,doublement-aliene" | split: "," %}{% for id in order %}{% for w in site.data.works %}{% if w.id == id %}
+    {% assign role = w.role[lang] %}{% assign main = w.image %}{% assign voice = w.gallery | where: "id", "voice" | first %}{% if voice %}{% assign main = voice %}{% endif %}{% assign second = w.gallery | where: "id", "second" | first %}
+    <article class="card">
+      {% include picture.html image=main class="wide" title=w.title note=role %}
+      <div class="about">
+        <div><h3><a href="{{ w.links[0].url }}">{{ w.title }}</a></h3><p>{{ w.summary[lang] }}</p><p class="role">{{ w.role[lang] }}</p><p class="small">{{ w.period }}. © {{ main.credit }}{% if second and second.credit != main.credit %}, {{ second.credit }}{% endif %}</p></div>
+        {% if second %}{% include picture.html image=second class="tight second" sizes="9rem" %}{% endif %}
+      </div>
+    </article>
+    {% endif %}{% endfor %}{% endfor %}
+  </div>
+</section>
+
+<section class="room green" id="photos">
+  <h2 translate="no">awalkaday.art</h2>
+  <div class="photos">
+    {% include picture.html image=photos.image class="square" sizes="(min-width: 60rem) 19rem, 45vw" title="awalkaday.art" note=photos.period %}
+    {% for p in photos.gallery %}{% unless p.id == "sky" or p.id == "loupe" %}{% include picture.html image=p class="square" sizes="(min-width: 60rem) 19rem, 45vw" title="awalkaday.art" note=photos.period %}
+    {% endunless %}{% endfor %}
+  </div>
+  <div class="closing"><p class="lead">{{ photos.summary[lang] }}</p>
+    <p class="buttons">{% for l in photos.links %}<a class="button{% if forloop.first %} main{% endif %}" href="{{ l.url }}">{{ l.label[lang] }}</a>{% endfor %}</p></div>
+</section>
+
+<section class="room" id="more">
+  <h2>{{ t.more[lang] }}</h2>
+  <ul class="list">
+    {% assign others = "simulation-2,simulation-1,passport,twofold-alienated,radio-hectolitre,cyklopper,mission-enrollment,zinneke-rescue-mission" | split: "," %}{% for id in others %}{% for w in site.data.works %}{% if w.id == id %}<li><span class="small">{{ w.period }}</span><div><h3><a href="{{ w.links[0].url }}">{{ w.title }}</a></h3><p>{{ w.summary[lang] }}</p></div></li>
+    {% endif %}{% endfor %}{% endfor %}
+  </ul>
+</section>
+
+<section class="room" id="record">
+  <h2>{{ t.record[lang] }}</h2>
+  <div>
+    {% for y in site.data.record %}<details{% if forloop.first %} open{% endif %}><summary>{{ y.year }}</summary>
+      <ul>{% for e in y.entries %}<li><span class="small">{{ e.date }}</span><a href="{{ e.url }}">{% if e.what.en %}{{ e.what[lang] }}{% else %}{{ e.what }}{% endif %}</a></li>
+      {% endfor %}</ul></details>
+    {% endfor %}
+  </div>
+  <p class="buttons"><a class="button" href="/about#work">{{ t.full_record[lang] }}</a></p>
+</section>
+
+<dialog id="wall" aria-label="{{ t.wall_name[lang] }}">
+  <div class="wall-picture"><img alt=""  aria-hidden="true" src="{{ pavilion.image.file | replace: '.webp', '-600.webp' }}" width="600" height="600" loading="lazy"></div>
+  <div class="wall-label">
+    <p translate="no">Chris-Armel Iradukunda</p>
+    <div aria-live="polite"><h2 class="wall-title"></h2><p class="wall-note"></p></div>
+    <div class="wall-controls">
+      <button type="button" class="wall-previous" aria-label="{{ t.wall_previous[lang] }}"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30 10 16 24l14 14"/></svg></button>
+      <button type="button" class="wall-next" aria-label="{{ t.wall_next[lang] }}"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="m18 10 14 14-14 14"/></svg></button>
+      <span class="wall-count"></span>
+      <button type="button" class="button wall-close">{{ t.wall_close[lang] }}</button>
+    </div>
+  </div>
+</dialog>
