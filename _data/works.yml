@@ -12,6 +12,7 @@
 #   image     credit and permission: own | granted | to-confirm.
 #             `file` stays empty until the picture is in the repository.
 #             A picture marked to-confirm must not be shown on the site.
+#   gallery   optional extra pictures, same fields as image
 #   links     first link = main link
 #   credits   other people, as they asked to be named
 #
@@ -68,10 +69,10 @@
   role: {en: "Photographer, developer", fr: "Photographe, développeur", nl: "Fotograaf, ontwikkelaar", zh: "摄影师、开发者"}
   place: "Belgium"
   summary:
-    en: "263 black-and-white photographs taken on foot across Belgium. Each one is published on Ethereum and can be collected."
-    fr: "263 photographies en noir et blanc prises à pied à travers la Belgique. Chacune est publiée sur Ethereum et peut être collectionnée."
-    nl: "263 zwart-witfoto's, te voet gemaakt door heel België. Elke foto is gepubliceerd op Ethereum en kan verzameld worden."
-    zh: "徒步比利时拍摄的263张黑白照片。每一张都发布在以太坊上，可供收藏。"
+    en: "263 black-and-white photographs taken on foot across Belgium. Each one is published on Ethereum under the same name and can be collected."
+    fr: "263 photographies en noir et blanc prises à pied à travers la Belgique. Chacune est publiée sur Ethereum sous le même nom et peut être collectionnée."
+    nl: "263 zwart-witfoto's, te voet gemaakt door heel België. Elke foto is onder dezelfde naam gepubliceerd op Ethereum en kan verzameld worden."
+    zh: "徒步比利时拍摄的263张黑白照片。每一张都以同名发布在以太坊上，可供收藏。"
   image: {file: "", alt: "Sports ground seen through a chain-link fence", credit: "Chris-Armel Iradukunda", permission: own}
   links:
     - {label: {en: "Collect a photograph", fr: "Collectionner une photo", nl: "Verzamel een foto", zh: "收藏照片"}, url: "https://collect.awalkaday.art/"}
@@ -111,7 +112,9 @@
     fr: "Une performance participative dans l'espace public sur la pluralité et le harcèlement, de Hyacinthe Hennae."
     nl: "Een participatieve performance in de openbare ruimte over pluraliteit en intimidatie, van Hyacinthe Hennae."
     zh: "Hyacinthe Hennae 在公共空间创作的参与式表演，探讨多元与骚扰。"
-  image: {file: "", alt: "", credit: "Maël Crespo", permission: granted}
+  image: {file: "", alt: "Performers in silver and white costumes crossing a square marked with white powder", credit: "Maël Crespo", permission: granted}
+  gallery:
+    - {file: "", alt: "Three dancers laughing around an orange bench at the end of the performance", credit: "Maël Crespo", permission: granted}
   links:
     - {label: {en: "See the project", fr: "Voir le projet", nl: "Bekijk het project", zh: "查看项目"}, url: "https://parades-asbl.com/"}
   credits: ["Hyacinthe Hennae, conception and direction"]
@@ -130,7 +133,8 @@
     fr: "Une pièce qui rêve de soins de santé sans exigence de papiers. Le public entre dans les scènes et les rejoue."
     nl: "Een stuk dat droomt van zorg waarvoor geen papieren nodig zijn. Het publiek stapt in de scènes en speelt ze opnieuw."
     zh: "一部梦想看病无需证件的戏剧。观众走入场景，重新演绎。"
-  image: {file: "", alt: "", credit: "", permission: to-confirm}
+  # Temporary announcement visual, until stage photographs arrive from Globe Aroma.
+  image: {file: "", alt: "Green announcement with the words Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers", credit: "Globe Aroma and Kaaitheater", permission: granted}
   links:
     - {label: {en: "See the play", fr: "Voir la pièce", nl: "Bekijk het stuk", zh: "查看戏剧"}, url: "https://kaaitheater.be/en/agenda/26-27/trying-things-out-part-1"}
   credits: ["Silke Huysmans and Dounia Mahammed, coaching"]
@@ -149,7 +153,10 @@
     fr: "Une performance sonore d'une heure et la première transmission en direct de Radio Hectolitre, le 31 mai 2026."
     nl: "Een geluidsperformance van een uur en de eerste live-uitzending van Radio Hectolitre, op 31 mei 2026."
     zh: "一小时的声音表演，也是 Radio Hectolitre 的首次直播，2026年5月31日。"
-  image: {file: "", alt: "View from above onto a patchwork tiled floor and a lit table of instruments", credit: "Photo: Mladen Bundalo. Poster: Bel McLaughlin", permission: to-confirm}
+  image: {file: "", alt: "Performer in red on a balcony behind dark ironwork, lit in amber", credit: "Mladen Bundalo", permission: granted}
+  gallery:
+    - {file: "", alt: "Chris-Armel Iradukunda in a red shirt and pale cap, seen from behind beside a lamp", credit: "Mladen Bundalo", permission: granted}
+    - {file: "", alt: "Poster with pale letters over a spiral galaxy", credit: "Bel McLaughlin", permission: granted}
   links:
     - {label: {en: "Listen to the broadcast", fr: "Écouter l'émission", nl: "Beluister de uitzending", zh: "收听广播"}, url: "https://radio.hectolitre.space/pages/broadcasts/2026-05-31.html"}
   credits: ["Maria Stuut, voice", "Bel McLaughlin, flute and poster", "Ghazal Faghihi, clarinet", "Davide Paolillo, live electronics", "Jeremias Pérez Salerno, electric guitar, loop, minichord", "Mladen Bundalo, photography", "Nenad Pinter, web radio", "Melín Vazquez, short film"]
@@ -180,17 +187,19 @@
   sort: 2017
   featured: true
   status: finished
-  role: {en: "Actor, recruiter of foreign talent", fr: "Acteur, recruteur de talents étrangers", nl: "Acteur, werver van buitenlands talent", zh: "演员、外籍演员招募"}
+  role: {en: "Actor, recruiter of extras", fr: "Acteur, recruteur de figurants", nl: "Acteur, werver van figuranten", zh: "演员、群众演员招募"}
   place: "China"
   summary:
     en: "A feature film by Tan Bing, released in 2017."
     fr: "Un long métrage de Tan Bing, sorti en 2017."
     nl: "Een speelfilm van Tan Bing, uitgebracht in 2017."
     zh: "檀冰执导的电影《中国推销员》，2017年上映。"
-  image: {file: "", alt: "A tank and armed soldiers advancing through a smoke-filled street film set", credit: "", permission: to-confirm}
+  image: {file: "", alt: "A tank and armed soldiers advancing through a smoke-filled street film set", credit: "China Film Co., Ltd.", permission: to-confirm}
+  gallery:
+    - {file: "", alt: "Scene with Mike Tyson and actors in military costume", credit: "China Film Co., Ltd.", permission: to-confirm}
   links:
     - {label: {en: "See the film on IMDb", fr: "Voir le film sur IMDb", nl: "Bekijk de film op IMDb", zh: "在IMDb上查看"}, url: "https://www.imdb.com/title/tt6015706/"}
-  credits: ["Tan Bing, direction"]
+  credits: ["Tan Bing, direction", "China Film Co., Ltd., production"]
 
 - id: simulation-2
   title: "Simulation #2"

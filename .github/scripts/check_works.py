@@ -53,11 +53,12 @@ def check(works, root=ROOT):
             if lacking:
                 fail(f"{field} lacks {', '.join(lacking)}")
 
-        image = work["image"]
-        if image.get("permission") not in PERMISSIONS:
-            fail(f"unknown image permission {image.get('permission')!r}")
-        if image.get("file"):
-            if image["permission"] == "to-confirm":
+        for image in [work["image"]] + (work.get("gallery") or []):
+            if image.get("permission") not in PERMISSIONS:
+                fail(f"unknown image permission {image.get('permission')!r}")
+            if not image.get("file"):
+                continue
+            if image.get("permission") == "to-confirm":
                 fail("picture added before its permission is confirmed")
             if not image.get("alt") or not image.get("credit"):
                 fail("picture needs alt text and a credit")
