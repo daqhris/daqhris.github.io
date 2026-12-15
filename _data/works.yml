@@ -111,7 +111,7 @@
   sort: 2025
   featured: true
   status: finished
-  role: {en: "Cast", fr: "Distribution", nl: "Cast", zh: "演员"}
+  role: {en: "Cast and co-direction", fr: "Distribution et coréalisation", nl: "Cast en co-regie", zh: "演员、联合导演"}
   place: "Netherlands Film Festival, Brussels Art Film Festival"
   summary:
     en: "A documentary by Karina Beumer, who looks for someone to replace her in her own life."
