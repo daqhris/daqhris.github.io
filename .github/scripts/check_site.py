@@ -99,6 +99,7 @@ def check(site):
                 except ValueError as e:
                     found.append(f"structured data is not valid: {e}")
             errors += [f"{os.path.relpath(path, site)}: {e}" for e in found]
+            print(f"{os.path.relpath(path, site)}: {text.count('<img ')} pictures, {len(p.links)} links")
     return pages, errors
 
 
