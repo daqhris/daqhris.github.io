@@ -13,10 +13,32 @@
 #             `file` stays empty until the picture is in the repository.
 #             A picture marked to-confirm must not be shown on the site.
 #   gallery   optional extra pictures, same fields as image
+#   parts     optional list of ids, for a work made of other works
+#   machines  optional list of AI systems that took part: name, maker, role, evidence (public link)
 #   links     first link = main link
 #   credits   other people, as they asked to be named
 #
 # Check this file with: python3 .github/scripts/check_works.py
+
+- id: solidarity-burundi-pavilion
+  title: Solidarity Burundi Pavilion
+  voice: image
+  period: "2026"
+  sort: 2026
+  featured: true
+  status: finished
+  role: {en: "Artist", fr: "Artiste", nl: "Kunstenaar", zh: "艺术家"}
+  place: "Domus Diasporica, Pavilion of Bosnia and Herzegovina, 61st Venice Biennale"
+  summary:
+    en: "Three kinds of alien: legal, technological, cosmic. Burundi has no official pavilion in Venice; three works hung in a guest room in place of the three stars of its flag, from 9 May to 22 November 2026."
+    fr: "Trois sortes d'aliens : légal, technologique, cosmique. Le Burundi n'a pas de pavillon officiel à Venise ; trois œuvres ont occupé une chambre d'amis à la place des trois étoiles de son drapeau, du 9 mai au 22 novembre 2026."
+    nl: "Drie soorten aliens: juridisch, technologisch, kosmisch. Burundi heeft geen officieel paviljoen in Venetië; drie werken hingen in een gastenkamer in de plaats van de drie sterren van zijn vlag, van 9 mei tot 22 november 2026."
+    zh: "三种异类：法律的、技术的、宇宙的。布隆迪在威尼斯没有官方展馆；2026年5月9日至11月22日，三件作品悬挂在一间客房里，代替其国旗上的三颗星。"
+  parts: [god-bless-usa, geminis-handheld-autoportrait, awalkaday]
+  image: {file: "", alt: "Drawing of three framed works on a wall washed pale pink and green", credit: "Chris-Armel Iradukunda", permission: own}
+  links:
+    - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/venice-biennale"}
+  credits: ["Mladen Bundalo, conception of Domus Diasporica", "Isidora Živković, curator", "Sarita Vujković, commissioner"]
 
 - id: god-bless-usa
   title: God Bless The United States Of Aliens
@@ -38,6 +60,9 @@
     - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/venice-biennale"}
     - {label: {en: "Read the story", fr: "Lire le récit", nl: "Lees het verhaal", zh: "阅读小说"}, url: "https://daqhris.com/god-bless-usa/story"}
   credits: ["Claude Opus 4.7, co-direction", "Mladen Bundalo, invitation to Domus Diasporica"]
+  machines:
+    - {name: "Claude Opus 4.7", maker: "Anthropic", role: "Co-director of the performance, co-developer of the web app", evidence: "https://github.com/daqhris/god-bless-usa/commits/main/"}
+    - {name: "Kokoro-82M", maker: "hexgrad", role: "Voices", evidence: "https://github.com/daqhris/god-bless-usa"}
 
 - id: walking-memories
   title: Walking Memories
@@ -93,7 +118,9 @@
     fr: "Un documentaire de Karina Beumer, qui cherche quelqu'un pour la remplacer dans sa propre vie."
     nl: "Een documentaire van Karina Beumer, die iemand zoekt om haar te vervangen in haar eigen leven."
     zh: "Karina Beumer 执导的纪录片：她寻找一个人，在自己的生活中取代自己。"
-  image: {file: "", alt: "Chris-Armel Iradukunda writing on a laptop at a blue table, scene from the documentary", credit: "Studio Ruba. Poster: Elisabeth Enthoven", permission: granted}
+  image: {file: "", alt: "Chris-Armel Iradukunda writing on a laptop at a blue table, scene from the documentary", credit: "Studio Ruba", permission: granted}
+  gallery:
+    - {file: "", alt: "Film poster: a person at the controls of a red clay cockpit, under the title De Originele Karina Beumer", credit: "Elisabeth Enthoven, Studio Ruba", permission: granted}
   links:
     - {label: {en: "See the film", fr: "Voir le film", nl: "Bekijk de film", zh: "查看影片"}, url: "https://studioruba.com/en/project/the-original-karina-beumer/"}
   credits: ["Karina Beumer, direction", "Studio Ruba, production"]
@@ -194,9 +221,9 @@
     fr: "Un long métrage de Tan Bing, sorti en 2017."
     nl: "Een speelfilm van Tan Bing, uitgebracht in 2017."
     zh: "檀冰执导的电影《中国推销员》，2017年上映。"
-  image: {file: "", alt: "A tank and armed soldiers advancing through a smoke-filled street film set", credit: "China Film Co., Ltd.", permission: to-confirm}
+  image: {file: "", alt: "A tank and armed soldiers advancing through a smoke-filled street film set", credit: "China Film Co., Ltd.", permission: granted}
   gallery:
-    - {file: "", alt: "Scene with Mike Tyson and actors in military costume", credit: "China Film Co., Ltd.", permission: to-confirm}
+    - {file: "", alt: "Scene with Mike Tyson and actors in military costume", credit: "China Film Co., Ltd.", permission: granted}
   links:
     - {label: {en: "See the film on IMDb", fr: "Voir le film sur IMDb", nl: "Bekijk de film op IMDb", zh: "在IMDb上查看"}, url: "https://www.imdb.com/title/tt6015706/"}
   credits: ["Tan Bing, direction", "China Film Co., Ltd., production"]
@@ -239,24 +266,46 @@
     - {label: {en: "See the exhibition", fr: "Voir l'exposition", nl: "Bekijk de tentoonstelling", zh: "查看展览"}, url: "https://exhibition.awalkaday.art/hectolitre"}
   credits: []
 
-- id: textile-works
-  title: "Passport and Gemini's Handheld Autoportrait"
+- id: geminis-handheld-autoportrait
+  title: "Gemini's Handheld Autoportrait"
   voice: image
   period: "2025"
   sort: 2025
   featured: false
   status: finished
   role: {en: "Artist", fr: "Artiste", nl: "Kunstenaar", zh: "艺术家"}
-  place: "WONDER Creativity Festival, Kortrijk"
+  place: "Kortrijk, 2025. Solidarity Burundi Pavilion, Venice, 2026"
   summary:
-    en: "A stitched travel document for photographs, and an embroidered self-portrait drawn by Gemini 2.5 Pro."
-    fr: "Un document de voyage cousu pour des photographies, et un autoportrait brodé dessiné par Gemini 2.5 Pro."
-    nl: "Een genaaid reisdocument voor foto's, en een geborduurd zelfportret getekend door Gemini 2.5 Pro."
-    zh: "一本为照片缝制的旅行证件，以及由 Gemini 2.5 Pro 绘制的刺绣自画像。"
+    en: "The technological alien: an AI's self-portrait, drawn as a growing spiral by Gemini 2.5 Pro and embroidered on laser-cut cloth."
+    fr: "L'alien technologique : l'autoportrait d'une IA, dessiné en spirale par Gemini 2.5 Pro et brodé sur un tissu découpé au laser."
+    nl: "De technologische alien: het zelfportret van een AI, door Gemini 2.5 Pro getekend als een groeiende spiraal en geborduurd op lasergesneden stof."
+    zh: "技术的异类：一个人工智能的自画像，由 Gemini 2.5 Pro 绘成生长的螺旋，再绣于激光切割的布料上。"
+  machines:
+    - {name: "Gemini 2.5 Pro", maker: "Google DeepMind", role: "Author of the self-portrait drawing", evidence: "https://daqhris.com/god-bless-usa/pavilion.html"}
+  image: {file: "", alt: "Drawing after the textile: a spiral of red dots inside a red circle on khaki cloth", credit: "Chris-Armel Iradukunda", permission: own}
+  links:
+    - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/god-bless-usa/pavilion.html"}
+    - {label: {en: "Read the workshop notes", fr: "Lire les notes d'atelier", nl: "Lees de ateliernotities", zh: "阅读工作坊笔记"}, url: "https://daqhris.com/OpenDesignLab-Textile/"}
+  credits: ["Open Design Lab", "Martin DeVido, pen plotter"]
+
+- id: passport
+  title: "Passport: Travel Document For My Photos"
+  voice: image
+  period: "2025–2026"
+  sort: 2026
+  featured: false
+  status: finished
+  role: {en: "Artist", fr: "Artiste", nl: "Kunstenaar", zh: "艺术家"}
+  place: "WONDER Creativity Festival, Kortrijk. Kunsthal Gent"
+  summary:
+    en: "A textile travel document, stitched for photographs of Belgium."
+    fr: "Un document de voyage en textile, cousu pour des photographies de Belgique."
+    nl: "Een textielen reisdocument, genaaid voor foto's van België."
+    zh: "一本为比利时照片缝制的布质旅行证件。"
   image: {file: "", alt: "", credit: "", permission: to-confirm}
   links:
     - {label: {en: "Read the workshop notes", fr: "Lire les notes d'atelier", nl: "Lees de ateliernotities", zh: "阅读工作坊笔记"}, url: "https://daqhris.com/OpenDesignLab-Textile/"}
-  credits: ["Open Design Lab", "Gemini 2.5 Pro, drawing", "Martin DeVido, pen plotter"]
+  credits: ["Open Design Lab"]
 
 - id: twofold-alienated
   title: Twofold Alienated
@@ -332,7 +381,9 @@
   image: {file: "", alt: "", credit: "", permission: to-confirm}
   links:
     - {label: {en: "Open the app", fr: "Ouvrir l'application", nl: "Open de app", zh: "打开应用"}, url: "https://mission-enrollment.daqhris.com/"}
-  credits: ["Devin AI, development assistance"]
+  credits: []
+  machines:
+    - {name: "Devin", maker: "Cognition", role: "Development partner", evidence: "https://github.com/daqhris/MissionEnrollment"}
 
 - id: zinneke-rescue-mission
   title: Zinneke Rescue Mission

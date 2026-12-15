@@ -64,6 +64,14 @@ def check(works, root=ROOT):
                 fail("picture needs alt text and a credit")
             if not os.path.isfile(os.path.join(root, image["file"].lstrip("/"))):
                 fail(f"picture not found: {image['file']}")
+        for machine in work.get("machines") or []:
+            lacking = [k for k in ("name", "maker", "role", "evidence") if not machine.get(k)]
+            if lacking:
+                fail(f"machine entry lacks {', '.join(lacking)}")
+    for work in works:
+        for part in work.get("parts") or []:
+            if part not in seen:
+                errors.append(f"{work.get('id')}: unknown part {part!r}")
     return errors
 
 

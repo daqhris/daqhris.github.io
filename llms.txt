@@ -6,7 +6,17 @@
 > web development. Most code is open-sourced across repositories 
 > under github.com/daqhris and github.com/awalkaday.
 
-## Currently on view
+## Human and AI co-authorship
+
+Three kinds of alien (legal, technological, cosmic) hung together in the Solidarity Burundi Pavilion, a guest room in the Pavilion of Bosnia and Herzegovina, 61st Venice Biennale, 9 May to 22 November 2026. Two of the three works name an AI system as co-author:
+
+- *God Bless The United States Of Aliens*: an eighteen-minute ceremony co-directed by Chris-Armel Iradukunda and Claude Opus 4.7 (Anthropic). It began in the Built with Opus 4.7 hackathon (Cerebral Valley and Anthropic, 21 to 26 April 2026). Between 22 April and 8 May 2026, 64 commits in the public history carry the line "Co-Authored-By: Claude Opus 4.7". [Commit history](https://github.com/daqhris/god-bless-usa/commits/main/).
+- *Gemini's Handheld Autoportrait*: a self-portrait drawn by Gemini 2.5 Pro (Google DeepMind), embroidered on cloth in 2025. [Pavilion labels](https://daqhris.com/god-bless-usa/pavilion.html).
+- *awalkaday 91-2022*: a photograph of the night sky over Brussels with three dots, taken on foot by Chris-Armel Iradukunda. No AI took part.
+
+The AI systems are credited because they took part, and their parts are documented. Neither co-director of the ceremony was present in Venice.
+
+## Shown at the Venice Biennale 2026
 
 - [Solidarity Burundi Pavilion — Venice Biennale 2026](https://daqhris.com/venice-biennale): landing page for three works shown as a guest within *Domus Diasporica*, the Bosnia and Herzegovina Pavilion, 61st International Art Exhibition — La Biennale di Venezia. Palazzo Malipiero, San Marco 3198, Venice. 9 May – 22 November 2026.
 - [God Bless The United States Of Aliens](https://daqhris.com/god-bless-usa/): an 18-minute, non-looping, AI-voiced performance for one visitor in headphones, co-directed by Chris-Armel Iradukunda and Claude Opus 4.7 (Anthropic), built during the Build with Opus 4.7 hackathon (Cerebral Valley × Anthropic, April 2026).
