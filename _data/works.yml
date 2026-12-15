@@ -8,7 +8,7 @@
 #   period    years as text; `sort` is the year used for ordering (the latest year)
 #   featured  true = eligible for the landing page
 #   status    finished | ongoing | draft
-#   role, place, summary   role and summary exist in en, fr, nl and zh
+#   role, place, summary   in en, fr, nl and zh; place may be one text when it is the same everywhere
 #   image     credit and permission: own | granted | to-confirm.
 #             width and height in pixels; alt in the four languages;
 #             a smaller copy with the same name ending in -600 sits beside the file.
@@ -18,7 +18,8 @@
 #   parts     optional list of ids, for a work made of other works
 #   machines  optional list of AI systems that took part: name, maker, role, evidence (public link)
 #   links     first link = main link
-#   credits   other people, as they asked to be named
+#   credits   other people, as they asked to be named; one text, or one per language
+#             (AI systems go under machines, not here)
 #
 # Check this file with: python3 .github/scripts/check_works.py
 
@@ -30,7 +31,7 @@
   featured: true
   status: finished
   role: {en: "Artist", fr: "Artiste", nl: "Kunstenaar", zh: "艺术家"}
-  place: "Domus Diasporica, Pavilion of Bosnia and Herzegovina, 61st Venice Biennale"
+  place: {en: "Domus Diasporica, Pavilion of Bosnia and Herzegovina, 61st Venice Biennale", fr: "Domus Diasporica, pavillon de la Bosnie-Herzégovine, 61e Biennale de Venise", nl: "Domus Diasporica, paviljoen van Bosnië en Herzegovina, 61e Biënnale van Venetië", zh: "Domus Diasporica，波斯尼亚和黑塞哥维那馆，第61届威尼斯双年展"}
   summary:
     en: "Three kinds of alien: legal, technological, cosmic. Burundi has no official pavilion in Venice; three works hung in a guest room in place of the three stars of its flag, from 9 May to 22 November 2026."
     fr: "Trois sortes d'aliens : légal, technologique, cosmique. Le Burundi n'a pas de pavillon officiel à Venise ; trois œuvres ont occupé une chambre d'amis à la place des trois étoiles de son drapeau, du 9 mai au 22 novembre 2026."
@@ -40,7 +41,10 @@
   image: {file: "/image/works/solidarity-burundi-pavilion.webp", width: 1400, height: 1400, alt: {en: "Drawing of three framed works on a wall washed pale pink and green, placed like the three stars of the flag of Burundi", fr: "Dessin de trois œuvres encadrées sur un mur rose et vert pâle, disposées comme les trois étoiles du drapeau du Burundi", nl: "Tekening van drie ingelijste werken op een bleekroze en groene muur, geplaatst als de drie sterren van de vlag van Burundi", zh: "三件带框作品的示意图，挂在淡粉与淡绿的墙上，排列如布隆迪国旗上的三颗星"}, credit: "Chris-Armel Iradukunda", permission: own}
   links:
     - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/venice-biennale"}
-  credits: ["Mladen Bundalo, conception of Domus Diasporica", "Isidora Živković, curator", "Sarita Vujković, commissioner"]
+  credits:
+    - {en: "Mladen Bundalo, conception of Domus Diasporica", fr: "Mladen Bundalo, conception de Domus Diasporica", nl: "Mladen Bundalo, concept van Domus Diasporica", zh: "Mladen Bundalo，Domus Diasporica 构思"}
+    - {en: "Isidora Živković, curator", fr: "Isidora Živković, commissaire d'exposition", nl: "Isidora Živković, curator", zh: "Isidora Živković，策展人"}
+    - {en: "Sarita Vujković, commissioner", fr: "Sarita Vujković, commissaire du pavillon", nl: "Sarita Vujković, commissaris", zh: "Sarita Vujković，展馆专员"}
 
 - id: god-bless-usa
   title: God Bless The United States Of Aliens
@@ -50,7 +54,7 @@
   featured: true
   status: finished
   role: {en: "Author, co-director", fr: "Auteur, codirecteur", nl: "Auteur, co-regisseur", zh: "作者、联合导演"}
-  place: "Domus Diasporica, Pavilion of Bosnia and Herzegovina, 61st Venice Biennale"
+  place: {en: "Domus Diasporica, Pavilion of Bosnia and Herzegovina, 61st Venice Biennale", fr: "Domus Diasporica, pavillon de la Bosnie-Herzégovine, 61e Biennale de Venise", nl: "Domus Diasporica, paviljoen van Bosnië en Herzegovina, 61e Biënnale van Venetië", zh: "Domus Diasporica，波斯尼亚和黑塞哥维那馆，第61届威尼斯双年展"}
   summary:
     en: "An AI-voiced performance for one visitor with headphones. Eighteen minutes: a surveillance report, a ceremony, a set of protesting prayers."
     fr: "Une performance aux voix d'IA, pour une seule personne au casque. Dix-huit minutes : un rapport de surveillance, une cérémonie, des prières contestataires."
@@ -61,10 +65,11 @@
     - {label: {en: "Enter the ceremony", fr: "Entrer dans la cérémonie", nl: "Betreed de ceremonie", zh: "进入仪式"}, url: "https://daqhris.com/god-bless-usa/"}
     - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/venice-biennale"}
     - {label: {en: "Read the story", fr: "Lire le récit", nl: "Lees het verhaal", zh: "阅读小说"}, url: "https://daqhris.com/god-bless-usa/story"}
-  credits: ["Claude Opus 4.7, co-direction", "Mladen Bundalo, invitation to Domus Diasporica"]
+  credits:
+    - {en: "Mladen Bundalo, invitation to Domus Diasporica", fr: "Mladen Bundalo, invitation à Domus Diasporica", nl: "Mladen Bundalo, uitnodiging voor Domus Diasporica", zh: "Mladen Bundalo，Domus Diasporica 邀请人"}
   machines:
-    - {name: "Claude Opus 4.7", maker: "Anthropic", role: "Co-director of the performance, co-developer of the web app", evidence: "https://github.com/daqhris/god-bless-usa/commits/main/"}
-    - {name: "Kokoro-82M", maker: "hexgrad", role: "Voices", evidence: "https://github.com/daqhris/god-bless-usa"}
+    - {name: "Claude Opus 4.7", maker: "Anthropic", role: {en: "Co-director of the performance, co-developer of the web app", fr: "Codirection de la performance, codéveloppement de l'application web", nl: "Co-regie van de performance, medeontwikkeling van de webapp", zh: "表演联合导演、网页应用联合开发"}, evidence: "https://github.com/daqhris/god-bless-usa/commits/main/"}
+    - {name: "Kokoro-82M", maker: "hexgrad", role: {en: "Voices", fr: "Voix", nl: "Stemmen", zh: "配音"}, evidence: "https://github.com/daqhris/god-bless-usa"}
 
 - id: walking-memories
   title: Walking Memories
@@ -74,7 +79,7 @@
   featured: true
   status: draft
   role: {en: "Author, designer", fr: "Auteur, graphiste", nl: "Auteur, vormgever", zh: "作者、设计"}
-  place: "Online"
+  place: {en: "Online", fr: "En ligne", nl: "Online", zh: "网络"}
   summary:
     en: "An artist's book without papers, in progress. Eight years of walks across Belgium in 263 photographs. No ISBN yet; each revision is recorded in git."
     fr: "Un livre d'artiste sans papiers, en cours d'écriture. Huit ans de marche à travers la Belgique en 263 photographies. Pas encore d'ISBN ; chaque révision est consignée dans git."
@@ -94,7 +99,7 @@
   featured: true
   status: finished
   role: {en: "Photographer, developer", fr: "Photographe, développeur", nl: "Fotograaf, ontwikkelaar", zh: "摄影师、开发者"}
-  place: "Belgium"
+  place: {en: "Belgium", fr: "Belgique", nl: "België", zh: "比利时"}
   summary:
     en: "263 black-and-white photographs taken on foot across Belgium. Each one is published on Ethereum under the same name and can be collected."
     fr: "263 photographies en noir et blanc prises à pied à travers la Belgique. Chacune est publiée sur Ethereum sous le même nom et peut être collectionnée."
@@ -135,7 +140,9 @@
     - {id: second, file: "/image/works/karina-beumer-poster.webp", width: 843, height: 1200, alt: {en: "Film poster: a person at the controls of a red clay cockpit, under the title De Originele Karina Beumer", fr: "Affiche du film : une personne aux commandes d'un cockpit en argile rouge, sous le titre De Originele Karina Beumer", nl: "Filmaffiche: iemand aan het stuur van een cockpit van rode klei, onder de titel De Originele Karina Beumer", zh: "电影海报：一人坐在红色黏土驾驶舱中，上方为片名 De Originele Karina Beumer"}, credit: "Elisabeth Enthoven", permission: granted}
   links:
     - {label: {en: "See the film", fr: "Voir le film", nl: "Bekijk de film", zh: "查看影片"}, url: "https://studioruba.com/en/project/the-original-karina-beumer/"}
-  credits: ["Karina Beumer, direction", "Studio Ruba, production"]
+  credits:
+    - {en: "Karina Beumer, direction", fr: "Karina Beumer, réalisation", nl: "Karina Beumer, regie", zh: "Karina Beumer，导演"}
+    - {en: "Studio Ruba, production", fr: "Studio Ruba, production", nl: "Studio Ruba, productie", zh: "Studio Ruba，制作"}
 
 - id: parades
   title: Parades
@@ -145,7 +152,7 @@
   featured: true
   status: ongoing
   role: {en: "Co-dramaturge, artistic adviser", fr: "Co-dramaturge, conseil artistique", nl: "Co-dramaturg, artistiek adviseur", zh: "联合戏剧构作、艺术顾问"}
-  place: "Wolubilis and La Balsamine, Brussels"
+  place: {en: "Wolubilis and La Balsamine, Brussels", fr: "Wolubilis et La Balsamine, Bruxelles", nl: "Wolubilis en La Balsamine, Brussel", zh: "布鲁塞尔 Wolubilis 与 La Balsamine"}
   summary:
     en: "A participatory performance in public space about plurality and harassment, by Hyacinthe Hennae."
     fr: "Une performance participative dans l'espace public sur la pluralité et le harcèlement, de Hyacinthe Hennae."
@@ -156,7 +163,8 @@
     - {id: second, file: "/image/works/parades-dance.webp", width: 1400, height: 934, alt: {en: "Three dancers laughing around an orange bench at the end of the performance", fr: "Trois personnes dansant et riant autour d'un banc orange à la fin de la performance", nl: "Drie lachende dansers rond een oranje bank aan het einde van de performance", zh: "演出结束时，三位舞者围着橙色长凳欢笑"}, credit: "Maël Crespo", permission: granted}
   links:
     - {label: {en: "See the project", fr: "Voir le projet", nl: "Bekijk het project", zh: "查看项目"}, url: "https://parades-asbl.com/"}
-  credits: ["Hyacinthe Hennae, conception and direction"]
+  credits:
+    - {en: "Hyacinthe Hennae, conception and direction", fr: "Hyacinthe Hennae, conception et mise en scène", nl: "Hyacinthe Hennae, concept en regie", zh: "Hyacinthe Hennae，构思与导演"}
 
 - id: reves-lucides
   title: "Rêves lucides d'une santé sans papiers"
@@ -166,7 +174,7 @@
   featured: true
   status: finished
   role: {en: "Author, performer", fr: "Auteur, interprète", nl: "Auteur, performer", zh: "编剧、表演者"}
-  place: "Kaaistudios, Brussels"
+  place: {en: "Kaaistudios, Brussels", fr: "Kaaistudio's, Bruxelles", nl: "Kaaistudio's, Brussel", zh: "布鲁塞尔 Kaaistudios"}
   summary:
     en: "A play that dreams of healthcare asking for no papers. The audience steps into the scenes and replays them."
     fr: "Une pièce qui rêve de soins de santé sans exigence de papiers. Le public entre dans les scènes et les rejoue."
@@ -176,7 +184,8 @@
   image: {file: "/image/works/reves-lucides.webp", width: 1080, height: 1350, alt: {en: "Green announcement with the words Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers", fr: "Annonce verte avec les mots Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers", nl: "Groene aankondiging met de woorden Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers", zh: "绿色预告图，文字为 Chris-Armel Iradukunda, Rêves lucides d'une santé sans papiers"}, credit: "Globe Aroma, Kaaitheater", permission: granted}
   links:
     - {label: {en: "See the play", fr: "Voir la pièce", nl: "Bekijk het stuk", zh: "查看戏剧"}, url: "https://kaaitheater.be/en/agenda/26-27/trying-things-out-part-1"}
-  credits: ["Silke Huysmans and Dounia Mahammed, coaching"]
+  credits:
+    - {en: "Silke Huysmans and Dounia Mahammed, coaching", fr: "Silke Huysmans et Dounia Mahammed, accompagnement", nl: "Silke Huysmans en Dounia Mahammed, begeleiding", zh: "Silke Huysmans 与 Dounia Mahammed，指导"}
 
 - id: time-board-mother-control
   title: Time Board Mother Control
@@ -186,7 +195,7 @@
   featured: true
   status: finished
   role: {en: "Voice", fr: "Voix", nl: "Stem", zh: "人声"}
-  place: "Hectolitre, Brussels"
+  place: {en: "Hectolitre, Brussels", fr: "Hectolitre, Bruxelles", nl: "Hectolitre, Brussel", zh: "布鲁塞尔 Hectolitre"}
   summary:
     en: "A one-hour sound performance and the first live transmission of Radio Hectolitre, on 31 May 2026."
     fr: "Une performance sonore d'une heure et la première transmission en direct de Radio Hectolitre, le 31 mai 2026."
@@ -198,7 +207,15 @@
     - {id: second, file: "/image/works/time-board-poster.webp", width: 1400, height: 1400, alt: {en: "Poster with pale letters over a spiral galaxy", fr: "Affiche aux lettres pâles sur une galaxie spirale", nl: "Affiche met bleke letters over een spiraalstelsel", zh: "海报：螺旋星系上的浅色字母"}, credit: "Bel McLaughlin", permission: granted}
   links:
     - {label: {en: "Listen to the broadcast", fr: "Écouter l'émission", nl: "Beluister de uitzending", zh: "收听广播"}, url: "https://radio.hectolitre.space/pages/broadcasts/2026-05-31.html"}
-  credits: ["Maria Stuut, voice", "Bel McLaughlin, flute and poster", "Ghazal Faghihi, clarinet", "Davide Paolillo, live electronics", "Jeremias Pérez Salerno, electric guitar, loop, minichord", "Mladen Bundalo, photography", "Nenad Pinter, web radio", "Melín Vazquez, short film"]
+  credits:
+    - {en: "Maria Stuut, voice", fr: "Maria Stuut, voix", nl: "Maria Stuut, stem", zh: "Maria Stuut，人声"}
+    - {en: "Bel McLaughlin, flute and poster", fr: "Bel McLaughlin, flûte et affiche", nl: "Bel McLaughlin, fluit en affiche", zh: "Bel McLaughlin，长笛与海报"}
+    - {en: "Ghazal Faghihi, clarinet", fr: "Ghazal Faghihi, clarinette", nl: "Ghazal Faghihi, klarinet", zh: "Ghazal Faghihi，单簧管"}
+    - {en: "Davide Paolillo, live electronics", fr: "Davide Paolillo, électronique en direct", nl: "Davide Paolillo, live-elektronica", zh: "Davide Paolillo，现场电子乐"}
+    - {en: "Jeremias Pérez Salerno, electric guitar, loop, minichord", fr: "Jeremias Pérez Salerno, guitare électrique, loop, minichord", nl: "Jeremias Pérez Salerno, elektrische gitaar, loop, minichord", zh: "Jeremias Pérez Salerno，电吉他、循环、minichord"}
+    - {en: "Mladen Bundalo, photography", fr: "Mladen Bundalo, photographie", nl: "Mladen Bundalo, fotografie", zh: "Mladen Bundalo，摄影"}
+    - {en: "Nenad Pinter, web radio", fr: "Nenad Pinter, webradio", nl: "Nenad Pinter, webradio", zh: "Nenad Pinter，网络电台"}
+    - {en: "Melín Vazquez, short film", fr: "Melín Vazquez, court métrage", nl: "Melín Vazquez, kortfilm", zh: "Melín Vazquez，短片"}
 
 - id: doublement-aliene
   title: Doublement Aliéné
@@ -208,17 +225,17 @@
   featured: true
   status: ongoing
   role: {en: "Author, director", fr: "Auteur, metteur en scène", nl: "Auteur, regisseur", zh: "编剧、导演"}
-  place: "La Fonderie, Brussels"
+  place: {en: "La Fonderie, Brussels", fr: "La Fonderie, Bruxelles", nl: "La Fonderie, Brussel", zh: "布鲁塞尔 La Fonderie"}
   summary:
     en: "A theatre prototype with cyclists, a relay costume and an AI assistant, made during CIFAS Constellations 2025."
     fr: "Un prototype de théâtre avec des cyclistes, un costume relais et une assistante IA, créé lors de Constellations 2025 du CIFAS."
     nl: "Een theaterprototype met fietsers, een estafettekostuum en een AI-assistent, gemaakt tijdens CIFAS Constellations 2025."
     zh: "一个戏剧原型：骑行者、接力服装与人工智能助手，创作于 CIFAS Constellations 2025。"
-  # Photographer named by daqhris as likely; confirm with her, then set permission to granted.
-  image: {file: "/image/works/doublement-aliene.webp", width: 1200, height: 900, alt: {en: "A bicycle fixed on a wooden stand inside a chalk rectangle on a stage floor", fr: "Un vélo fixé sur un support en bois dans un rectangle de craie sur une scène", nl: "Een fiets op een houten standaard in een krijtrechthoek op een podiumvloer", zh: "舞台地板上，粉笔方框内固定在木架上的自行车"}, credit: "Anna Rispoli", permission: own}
+  image: {file: "/image/works/doublement-aliene.webp", width: 1200, height: 900, alt: {en: "A bicycle fixed on a wooden stand inside a chalk rectangle on a stage floor", fr: "Un vélo fixé sur un support en bois dans un rectangle de craie sur une scène", nl: "Een fiets op een houten standaard in een krijtrechthoek op een podiumvloer", zh: "舞台地板上，粉笔方框内固定在木架上的自行车"}, credit: "Anna Rispoli", permission: granted}
   links:
     - {label: {en: "See the prototype", fr: "Voir le prototype", nl: "Bekijk het prototype", zh: "查看原型"}, url: "https://doublement-aliene.daqhris.com"}
-  credits: ["CIFAS, Constellations 2025"]
+  credits:
+    - "CIFAS, Constellations 2025"
 
 - id: china-salesman
   title: China Salesman
@@ -228,7 +245,7 @@
   featured: true
   status: finished
   role: {en: "Actor, recruiter of extras", fr: "Acteur, recruteur de figurants", nl: "Acteur, werver van figuranten", zh: "演员、群众演员招募"}
-  place: "China"
+  place: {en: "China", fr: "Chine", nl: "China", zh: "中国"}
   summary:
     en: "A feature film by Tan Bing, released in 2017."
     fr: "Un long métrage de Tan Bing, sorti en 2017."
@@ -239,7 +256,9 @@
     - {id: second, file: "/image/works/china-salesman-crew.webp", width: 1080, height: 720, alt: {en: "Scene with Mike Tyson and actors in military costume", fr: "Scène avec Mike Tyson et des acteurs en costume militaire", nl: "Scène met Mike Tyson en acteurs in militair kostuum", zh: "与 Mike Tyson 及身着军装的演员同场的剧照"}, credit: "China Film Co., Ltd.", permission: granted}
   links:
     - {label: {en: "See the film on IMDb", fr: "Voir le film sur IMDb", nl: "Bekijk de film op IMDb", zh: "在IMDb上查看"}, url: "https://www.imdb.com/title/tt6015706/"}
-  credits: ["Tan Bing, direction", "China Film Co., Ltd., production"]
+  credits:
+    - {en: "Tan Bing, direction", fr: "Tan Bing, réalisation", nl: "Tan Bing, regie", zh: "檀冰，导演"}
+    - {en: "China Film Co., Ltd., production", fr: "China Film Co., Ltd., production", nl: "China Film Co., Ltd., productie", zh: "中国电影股份有限公司，制作"}
 
 - id: simulation-2
   title: "Simulation #2"
@@ -287,19 +306,21 @@
   featured: false
   status: finished
   role: {en: "Artist", fr: "Artiste", nl: "Kunstenaar", zh: "艺术家"}
-  place: "Kortrijk, 2025. Solidarity Burundi Pavilion, Venice, 2026"
+  place: {en: "Kortrijk, 2025. Solidarity Burundi Pavilion, Venice, 2026", fr: "Courtrai, 2025. Solidarity Burundi Pavilion, Venise, 2026", nl: "Kortrijk, 2025. Solidarity Burundi Pavilion, Venetië, 2026", zh: "科特赖克，2025年。布隆迪团结馆，威尼斯，2026年"}
   summary:
     en: "The technological alien: an AI's self-portrait, drawn as a growing spiral by Gemini 2.5 Pro and embroidered on laser-cut cloth."
     fr: "L'alien technologique : l'autoportrait d'une IA, dessiné en spirale par Gemini 2.5 Pro et brodé sur un tissu découpé au laser."
     nl: "De technologische alien: het zelfportret van een AI, door Gemini 2.5 Pro getekend als een groeiende spiraal en geborduurd op lasergesneden stof."
     zh: "技术的异类：一个人工智能的自画像，由 Gemini 2.5 Pro 绘成生长的螺旋，再绣于激光切割的布料上。"
   machines:
-    - {name: "Gemini 2.5 Pro", maker: "Google DeepMind", role: "Author of the self-portrait drawing", evidence: "https://daqhris.com/god-bless-usa/pavilion.html"}
+    - {name: "Gemini 2.5 Pro", maker: "Google DeepMind", role: {en: "Author of the self-portrait drawing", fr: "Auteur du dessin de l'autoportrait", nl: "Maker van de zelfportrettekening", zh: "自画像绘制者"}, evidence: "https://daqhris.com/god-bless-usa/pavilion.html"}
   image: {file: "/image/works/geminis-handheld-autoportrait.webp", width: 900, height: 900, alt: {en: "Drawing after the textile: a spiral of red dots inside a red circle on khaki cloth", fr: "Dessin d'après le textile : une spirale de points rouges dans un cercle rouge sur un tissu kaki", nl: "Tekening naar het textielwerk: een spiraal van rode stippen in een rode cirkel op kaki stof", zh: "根据织物作品绘制：卡其色布上，红圈内一片螺旋排列的红点"}, credit: "Chris-Armel Iradukunda", permission: own}
   links:
     - {label: {en: "See the pavilion", fr: "Voir le pavillon", nl: "Bekijk het paviljoen", zh: "参观展馆"}, url: "https://daqhris.com/god-bless-usa/pavilion.html"}
     - {label: {en: "Read the workshop notes", fr: "Lire les notes d'atelier", nl: "Lees de ateliernotities", zh: "阅读工作坊笔记"}, url: "https://daqhris.com/OpenDesignLab-Textile/"}
-  credits: ["Open Design Lab", "Martin DeVido, pen plotter"]
+  credits:
+    - "Open Design Lab"
+    - {en: "Martin DeVido, pen plotter", fr: "Martin DeVido, traceur", nl: "Martin DeVido, penplotter", zh: "Martin DeVido，绘图仪"}
 
 - id: passport
   title: "Passport: Travel Document For My Photos"
@@ -309,7 +330,7 @@
   featured: false
   status: finished
   role: {en: "Artist", fr: "Artiste", nl: "Kunstenaar", zh: "艺术家"}
-  place: "WONDER Creativity Festival, Kortrijk. Kunsthal Gent"
+  place: {en: "WONDER Creativity Festival, Kortrijk. Kunsthal Gent", fr: "WONDER Creativity Festival, Courtrai. Kunsthal Gent", nl: "WONDER Creativity Festival, Kortrijk. Kunsthal Gent", zh: "科特赖克 WONDER 创意节；根特 Kunsthal Gent"}
   summary:
     en: "A textile travel document, stitched for photographs of Belgium."
     fr: "Un document de voyage en textile, cousu pour des photographies de Belgique."
@@ -318,7 +339,8 @@
   image: {file: "", alt: "", credit: "", permission: to-confirm}
   links:
     - {label: {en: "Read the workshop notes", fr: "Lire les notes d'atelier", nl: "Lees de ateliernotities", zh: "阅读工作坊笔记"}, url: "https://daqhris.com/OpenDesignLab-Textile/"}
-  credits: ["Open Design Lab"]
+  credits:
+    - "Open Design Lab"
 
 - id: twofold-alienated
   title: Twofold Alienated
@@ -328,7 +350,7 @@
   featured: false
   status: finished
   role: {en: "Author", fr: "Auteur", nl: "Auteur", zh: "作者"}
-  place: "Base blockchain"
+  place: {en: "Base blockchain", fr: "Blockchain Base", nl: "Base-blockchain", zh: "Base 区块链"}
   summary:
     en: "A short story published as a token on the Base blockchain, later staged as Doublement Aliéné."
     fr: "Une nouvelle publiée sous forme de jeton sur la blockchain Base, puis mise en scène sous le titre Doublement Aliéné."
@@ -347,7 +369,7 @@
   featured: false
   status: ongoing
   role: {en: "Developer", fr: "Développeur", nl: "Ontwikkelaar", zh: "开发者"}
-  place: "Hectolitre, Brussels"
+  place: {en: "Hectolitre, Brussels", fr: "Hectolitre, Bruxelles", nl: "Hectolitre, Brussel", zh: "布鲁塞尔 Hectolitre"}
   summary:
     en: "An artist-run web radio: live transmissions, interviews with residents and sound works."
     fr: "Une webradio gérée par des artistes : émissions en direct, entretiens avec les résidents et créations sonores."
@@ -366,7 +388,7 @@
   featured: false
   status: ongoing
   role: {en: "Developer", fr: "Développeur", nl: "Ontwikkelaar", zh: "开发者"}
-  place: "Forest, Brussels"
+  place: {en: "Forest, Brussels", fr: "Forest, Bruxelles", nl: "Vorst, Brussel", zh: "布鲁塞尔 Forest"}
   summary:
     en: "The website of a participatory bike repair workshop."
     fr: "Le site web d'un atelier participatif de réparation de vélos."
@@ -375,7 +397,8 @@
   image: {file: "", alt: "", credit: "", permission: to-confirm}
   links:
     - {label: {en: "Open the site", fr: "Ouvrir le site", nl: "Open de site", zh: "打开网站"}, url: "https://cyklopper.be/"}
-  credits: ["Antoine Gelgon, visual identity and illustrations"]
+  credits:
+    - {en: "Antoine Gelgon, visual identity and illustrations", fr: "Antoine Gelgon, identité visuelle et illustrations", nl: "Antoine Gelgon, visuele identiteit en illustraties", zh: "Antoine Gelgon，视觉形象与插画"}
 
 - id: mission-enrollment
   title: Mission Enrollment
@@ -385,7 +408,7 @@
   featured: false
   status: ongoing
   role: {en: "Creator, developer", fr: "Créateur, développeur", nl: "Maker, ontwikkelaar", zh: "创作者、开发者"}
-  place: "Base blockchain"
+  place: {en: "Base blockchain", fr: "Blockchain Base", nl: "Base-blockchain", zh: "Base 区块链"}
   summary:
     en: "A web app that enrols participants in a collaborative artistic mission."
     fr: "Une application web qui inscrit les participants à une mission artistique collaborative."
@@ -396,7 +419,7 @@
     - {label: {en: "Open the app", fr: "Ouvrir l'application", nl: "Open de app", zh: "打开应用"}, url: "https://mission-enrollment.daqhris.com/"}
   credits: []
   machines:
-    - {name: "Devin", maker: "Cognition", role: "Development partner", evidence: "https://github.com/daqhris/MissionEnrollment"}
+    - {name: "Devin", maker: "Cognition", role: {en: "Development partner", fr: "Partenaire de développement", nl: "Ontwikkelingspartner", zh: "开发伙伴"}, evidence: "https://github.com/daqhris/MissionEnrollment"}
 
 - id: zinneke-rescue-mission
   title: Zinneke Rescue Mission

@@ -1,5 +1,6 @@
+# People, search engines and AI systems are welcome to read this site.
+# A guide for language models: https://daqhris.com/llms.txt
 User-agent: *
-Allow: /*.html$
-Disallow: /*/homepage/*
+Disallow: /projects/homepage/
 
 Sitemap: https://daqhris.com/sitemap.xml

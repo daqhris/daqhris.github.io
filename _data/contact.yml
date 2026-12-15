@@ -1,0 +1,15 @@
+# Texts of the Contact page.
+lead: {en: "I am not for hire at the moment, and I cannot promise a reply to every message. Here is where a message has the best chance.", fr: "Je ne suis pas disponible à l'embauche pour le moment, et je ne peux pas promettre une réponse à chaque message. Voici où un message a le plus de chances.", nl: "Ik ben momenteel niet in te huren en kan niet op elk bericht een antwoord beloven. Hier maakt een bericht de meeste kans.", zh: "我目前不接受雇佣，也无法保证回复每一条消息。以下是最有可能联系到我的方式。"}
+press: {en: "Exhibitions, screenings, press", fr: "Expositions, projections, presse", nl: "Tentoonstellingen, vertoningen, pers", zh: "展览、放映、媒体"}
+press_text: {en: "Email is read, sometimes slowly.", fr: "Les e-mails sont lus, parfois lentement.", nl: "E-mails worden gelezen, soms traag.", zh: "邮件会阅读，但有时较慢。"}
+chat: {en: "A conversation", fr: "Une conversation", nl: "Een gesprek", zh: "对话"}
+chat_text: {en: "Matrix is an open network for encrypted messages. Instagram direct messages also work.", fr: "Matrix est un réseau ouvert de messagerie chiffrée. Les messages privés sur Instagram fonctionnent aussi.", nl: "Matrix is een open netwerk voor versleutelde berichten. Privéberichten via Instagram kunnen ook.", zh: "Matrix 是一个开放的加密通讯网络。也可以通过 Instagram 私信联系。"}
+photos: {en: "Photographs", fr: "Photographies", nl: "Foto's", zh: "照片"}
+photos_text: {en: "The photographs of awalkaday.art can be collected directly, without writing first.", fr: "Les photographies d'awalkaday.art peuvent être collectionnées directement, sans écrire d'abord.", nl: "De foto's van awalkaday.art kunnen rechtstreeks verzameld worden, zonder eerst te schrijven.", zh: "awalkaday.art 的照片可直接收藏，无需事先联系。"}
+code: {en: "Code and corrections", fr: "Code et corrections", nl: "Code en correcties", zh: "代码与更正"}
+code_text: {en: "Found a mistake on this site? Open an issue on GitHub.", fr: "Une erreur sur ce site ? Ouvrez un ticket sur GitHub.", nl: "Een fout op deze site? Open een issue op GitHub.", zh: "发现本站有误？请在 GitHub 上提交 issue。"}
+meet: {en: "Or wait until we meet in person.", fr: "Ou attendez que l'on se rencontre en personne.", nl: "Of wacht tot we elkaar in het echt ontmoeten.", zh: "或者，等我们当面相遇。"}
+key: {en: "PGP key", fr: "Clé PGP", nl: "PGP-sleutel", zh: "PGP 公钥"}
+key_text: {en: "This key identifies older GitHub commits signed by daqhris. It expired on 31 January 2026, so please use Matrix for private messages.", fr: "Cette clé identifie d'anciens commits GitHub signés par daqhris. Elle a expiré le 31 janvier 2026 ; pour un message privé, préférez Matrix.", nl: "Deze sleutel identificeert oudere GitHub-commits die daqhris ondertekende. Hij verliep op 31 januari 2026; gebruik Matrix voor privéberichten.", zh: "此公钥用于识别 daqhris 早期签名的 GitHub 提交。它已于2026年1月31日过期；私密消息请使用 Matrix。"}
+key_fingerprint: {en: "Fingerprint", fr: "Empreinte", nl: "Vingerafdruk", zh: "指纹"}
+key_download: {en: "Download the key", fr: "Télécharger la clé", nl: "Download de sleutel", zh: "下载公钥"}

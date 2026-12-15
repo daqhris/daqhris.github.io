@@ -1,0 +1,3 @@
+{%- comment -%} A dated list from cv.yml or record.yml. Parameter: list {%- endcomment -%}
+{% for e in include.list %}<li><span class="small">{{ e.date }}</span><span>{% if e.url %}<a href="{{ e.url }}">{% if e.what.en %}{{ e.what[lang] }}{% else %}{{ e.what }}{% endif %}</a>{% else %}{% if e.what.en %}{{ e.what[lang] }}{% else %}{{ e.what }}{% endif %}{% endif %}{% for m in e.more %}, <a href="{{ m.url }}">{{ m.what }}</a>{% endfor %}</span></li>
+{% endfor %}

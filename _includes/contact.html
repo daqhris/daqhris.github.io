@@ -1,0 +1,19 @@
+{%- assign lang = page.lang -%}
+{%- assign t = site.data.contact -%}
+<section class="room entrance">
+  <h1>{{ site.data.i18n.contact[lang] }}</h1>
+  <p class="lead">{{ t.lead[lang] }}</p>
+  <div class="ways">
+    <div class="stack"><h2>{{ t.press[lang] }}</h2><p>{{ t.press_text[lang] }}</p><p><a class="button main" href="mailto:media@daqhris.com" translate="no">media@daqhris.com</a></p></div>
+    <div class="stack"><h2>{{ t.chat[lang] }}</h2><p>{{ t.chat_text[lang] }}</p><p class="buttons"><a class="button" href="https://matrix.to/#/@daqhris:matrix.org" translate="no">Matrix: @daqhris:matrix.org</a><a class="button" href="https://www.instagram.com/walk.day/" translate="no">Instagram: @walk.day</a></p></div>
+    <div class="stack"><h2>{{ t.photos[lang] }}</h2><p>{{ t.photos_text[lang] }}</p><p><a class="button" href="https://collect.awalkaday.art/" translate="no">collect.awalkaday.art</a></p></div>
+    <div class="stack"><h2>{{ t.code[lang] }}</h2><p>{{ t.code_text[lang] }}</p><p><a class="button" href="https://github.com/daqhris/daqhris.github.io/issues">GitHub</a></p></div>
+  </div>
+  <p class="lead">{{ t.meet[lang] }}</p>
+</section>
+<section class="room sage" id="key">
+  <h2>{{ t.key[lang] }}</h2>
+  <div class="stack"><p class="lead">{{ t.key_text[lang] }}</p>
+  <p>{{ t.key_fingerprint[lang] }}<br><code class="fingerprint" translate="no">16DD 366B F67A 9485 4577 BA68 E65F 53A3 9A2B 12E5</code></p>
+  <p><a class="button" href="/keys/Chris-A-Iradukunda_0x9A2B12E5.asc">{{ t.key_download[lang] }}</a></p></div>
+</section>

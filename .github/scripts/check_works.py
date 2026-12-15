@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check _data/works.yml: required fields, four languages, unique ids, image permissions."""
+"""Check _data: required fields of the works, unique ids, image permissions, and four languages everywhere."""
 import os
 import re
 import sys
@@ -42,6 +42,9 @@ def check(works, root=ROOT):
             fail("featured must be true or false")
 
         translated = [("role", work["role"]), ("summary", work["summary"])]
+        translated += [("place", work["place"])] if isinstance(work["place"], dict) else []
+        translated += [("credit", c) for c in work["credits"] if isinstance(c, dict)]
+        translated += [("machine role", m["role"]) for m in work.get("machines") or [] if isinstance(m.get("role"), dict)]
         if not work["links"]:
             fail("needs at least one link")
         for link in work["links"]:
@@ -81,10 +84,30 @@ def check(works, root=ROOT):
     return errors
 
 
+def check_texts(node, where):
+    """Every group of texts with an English version needs the other three languages too."""
+    errors = []
+    if isinstance(node, dict):
+        if "en" in node:
+            lacking = [lang for lang in LANGS if not str(node.get(lang) or "").strip()]
+            if lacking:
+                errors.append(f"{where}: lacks {', '.join(lacking)} for {str(node['en'])[:50]!r}")
+        else:
+            for k, v in node.items():
+                errors += check_texts(v, f"{where}.{k}")
+    elif isinstance(node, list):
+        for v in node:
+            errors += check_texts(v, where)
+    return errors
+
+
 if __name__ == "__main__":
     with open(os.path.join(ROOT, "_data", "works.yml"), encoding="utf-8") as f:
         data = yaml.safe_load(f)
     problems = check(data)
+    for name in ("about", "contact", "cv", "i18n", "landing", "record"):
+        with open(os.path.join(ROOT, "_data", name + ".yml"), encoding="utf-8") as f:
+            problems += check_texts(yaml.safe_load(f), name)
     for p in problems:
         print("ERROR", p)
     print(f"{len(data)} works checked, {len(problems)} problem(s)")

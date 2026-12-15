@@ -4,6 +4,7 @@ import json
 import os
 import sys
 from html.parser import HTMLParser
+from xml.etree import ElementTree
 
 VOID = {"meta", "link", "br", "hr", "img", "input", "source", "track", "path", "wbr"}
 
@@ -103,8 +104,28 @@ def check(site):
     return pages, errors
 
 
+def check_sitemap(site):
+    """Every address in the sitemap must exist, except those built from other repositories."""
+    home, others = "https://daqhris.com", ("/god-bless-usa/",)
+    try:
+        tree = ElementTree.parse(os.path.join(site, "sitemap.xml"))
+    except (OSError, ElementTree.ParseError) as e:
+        return [f"sitemap.xml: {e}"]
+    urls = [e.text for e in tree.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+    errors = [f"sitemap.xml: listed twice: {u}" for u in sorted({u for u in urls if urls.count(u) > 1})]
+    for url in urls + [e.get("href") for e in tree.iter("{http://www.w3.org/1999/xhtml}link")]:
+        path = url[len(home):]
+        if not url.startswith(home + "/"):
+            errors.append(f"sitemap.xml: other website: {url}")
+        elif not path.startswith(others) and not exists(site, path):
+            errors.append(f"sitemap.xml: no such page: {url}")
+    print(f"sitemap.xml: {len(urls)} addresses")
+    return errors
+
+
 if __name__ == "__main__":
     count, problems = check(sys.argv[1] if len(sys.argv) > 1 else "_site")
+    problems += check_sitemap(sys.argv[1] if len(sys.argv) > 1 else "_site")
     for problem in problems:
         print("ERROR", problem)
     print(f"{count} pages checked, {len(problems)} problem(s)")

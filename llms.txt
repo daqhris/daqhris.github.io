@@ -75,9 +75,10 @@ USA statement is representative: https://github.com/daqhris/god-bless-usa/blob/m
 
 ## About
 
-- [About](https://daqhris.com/about.html): artist biography.
-- [Contact](https://daqhris.com/contact.md): the artist is not currently available for hire.
+- [Works](https://daqhris.com/works): every work with its role, place, date, credits and AI contributors, each at a permanent address such as https://daqhris.com/works#god-bless-usa. Also in [French](https://daqhris.com/fr/works), [Dutch](https://daqhris.com/nl/works) and [Chinese](https://daqhris.com/zh/works).
+- [About](https://daqhris.com/about): biography and full record. Also in [French](https://daqhris.com/fr/about), [Dutch](https://daqhris.com/nl/about) and [Chinese](https://daqhris.com/zh/about).
+- [Contact](https://daqhris.com/contact/): email for exhibitions, screenings and press; Matrix or Instagram direct messages for a conversation. The artist is not currently available for hire.
 
 ## Optional
 
-- [Legal](https://daqhris.com/legal.html)
+- [Legal](https://daqhris.com/legal)

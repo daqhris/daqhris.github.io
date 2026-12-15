@@ -1,9 +1,16 @@
 # Interface words shared by every page. Use: {{ site.data.i18n.about[lang] }}
 languages:
-  - {code: en, label: EN, name: English, url: "/"}
-  - {code: fr, label: FR, name: Français, url: "/index/fr"}
-  - {code: nl, label: NL, name: Nederlands, url: "/index/nl"}
-  - {code: zh, label: 中文, name: 中文, url: "/index/zh"}
+  - {code: en, label: EN, name: English}
+  - {code: fr, label: FR, name: Français}
+  - {code: nl, label: NL, name: Nederlands}
+  - {code: zh, label: 中文, name: 中文}
+# Addresses of each page in the four languages; `key` in a page's front matter picks the row.
+pages:
+  home: {en: "/", fr: "/index/fr", nl: "/index/nl", zh: "/index/zh"}
+  about: {en: "/about", fr: "/fr/about", nl: "/nl/about", zh: "/zh/about"}
+  works: {en: "/works", fr: "/fr/works", nl: "/nl/works", zh: "/zh/works"}
+  contact: {en: "/contact/", fr: "/fr/contact", nl: "/nl/contact", zh: "/zh/contact"}
+works: {en: "Works", fr: "Œuvres", nl: "Werken", zh: "作品"}
 skip: {en: "Skip to the content", fr: "Aller au contenu", nl: "Naar de inhoud", zh: "跳到正文"}
 menu: {en: "Main menu", fr: "Menu principal", nl: "Hoofdmenu", zh: "主菜单"}
 choose_language: {en: "Language", fr: "Langue", nl: "Taal", zh: "语言"}

@@ -5,9 +5,9 @@
     font-display: swap;
 }
 @font-face{
-    font-family: "MillerTextRoman";
+    font-family: "Merriweather";
     font-weight:normal;
-    src:url(https://daqhris.com/style/font/MillerTextRoman.ttf) format("truetype"); /* Safari, Android, iOS */
+    src:url(https://daqhris.com/style/font/Merriweather-Regular.woff2) format("woff2"); /* Safari, Android, iOS */
     font-display: swap;
 }
 @font-face{
@@ -16,7 +16,7 @@
     src:url(https://daqhris.com/style/font/Inconsolata-Regular.ttf) format("truetype"); /* Safari, Android, iOS */
     font-display: swap;
 }
-html{background-color:#fff;color:#1d1d1f;font:1em "MillerTextRoman", serif;direction: ltr;line-height: 1.5}
+html{background-color:#fff;color:#1d1d1f;font:1em "Merriweather", serif;direction: ltr;line-height: 1.5}
 a{color:#1d1d1f;background-color:transparent;text-decoration:none;}
 a:focus, a:hover, a:active {outline-color: #3740ff; outline-style:auto}
 p{margin:0 0 .5em;padding:0;}
@@ -34,14 +34,14 @@ code{font-family:'Inconsolata', monospace;background-color: #F5F5F5;border-radiu
 .siteHeader{text-align:center;padding:1em;border-bottom:.0625em solid #CCC;box-shadow: .125em .125em .75em .25em rgba(50, 50, 50, 0.14);}/*box-shadow: third value adds blur effect and fourth value defines the spread of the shadow*/
 .siteHeader-title{border-radius:.15em;display:inline-block;line-height:1.75em;padding:.25em .5em;background-color:#3D3D3D}
 .siteHeader-title a{color:#fff}
-.siteHeader-description{font-size:.75em;margin:2em 2em 1em;font-family: "MillerTextRoman", serif;}
-.siteDescription{margin:.5em;font-family: "MillerTextRoman", serif;}
+.siteHeader-description{font-size:.75em;margin:2em 2em 1em;font-family: "Merriweather", serif;}
+.siteDescription{margin:.5em;font-family: "Merriweather", serif;}
 .siteProjects{display:inline-block;font-size:.75em;margin:.25em;}
 .siteNav{font-size:1em}
-.siteNav-pages{list-style:none;margin:.5em;padding:0;font-family: "MillerTextRoman", serif;}
+.siteNav-pages{list-style:none;margin:.5em;padding:0;font-family: "Merriweather", serif;}
 .siteNav-pages>li{display:block;margin:.05em;padding:.05em}
 .siteNav-social{list-style:none;margin:1em 0;padding:0;}
-.siteNav-social>li{display:inline-block;margin:.25em;padding:.25em;color:#3D3D3D;font-family: "MillerTextRoman", serif;}
+.siteNav-social>li{display:inline-block;margin:.25em;padding:.25em;color:#3D3D3D;font-family: "Merriweather", serif;}
 .siteNav-icons{text-align:center;color:#3D3D3D;}
 .siteNav-icons>ul{margin:1em;padding:inherit}
 .siteNav-icons>ul>li{list-style:none;display:inline-block;margin:0 .75em;}
