@@ -1,4 +1,5 @@
 _site
+_data/updated.json
 .DS_Store
 .jekyll
 .jekyll-metadata

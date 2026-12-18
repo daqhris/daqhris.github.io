@@ -1,18 +1,45 @@
+# Builds and checks every branch. On master, also publishes the result on https://daqhris.com.
+# One-time setup: Settings > Pages > Build and deployment > Source: "GitHub Actions".
+# To publish again by hand: Actions > "Build and check the site" > Run workflow, on master.
 name: Build and check the site
 on:
   pull_request:
   push:
-    branches-ignore: [master]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # Full history: needed to find when each page last changed
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: pip install pyyaml
+      - run: python3 .github/scripts/page_dates.py
       # The same Jekyll version and plugins as GitHub Pages
       - uses: actions/jekyll-build-pages@v1
         with:
           source: ./
           destination: ./_site
       - run: python3 .github/scripts/check_site.py _site
+      - if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+  deploy:
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
