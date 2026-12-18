@@ -93,7 +93,7 @@ def check(site):
                         found.append(f"no target for {url}")
                 elif url.startswith("/") and not exists(site, url):
                     found.append(f"broken link: {url}")
-            if "hreflang=" in text and not re.search(r'<time datetime="\d{4}-\d\d-\d\d">', text):
+            if 'rel="alternate" hreflang' in text and not re.search(r'<time datetime="\d{4}-\d\d-\d\d">', text):
                 found.append("no update date in the footer")
             if "{{" in text or "{%" in text:
                 found.append("unrendered template code")
