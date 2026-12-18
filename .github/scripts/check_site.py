@@ -92,8 +92,6 @@ def check(site):
                         found.append(f"no target for {url}")
                 elif url.startswith("/") and not exists(site, url):
                     found.append(f"broken link: {url}")
-            if 'rel="canonical"' in text and "<time datetime=" not in text:
-                found.append("no update date in the footer")
             if "{{" in text or "{%" in text:
                 found.append("unrendered template code")
             if p.ld:

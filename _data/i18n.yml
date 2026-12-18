@@ -23,5 +23,4 @@ elsewhere: {en: "Elsewhere", fr: "Ailleurs", nl: "Elders", zh: "其他平台"}
 source: {en: "Source code", fr: "Code source", nl: "Broncode", zh: "源代码"}
 terms: {en: "Terms and privacy", fr: "Conditions et vie privée", nl: "Voorwaarden en privacy", zh: "条款与隐私"}
 machines: {en: "For machines", fr: "Pour les machines", nl: "Voor machines", zh: "供机器阅读"}
-updated: {en: "Content updated:", fr: "Contenu mis à jour :", nl: "Inhoud bijgewerkt:", zh: "内容更新："}
 place: {en: "Brussels, Belgium", fr: "Bruxelles, Belgique", nl: "Brussel, België", zh: "比利时布鲁塞尔"}

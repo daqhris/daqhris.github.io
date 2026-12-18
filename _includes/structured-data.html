@@ -1,15 +1,7 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@graph": [{% assign updated = site.data.updated[page.canonical] %}
-    {
-      "@type": "WebPage",
-      "@id": "https://daqhris.com{{ page.canonical }}",
-      "name": {{ page.title | jsonify }},
-      "inLanguage": {{ lang | jsonify }},{% if updated %}
-      "dateModified": {{ updated.date | jsonify }},{% endif %}
-      "about": {"@id": "https://daqhris.com/#person"}
-    },
+  "@graph": [
     {
       "@type": "Person",
       "@id": "https://daqhris.com/#person",

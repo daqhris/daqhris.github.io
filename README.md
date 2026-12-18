@@ -6,8 +6,6 @@ This website's code is open-sourced under the [European Union Public Licence](ht
 
 Fonts in use are licensed under the [SIL Open Font License](https://raw.githubusercontent.com/daqhris/daqhris.github.io/master/style/font/license/OFL.txt).
 
-Each page shows when its content last changed. The date comes from the git history: see [`page_dates.py`](.github/scripts/page_dates.py). Changes to the design do not count. Run `python3 .github/scripts/page_dates.py --print` to see all dates.
-
 Site hosted on [GitHub Pages](https://pages.github.com/) since 2016.
 
 GitHub-based code repository forked from [@barryclark/jekyll-now](https://github.com/barryclark/jekyll-now).
