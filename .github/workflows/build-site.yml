@@ -10,6 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # Only a reminder: never fails
+      - run: python3 .github/scripts/remind_dates.py origin/master
       # The same Jekyll version and plugins as GitHub Pages
       - uses: actions/jekyll-build-pages@v1
         with:

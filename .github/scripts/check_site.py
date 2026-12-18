@@ -2,6 +2,7 @@
 """Check the built pages that use the wall template: structure, pictures, links. Usage: check_site.py _site"""
 import json
 import os
+import re
 import sys
 from html.parser import HTMLParser
 from xml.etree import ElementTree
@@ -92,6 +93,8 @@ def check(site):
                         found.append(f"no target for {url}")
                 elif url.startswith("/") and not exists(site, url):
                     found.append(f"broken link: {url}")
+            if 'rel="alternate" hreflang' in text and not re.search(r'<time datetime="\d{4}-\d\d-\d\d">', text):
+                found.append("no update date in the footer")
             if "{{" in text or "{%" in text:
                 found.append("unrendered template code")
             if p.ld:

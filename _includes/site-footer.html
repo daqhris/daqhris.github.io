@@ -22,5 +22,6 @@
       </ul>
     </nav>
     <p>2017–2026, {{ site.data.i18n.place[lang] }}</p>
+    {% if page.translated %}{% assign day = site.data.updated[key] | date: "%Y-%m-%d" %}<p class="small">{{ site.data.i18n.updated[lang] }} <a href="https://github.com/daqhris/daqhris.github.io/commits/master/_data"><time datetime="{{ day }}">{{ day }}</time></a></p>{% endif %}
   </div>
 </footer>

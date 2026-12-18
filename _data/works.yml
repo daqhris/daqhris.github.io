@@ -380,26 +380,6 @@
     - {label: {en: "Open the radio", fr: "Ouvrir la radio", nl: "Open de radio", zh: "打开电台"}, url: "https://radio.hectolitre.space/"}
   credits: []
 
-- id: cyklopper
-  title: cyklopper.be
-  voice: code
-  period: "2026–"
-  sort: 2026
-  featured: false
-  status: ongoing
-  role: {en: "Developer", fr: "Développeur", nl: "Ontwikkelaar", zh: "开发者"}
-  place: {en: "Forest, Brussels", fr: "Forest, Bruxelles", nl: "Vorst, Brussel", zh: "布鲁塞尔 Forest"}
-  summary:
-    en: "The website of a participatory bike repair workshop."
-    fr: "Le site web d'un atelier participatif de réparation de vélos."
-    nl: "De website van een participatief fietsherstelatelier."
-    zh: "一家参与式自行车维修工坊的网站。"
-  image: {file: "", alt: "", credit: "", permission: to-confirm}
-  links:
-    - {label: {en: "Open the site", fr: "Ouvrir le site", nl: "Open de site", zh: "打开网站"}, url: "https://cyklopper.be/"}
-  credits:
-    - {en: "Antoine Gelgon, visual identity and illustrations", fr: "Antoine Gelgon, identité visuelle et illustrations", nl: "Antoine Gelgon, visuele identiteit en illustraties", zh: "Antoine Gelgon，视觉形象与插画"}
-
 - id: mission-enrollment
   title: Mission Enrollment
   voice: code

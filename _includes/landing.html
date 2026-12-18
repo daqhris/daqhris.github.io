@@ -119,7 +119,7 @@
 <section class="room" id="more">
   <h2>{{ t.more[lang] }}</h2>
   <ul class="list">
-    {% assign others = "simulation-2,simulation-1,passport,twofold-alienated,radio-hectolitre,cyklopper,mission-enrollment,zinneke-rescue-mission" | split: "," %}{% for id in others %}{% for w in site.data.works %}{% if w.id == id %}<li><span class="small">{{ w.period }}</span><div><h3><a href="{{ w.links[0].url }}">{{ w.title }}</a></h3><p>{{ w.summary[lang] }}</p></div></li>
+    {% assign others = "simulation-2,simulation-1,passport,twofold-alienated,radio-hectolitre,mission-enrollment,zinneke-rescue-mission" | split: "," %}{% for id in others %}{% for w in site.data.works %}{% if w.id == id %}<li><span class="small">{{ w.period }}</span><div><h3><a href="{{ w.links[0].url }}">{{ w.title }}</a></h3><p>{{ w.summary[lang] }}</p></div></li>
     {% endif %}{% endfor %}{% endfor %}
   </ul>
 </section>
@@ -128,7 +128,7 @@
   <h2>{{ t.record[lang] }}</h2>
   <div>
     {% for y in site.data.record %}<details{% if forloop.first %} open{% endif %}><summary>{{ y.year }}</summary>
-      <ul>{% for e in y.entries %}<li><span class="small">{{ e.date }}</span><a href="{{ e.url | replace: 'https://daqhris.com/venice-biennale', venice }}">{% if e.what.en %}{{ e.what[lang] }}{% else %}{{ e.what }}{% endif %}</a></li>
+      <ul>{% for e in y.entries %}<li><span class="small">{{ e.date }}</span>{% if e.url %}<a href="{{ e.url | replace: 'https://daqhris.com/venice-biennale', venice }}">{% endif %}{% if e.what.en %}{{ e.what[lang] }}{% else %}{{ e.what }}{% endif %}{% if e.url %}</a>{% endif %}</li>
       {% endfor %}</ul></details>
     {% endfor %}
   </div>

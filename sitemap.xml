@@ -7,7 +7,7 @@ permalink: /sitemap.xml
 {%- assign languages = site.data.i18n.languages -%}
 {%- assign keys = "home,works,about,venice,contact" | split: "," -%}
 {%- for key in keys -%}{%- assign addresses = site.data.i18n.pages[key] -%}{%- for l in languages %}
-<url><loc>https://daqhris.com{{ addresses[l.code] }}</loc>
+<url><loc>https://daqhris.com{{ addresses[l.code] }}</loc><lastmod>{{ site.data.updated[key] | date: "%Y-%m-%d" }}</lastmod>
 {%- for other in languages %}<xhtml:link rel="alternate" hreflang="{{ other.code }}" href="https://daqhris.com{{ addresses[other.code] }}"/>{% endfor %}<xhtml:link rel="alternate" hreflang="x-default" href="https://daqhris.com{{ addresses.en }}"/></url>
 {%- endfor -%}{%- endfor %}
 <url><loc>https://daqhris.com/god-bless-usa/</loc></url>
@@ -15,12 +15,12 @@ permalink: /sitemap.xml
 <url><loc>https://daqhris.com/god-bless-usa/preview.html</loc></url>
 <url><loc>https://daqhris.com/god-bless-usa/submission.html</loc></url>
 <url><loc>https://daqhris.com/god-bless-usa/story</loc></url>
-<url><loc>https://daqhris.com/MASP_Script_Simulation</loc></url>
+<url><loc>https://daqhris.com/MASP_Script_Simulation</loc><lastmod>{{ site.data.updated.masp | date: "%Y-%m-%d" }}</lastmod></url>
 <url><loc>https://daqhris.com/fcc-cert/</loc></url>
 <url><loc>https://daqhris.com/projects/portfolio-page/clark-travel-photo</loc></url>
 <url><loc>https://daqhris.com/projects/tribute-page/bagaza-bio</loc></url>
 <url><loc>https://daqhris.com/projects/product-page/african-highlands-bananas</loc></url>
 <url><loc>https://daqhris.com/projects/survey-form/electric-bicycle-owners</loc></url>
 <url><loc>https://daqhris.com/projects/tech-documentation/btc-full-node</loc></url>
-<url><loc>https://daqhris.com/legal</loc></url>
+<url><loc>https://daqhris.com/legal</loc><lastmod>{{ site.data.updated.legal | date: "%Y-%m-%d" }}</lastmod></url>
 </urlset>
