@@ -53,7 +53,6 @@ The AI systems are credited because they took part, and their parts are document
 
 ## Community & technical projects
 
-- [Cyklopper.be](https://cyklopper.be): the website of a participatory bicycle-repair workshop in Forest, Brussels, built statically with designer Antoine Gelgon (visual identity, illustrations) and coded/maintained by daqhris, with coding assistance from Claude Sonnet 4.6. Hosts the Cosmik Bike Festival pages. [Source](https://github.com/daqhris/cyklopper).
 - [zombiotron](https://github.com/daqhris/zombiotron): a local Node.js/Termux server bridging smartphone or tablet motion-sensor (IMU) data over a secured connection — an exploratory technical tool for sensor-driven, phone-based interaction.
 
 ## Licensing
@@ -61,8 +60,7 @@ The AI systems are credited because they took part, and their parts are document
 Code across these repositories is predominantly under EUPL-1.2. Performance
 text and photography are predominantly under CC BY-NC-ND 4.0, governed by
 Belgian law, unless a repository states otherwise (e.g. awalkaday-art
-carries a GPL-3.0-licensed upstream fork; cyklopper's illustrations and
-festival photographs are separately copyrighted to their authors). See
+carries a GPL-3.0-licensed upstream fork). See
 each repository's own LICENSE file for the governing terms; the God Bless
 USA statement is representative: https://github.com/daqhris/god-bless-usa/blob/main/LICENSE
 

@@ -8,7 +8,7 @@
     - {date: "09/2026", what: "Parades, La Balsamine", url: "https://balsamine.be/balsa_post/parades/"}
     - {date: "09/2026", what: "Une Permanence de la MASP, Feral 2026, Cifas", url: "https://cifas.be/fr/event/2026/feral-2026/feral-2026-pirate.html"}
     - {date: "09/2026", what: "Simulation #2, RendezVous Brussels Art Week, Hectolitre", url: "https://exhibition.awalkaday.art/"}
-    - {date: "07/2026", what: {en: "Cosmik Bike Festival, co-organiser, Zonneklopper", fr: "Cosmik Bike Festival, coorganisation, Zonneklopper", nl: "Cosmik Bike Festival, medeorganisatie, Zonneklopper", zh: "Cosmik 自行车节，联合组织，Zonneklopper"}, url: "https://cyklopper.be/cosmik-2026/"}
+    - {date: "07/2026", what: {en: "Cosmik Bike Festival, co-organiser, Zonneklopper", fr: "Cosmik Bike Festival, coorganisation, Zonneklopper", nl: "Cosmik Bike Festival, medeorganisatie, Zonneklopper", zh: "Cosmik 自行车节，联合组织，Zonneklopper"}}
     - {date: "06/2026", what: "Parades, Wolubilis", url: "https://parades-asbl.com/"}
     - {date: "05/2026", what: "Time Board Mother Control, Radio Hectolitre", url: "https://radio.hectolitre.space/pages/broadcasts/2026-05-31.html"}
     - {date: "05/2026", what: {en: "Solidarity Burundi Pavilion, 61st Venice Biennale", fr: "Pavillon Solidarité Burundi, 61e Biennale de Venise", nl: "Solidarity Burundi Pavilion, 61e Biënnale van Venetië", zh: "布隆迪团结馆，第61届威尼斯双年展"}, url: "https://daqhris.com/venice-biennale"}
