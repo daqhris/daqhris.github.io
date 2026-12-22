@@ -2,6 +2,7 @@
 # `what` is one text for every language, or one per language.
 - year: 2026
   entries:
+    - {date: "12/2026", what: {en: "Simulation #2, online opening of the virtual room, Hectolitre", fr: "Simulation #2, ouverture en ligne de la salle virtuelle, Hectolitre", nl: "Simulation #2, online opening van de virtuele ruimte, Hectolitre", zh: "Simulation #2，虚拟展室线上开幕，Hectolitre"}, url: "https://exhibition.awalkaday.art/simulation-2/"}
     - {date: "12/2026", what: "Rêves lucides d'une santé sans papiers, Kaaitheater", url: "https://kaaitheater.be/en/agenda/26-27/trying-things-out-part-1"}
     - {date: "10/2026", what: "Travel Document For My Photos, Open Design Lab, Kunsthal Gent", url: "https://kunsthal.gent/agenda/open-design-lab-open-design-course"}
     - {date: "10/2026", what: "The Original Karina Beumer, Cinema Nova", url: "https://www.nova-cinema.org/prog/2026/209/prima-nova/article/the-original-karina-beumer"}

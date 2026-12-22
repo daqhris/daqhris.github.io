@@ -266,16 +266,17 @@
   period: "2026"
   sort: 2026
   featured: true
-  status: finished
+  status: ongoing
   role: {en: "Artist, developer", fr: "Artiste, développeur", nl: "Kunstenaar, ontwikkelaar", zh: "艺术家、开发者"}
-  place: "Hectolitre, RendezVous Brussels Art Week"
+  place: {en: "Hectolitre, RendezVous Brussels Art Week, and online", fr: "Hectolitre, RendezVous Brussels Art Week, et en ligne", nl: "Hectolitre, RendezVous Brussels Art Week, en online", zh: "Hectolitre，RendezVous 布鲁塞尔艺术周，及线上"}
   summary:
-    en: "Born of many marks, named by few minds. A participatory installation with a 3D web gallery."
-    fr: "Née de nombreuses traces, nommée par quelques esprits. Une installation participative avec une galerie web en 3D."
-    nl: "Geboren uit vele sporen, benoemd door enkele geesten. Een participatieve installatie met een 3D-webgalerij."
-    zh: "生于众多印记，由少数人命名。一件带有3D网络画廊的参与式装置。"
+    en: "Born of many marks, named by few minds. Photographs of marks left by visitors in 2025, shown in the window of Trait d'Union in 2026, and from 24 December 2026 a virtual room online, where anyone can name them."
+    fr: "Née de nombreuses traces, nommée par quelques esprits. Les photographies des traces laissées par le public en 2025, montrées en 2026 dans la vitrine du Trait d'Union, et à partir du 24 décembre 2026 une salle virtuelle en ligne, où chacun·e peut les nommer."
+    nl: "Geboren uit vele sporen, benoemd door enkele geesten. Foto's van sporen die bezoekers in 2025 achterlieten, in 2026 getoond in de etalage van Trait d'Union, en vanaf 24 december 2026 een virtuele ruimte online, waar iedereen ze een naam kan geven."
+    zh: "生于众多印记，由少数人命名。2025年观众留下的印记的照片，2026年在 Trait d'Union 的橱窗中展出；自2026年12月24日起，任何人都可以在线上虚拟展室为它们命名。"
   image: {file: "/image/works/simulation-2.webp", width: 900, height: 900, alt: {en: "Spray-painted heart sign left by a visitor on a white wall", fr: "Cœur peint à la bombe par une personne du public sur un mur blanc", nl: "Gespoten hartteken van een bezoeker op een witte muur", zh: "观众在白墙上喷绘的爱心符号"}, credit: "Chris-Armel Iradukunda", permission: own}
   links:
+    - {label: {en: "Enter the virtual room", fr: "Entrer dans la salle virtuelle", nl: "Betreed de virtuele ruimte", zh: "进入虚拟展室"}, url: "https://exhibition.awalkaday.art/simulation-2/"}
     - {label: {en: "See the exhibition", fr: "Voir l'exposition", nl: "Bekijk de tentoonstelling", zh: "查看展览"}, url: "https://exhibition.awalkaday.art/"}
   credits: []
 
